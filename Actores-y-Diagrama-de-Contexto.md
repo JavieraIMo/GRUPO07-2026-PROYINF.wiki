@@ -10,5 +10,5 @@
 *  **Plataforma de Marketing** - Para gestión de campañas.
 
 ## Diagrama de Contexto
-![diagrama]()
+![diagrama](https://github.com/user-attachments/assets/c3ecbcc8-d14d-4182-bc68-f8c6078ad96d)
 <img width="1003" height="1003" alt="Diagrama en blanco - diagrama de contextp" src="https://github.com/user-attachments/assets/c3ecbcc8-d14d-4182-bc68-f8c6078ad96d" />
