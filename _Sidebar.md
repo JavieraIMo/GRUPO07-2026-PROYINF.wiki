@@ -1,7 +1,7 @@
 ### 📚 Hitos del Proyecto
 
 | Hito | Descripción | Estado | Fecha de entrega | 
-|------|-------------|--------|
+|------|-------------|--------|----------------- |
 | **[Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1)** | Análisis del Dominio y Contexto del Sistema | ✅ Completo | 29/08/2025 |
 | **[Hito_2]** | ... | ⏳ Pendiente  | 26/09/2025 |
 | **[Hito_3]** | ...| ⏳ Pendiente | 17/10/2025 |
