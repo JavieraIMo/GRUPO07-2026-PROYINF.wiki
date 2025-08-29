@@ -1,5 +1,5 @@
 ## Actores Principales (Personas/Organizaciones): 
-*  **Cliente** - Persona natural que solicita el préstamo 
+*  **Cliente** - Persona natural que solicita el préstamo, envía documentos y firma de forma digital para validar su identidad. Recibe el desembolso realizado por el banco y paga cuotas que son constantemente recordadas a traves de notificaciones.
 *  **Administrador** - Usuario interno que gestiona el sistema 
 *  **Banco** - Entidad que ejecuta desembolsos  
  
