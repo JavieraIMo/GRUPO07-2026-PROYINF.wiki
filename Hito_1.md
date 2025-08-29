@@ -73,5 +73,5 @@ Estructura conceptual interna del negocio con entidades, atributos, relaciones y
 
 ---
 
-*Última actualización: [Fecha actual]*  
-*Responsable: [Nombre del equipo]*
+*Última actualización: 29/08/2025*  
+*Responsable: Alara*
