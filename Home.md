@@ -1,5 +1,4 @@
 ## WIKI GRUPO 17
-Welcome to the GRUPOALARA-2025-PROYINF wiki!
 
 ## Sobre el Proyecto
 
