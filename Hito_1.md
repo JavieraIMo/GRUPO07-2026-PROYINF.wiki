@@ -1,5 +1,15 @@
 # Análisis del Dominio y Contexto del Sistema
 
+## Índice
+- [Resumen Ejecutivo](#resumen-ejecutivo)
+- [Documentación Detallada](#documentación-detallada)
+ - [📋 Objetivos y Criterios de Éxito del Proyecto](#-objetivos-y-criterios-de-éxito-del-proyecto)
+ - [🔄 Actores y Diagrama de Contexto](#-actores-y-diagrama-de-contexto)
+ - [🏗️ Modelo de Dominio](#-modelo-de-dominio)
+- [Navegación](#navegación)
+
+---
+
 ## Resumen Ejecutivo
 
 Este hito establece las **bases conceptuales** del Sistema de Préstamos Digitales mediante el análisis del dominio de negocio y la identificación del contexto del sistema. Se define la problemática actual de la institución financiera, los objetivos de transformación digital, y se modelan tanto las interacciones externas como la estructura interna del dominio de préstamos.
