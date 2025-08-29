@@ -22,7 +22,7 @@ Este hito establece las **bases conceptuales** del Sistema de Préstamos Digital
 
 ---
 
-## Documentación Detallada
+## Documentación
 
 ### 📋 [[Objetivos y Criterios de Éxito del Proyecto]]
 Análisis completo de la problemática actual, objetivos estratégicos y alcance de la transformación digital.
