@@ -22,10 +22,10 @@ Estamos desarrollando un **Sistema de Préstamos Digitales** para una instituci�
 | Hito | Descripción | Estado |
 |------|-------------|--------|
 | **[Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1)** | Análisis del Dominio y Contexto del Sistema | ✅ Completo |
-| **[Hito_2]** | Análisis y Diseño de la Aplicación | ⏳ Pendiente  |
-| **[Hito_3]** | Implementación y Testing | ⏳ Pendiente |
-| **[Hito_4]** | Integración y Despliegue | ⏳ Pendiente |
-| **[Hito_5]** | Documentación Final y Presentación | ⏳ Pendiente |
+| **[Hito_2]** | ... | ⏳ Pendiente  |
+| **[Hito_3]** | ...| ⏳ Pendiente |
+| **[Hito_4]** | ... | ⏳ Pendiente |
+| **[Hito_5]** | ... | ⏳ Pendiente |
 
 ---
 
