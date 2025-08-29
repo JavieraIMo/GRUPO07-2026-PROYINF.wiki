@@ -1,1 +1,5 @@
-# Objetivos y Criterios de Éxito
+## Objetivo Principal - General
+
+## Objetivos Específicos
+
+## Criterios de Éxito
