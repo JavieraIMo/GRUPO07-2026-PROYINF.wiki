@@ -1,52 +1,67 @@
-Objetivos del Proyecto
- 
-1. Campaña
+# Hito 1 - Análisis del Dominio y Contexto del Sistema
 
-- Implementar procesos de evaluación masiva de clientes potenciales mediante un modelo de scoring.
-- Enviar ofertas pre-aprobadas a través de campañas de marketing digital.
-- Permitir que el cliente acepte o rechace el monto pre-aprobado.
+## Resumen Ejecutivo
 
-2. Simulación
+Este hito establece las **bases conceptuales** del Sistema de Préstamos Digitales mediante el análisis del dominio de negocio y la identificación del contexto del sistema. Se define la problemática actual de la institución financiera, los objetivos de transformación digital, y se modelan tanto las interacciones externas como la estructura interna del dominio de préstamos.
 
-- Ofrecer al cliente una herramienta simple y detallada para configurar escenarios de préstamo.
-- Entregar información clara de condiciones, tasas y plazos.
-- Facilitar que el cliente pase al siguiente paso: Solicitud.
+**Entregables principales:**
+- Definición clara de objetivos y alcance del proyecto
+- Modelado del contexto del sistema con todos sus actores externos
+- Estructuración del dominio interno con entidades y relaciones de negocio
+- Identificación y validación de actores relevantes
 
-3. Solicitud
+---
 
-- Capturar todos los antecedentes personales y documentos requeridos del cliente.
-- Validar reglas de admisibilidad antes de enviar la solicitud.
+## Documentación Detallada
 
-4. Evaluación de Riesgo
+### 📋 [[Objetivos y Criterios de Éxito del Proyecto]]
+Análisis completo de la problemática actual, objetivos estratégicos y alcance de la transformación digital.
 
-- Aplicar un modelo de scoring (1 a 100) usando datos internos y externos (ej. DICOM).
-- Aprobar o rechazar la solicitud según reglas definidas por la institución.
+**Contenido:**
+- Situación actual y desafíos
+- Objetivo general y específicos  
+- Alcance y procesos a digitalizar
+- Segmento objetivo y beneficios esperados
 
-5. Firma de Documentos
+---
 
-- Autenticar al cliente mediante biometría facial o clave única.
-- Utilizar firma digital avanzada a través de una entidad certificadora.
-- Guardar y enviar al cliente los documentos firmados.
+### 🔄 [[Actores y Diagrama de Contexto]]
+Análisis detallado de coherencia entre actores identificados en el diagrama de contexto y las entidades del modelo de dominio.
 
-6. Activación del Préstamo
+**Contenido:**
+- Definiciones precisas de cada actor
+- Responsabilidades y alcances
+- Validación de coherencia entre diagramas
+- Matriz de trazabilidad actor-entidad
 
-- Crear la operación en el sistema core de la institución.
-- Validar que todos los pasos previos estén cumplidos y documentados.
+Modelado de la frontera del sistema identificando todos los actores y sistemas externos que interactúan con la solución.
 
-7. Desembolso
+**Contenido:**
+- Actores principales (Cliente, Administrador, Banco)
+- Sistemas externos críticos (validación, pagos, notificaciones)
+- Flujos de interacción y dependencias
+- Análisis de completitud y coherencia
 
-- Transferir los fondos aprobados a la cuenta bancaria personal del cliente.
-- Garantizar disponibilidad 24/7 e independencia de la entidad bancaria.
+---
 
-8. Cobranza
+### 🏗️ [[Modelo de Dominio]]
+Estructura conceptual interna del negocio con entidades, atributos, relaciones y reglas de negocio del dominio de préstamos.
 
-- Notificar al cliente sobre vencimientos o atrasos mediante canales digitales.
-- Ofrecer opciones de pago claras y accesibles.
+**Contenido:**
+- Entidades principales y sus atributos
+- Relaciones y cardinalidades
+- Objetos de valor y entidades de proceso
+- Reglas de negocio del dominio
+- Estados y ciclos de vida
 
-9. Pago de Cuotas
+---
 
-- Habilitar pagos a través de portales como Transbank o Servipag.
-- Aplicar reglas de pago definidas (ej. no pagar más de una cuota futura).
-- Informar y confirmar el pago en el sistema core.
+## Navegación
 
-Criterios de Éxito
+**⬅️ Volver a:** [[Home]]  
+**➡️ Siguiente hito:** [[Hito 2]] *(próximo entregable)*
+
+---
+
+*Última actualización: [Fecha actual]*  
+*Responsable: [Nombre del equipo]*
