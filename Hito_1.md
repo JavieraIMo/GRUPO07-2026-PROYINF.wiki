@@ -1,4 +1,4 @@
-# Hito 1 - Análisis del Dominio y Contexto del Sistema
+# Análisis del Dominio y Contexto del Sistema
 
 ## Resumen Ejecutivo
 
