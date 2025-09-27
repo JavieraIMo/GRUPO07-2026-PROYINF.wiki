@@ -10,4 +10,4 @@
 *  **Plataforma de Marketing** - Para gestión de campañas.
 
 ## Diagrama de Contexto
-![diagrama](https://github.com/user-attachments/assets/c3ecbcc8-d14d-4182-bc68-f8c6078ad96d)
+<img width="1086" height="757" alt="Diagrama_de_contexto" src="https://github.com/user-attachments/assets/1833f56d-f59a-44db-8c38-372c218dd150" />
