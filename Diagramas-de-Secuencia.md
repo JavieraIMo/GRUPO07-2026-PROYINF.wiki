@@ -13,7 +13,7 @@
 
 Los diagramas de secuencia representan las interacciones entre los actores y el sistema para distintos escenarios funcionales. Cada diagrama refleja el flujo de mensajes y responsabilidades en función de las historias de usuario asociadas.
 
-A continuación, se presentan los **tres diagramas de secuencia** desarrollados para este hito, cada uno acompañado de su descripción contextual.
+A continuación, se presentan los tres diagramas de secuencia desarrollados para este hito, cada uno acompañado de su descripción contextual.
 
 ---
 
