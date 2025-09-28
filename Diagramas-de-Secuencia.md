@@ -22,6 +22,10 @@ A continuación, se presentan los tres diagramas de secuencia desarrollados para
 **Descripción:**  
 Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema. Se controla el flujo del proceso con Alt, en caso de que el usuario ya se encuentre en la Base de Datos de Registro.
 
+**Historia de Usuario Asociada:**
+HU-1: "Registro de Usuario"
+Como usuario interesado en préstamos, quiero poder registrarme en la plataforma para acceder a simulaciones personalizadas y guardar mi historial
+
 **Elementos principales:**
 - Cliente / Usuario
 - Sistema de Registro
