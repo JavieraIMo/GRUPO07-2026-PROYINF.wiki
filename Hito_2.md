@@ -4,7 +4,7 @@
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
    - [🧩 Historias de Usuario](#-historias-de-usuario)
-      - [📌 Criterios de Aceptación](#-criterios-de-aceptación)
+      - [📌 Criterios de Aceptación]
    - [📊 Diagramas de Secuencia](#-diagramas-de-secuencia)
 - [Navegación](#navegación)
 
@@ -36,7 +36,7 @@ Definición funcional del sistema desde la perspectiva de los actores involucrad
 - Priorización y trazabilidad  
 - Relación actor-función
 
-Cada Historia de Usuario presentan al menos 2 📌[[Criterios de Aceptación]], estos corresponden a las condiciones necesarias para validar el cumplimiento de cada HU.
+Cada Historia de Usuario presentan al menos 2 Criterios de Aceptación, estos corresponden a las condiciones necesarias para validar el cumplimiento de cada HU.
 
 ---
 
