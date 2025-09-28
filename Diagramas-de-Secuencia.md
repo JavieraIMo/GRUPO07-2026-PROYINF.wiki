@@ -29,7 +29,7 @@ Representa el flujo en el que un cliente solicita simular un préstamo. Se inclu
 - Base de Datos
 
 **Imagen del diagrama:**  
-`![Diagrama 1](src="https://github.com/user-attachments/assets/b6903187-3ad5-4bfc-b916-5ede0d25caa8"/>)
+`![Diagrama 1](src="https://github.com/user-attachments/assets/b6903187-3ad5-4bfc-b916-5ede0d25caa8")
 
 ## 📊 Diagrama 2: Registro de Usuario
 
