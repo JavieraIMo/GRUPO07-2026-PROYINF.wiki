@@ -1,7 +1,7 @@
 # Diagramas de Secuencia
 
 ## Índice
-- [Introducción](#contexto)
+- [Contexto](#contexto)
 - [📊 Diagrama 1: Simulación de Préstamo](#-diagrama-1-simulación-de-préstamo)
 - [📊 Diagrama 2: Registro de Usuario](#-diagrama-2-registro-de-usuario)
 - [📊 Diagrama 3: Solicitud de Préstamo](#-diagrama-3-pago-de-cuota)
