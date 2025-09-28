@@ -44,6 +44,10 @@ HU-1: "Registro de Usuario"
 Representa el flujo en el que un cliente solicita simular un préstamo.
 Se incluyen las alternativas entre simulación básica y avanzada, así como el cálculo de cuotas y entrega de resultados.
 
+**Historias de Usuarios Asociadas:**
+ 
+HU-4 / HU-5: "Simulador de Préstamos Básico / Avanzado"
+
 **Elementos principales:**
 - Cliente / Usuario
 - Sistema de Préstamos  
@@ -69,6 +73,9 @@ Modela la interacción en la que el cliente solicita un préstamo a la entidad p
 - DICOM / Equifax para validación de antecedentes
 - Entidad Bancaria para modelar la solicitud de monto y posterior transferencia
 
+**Historia de Usuario Asociada:**
+ 
+HU-10: "Solicitud de Préstamo"
 
 **Imagen del diagrama:**  
 <div align="center">
