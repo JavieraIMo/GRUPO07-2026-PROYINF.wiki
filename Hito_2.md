@@ -18,7 +18,7 @@ Se diseñan historias de usuario, se establecen criterios de aceptación y se mo
 El propósito de este entregable es asegurar que las necesidades del cliente hayan sido comprendidas correctamente y que exista una base estructurada para el diseño y desarrollo del sistema.
 
 **Entregables principales:**
-- 12 historias de usuario priorizadas  
+- 10 historias de usuario priorizadas  
 - Criterios de aceptación asociados  
 - 3 diagramas de secuencia representativos del sistema  
 - Representación de flujos alternativos y principales
@@ -31,7 +31,7 @@ El propósito de este entregable es asegurar que las necesidades del cliente hay
 Definición funcional del sistema desde la perspectiva de los actores involucrados.
 
 **Contenido:**
-- 12 historias de usuario completas  
+- 10 historias de usuario completas  
 - Formato estándar (Como ... quiero ... para) 
 - Priorización y trazabilidad  
 - Relación actor-función
