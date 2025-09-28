@@ -69,7 +69,7 @@ Estructura conceptual interna del negocio con entidades, atributos, relaciones y
 ## Navegación
 
 **⬅️ Volver a:** [[Home]]  
-**➡️ Siguiente hito:** [[Hito 2]] *(próximo entregable)*
+**➡️ Siguiente hito:** [[Hito_2]] *(próximo entregable)*
 
 ---
 
