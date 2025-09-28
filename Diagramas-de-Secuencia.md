@@ -23,41 +23,53 @@ A continuación, se presentan los **tres diagramas de secuencia** desarrollados 
 Representa el flujo en el que un cliente solicita simular un préstamo. Se incluyen las alternativas entre simulación básica y avanzada, así como el cálculo de cuotas y entrega de resultados.
 
 **Elementos principales:**
-- Cliente  
+- Cliente / Usuario
 - Sistema de Préstamos  
 - Entidad Financiera para Servicios relacionados a tasas de interés
 - Base de Datos
 
 **Imagen del diagrama:**  
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
 </div>
 
 
 ## 📊 Diagrama 2: Registro de Usuario
 
 **Descripción:**  
-Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema.
+Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema. Se controla el flujo del proceso con Alt, en caso de que el usuario ya se encuentre en la Base de Datos de Registro.
+
+**Elementos principales:**
+- Cliente / Usuario
+- Sistema de Registro
+- Base de Datos
 
 
 **Imagen del diagrama:**    
-`![Diagrama 2](ruta/diagrama2.png)`
+<div align="center">
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/0e28b871-5ba8-4400-9b50-23f58727f7f6" />
+</div>
 
 ---
 
-## 📊 Diagrama 3: Pago de Cuota
+## 📊 Diagrama 3: Solicitud de Préstamo
 
 **Descripción:**  
-Modela la interacción en la que el cliente realiza el pago de una cuota de préstamo a través del sistema.
+Modela la interacción en la que el cliente solicita un préstamo a la entidad prestadora.
 
 **Elementos principales:**
 - Cliente  
-- Sistema de Préstamos  
-- Plataforma de Pagos  
-- Medio de Verificación (si aplica)
+- Sistema de Préstamos   
+- Medio de Verificación / Sistema de Validación de Identidad
+- DICOM / Equifax para validación de antecedentes
+- Entidad Bancaria para modelar la solicitud de monto y posterior transferencia
+
 
 **Imagen del diagrama:**  
-`![Diagrama 3](ruta/diagrama3.png)`
+<div align="center">
+  <img width="850" alt="Diagrama de Secuencia 3" src="https://github.com/user-attachments/assets/81413ff2-2ddd-4b32-b90f-044cc20349f1" />
+</div>
+
 
 ---
 
