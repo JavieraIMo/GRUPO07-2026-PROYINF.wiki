@@ -1,7 +1,7 @@
 # Diagramas de Secuencia
 
 ## Índice
-- [Introducción](#introducción)
+- [Introducción](#contexto)
 - [📊 Diagrama 1: Simulación de Préstamo](#-diagrama-1-simulación-de-préstamo)
 - [📊 Diagrama 2: Registro de Usuario](#-diagrama-2-registro-de-usuario)
 - [📊 Diagrama 3: Solicitud de Préstamo](#-diagrama-3-pago-de-cuota)
@@ -9,7 +9,7 @@
 
 ---
 
-## Introducción
+## Contexto
 
 Los diagramas de secuencia representan las interacciones entre los actores y el sistema para distintos escenarios funcionales. Cada diagrama refleja el flujo de mensajes y responsabilidades en función de las historias de usuario asociadas.
 
