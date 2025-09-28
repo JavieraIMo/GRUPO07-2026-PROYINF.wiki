@@ -17,7 +17,24 @@ A continuación, se presentan los tres diagramas de secuencia desarrollados para
 
 ---
 
-## 📊 Diagrama 1: Simulación de Préstamo
+## 📊 Diagrama 1: Registro de Usuario
+
+**Descripción:**  
+Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema. Se controla el flujo del proceso con Alt, en caso de que el usuario ya se encuentre en la Base de Datos de Registro.
+
+**Elementos principales:**
+- Cliente / Usuario
+- Sistema de Registro
+- Base de Datos
+
+
+**Imagen del diagrama:**    
+<div align="center">
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/0e28b871-5ba8-4400-9b50-23f58727f7f6" />
+</div>
+
+---
+## 📊 Diagrama 2: Simulación de Préstamo
 
 **Descripción:**  
 Representa el flujo en el que un cliente solicita simular un préstamo.
@@ -31,24 +48,7 @@ Se incluyen las alternativas entre simulación básica y avanzada, así como el 
 
 **Imagen del diagrama:**  
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
-</div>
-
-
-## 📊 Diagrama 2: Registro de Usuario
-
-**Descripción:**  
-Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema. Se controla el flujo del proceso con Alt, en caso de que el usuario ya se encuentre en la Base de Datos de Registro.
-
-**Elementos principales:**
-- Cliente / Usuario
-- Sistema de Registro
-- Base de Datos
-
-
-**Imagen del diagrama:**    
-<div align="center">
-  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/0e28b871-5ba8-4400-9b50-23f58727f7f6" />
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
 </div>
 
 ---
