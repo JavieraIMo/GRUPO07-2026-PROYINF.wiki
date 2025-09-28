@@ -20,7 +20,8 @@ A continuación, se presentan los tres diagramas de secuencia desarrollados para
 ## 📊 Diagrama 1: Simulación de Préstamo
 
 **Descripción:**  
-Representa el flujo en el que un cliente solicita simular un préstamo. Se incluyen las alternativas entre simulación básica y avanzada, así como el cálculo de cuotas y entrega de resultados.
+Representa el flujo en el que un cliente solicita simular un préstamo.
+Se incluyen las alternativas entre simulación básica y avanzada, así como el cálculo de cuotas y entrega de resultados.
 
 **Elementos principales:**
 - Cliente / Usuario
@@ -58,7 +59,7 @@ Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acc
 Modela la interacción en la que el cliente solicita un préstamo a la entidad prestadora.
 
 **Elementos principales:**
-- Cliente  
+- Cliente / Usuario
 - Sistema de Préstamos   
 - Medio de Verificación / Sistema de Validación de Identidad
 - DICOM / Equifax para validación de antecedentes
