@@ -3,8 +3,7 @@
 | Hito | Descripción | Estado | Fecha de entrega | 
 |------|-------------|--------|----------------- |
 | **[Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1)** | Análisis del Dominio y Contexto del Sistema |  ✅ Completo | 29/08/2025 |
-| **[Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF.wiki.git)** | Análisis de Requerimientos y Diseño de Interacciones |  ✅ Completo | 26/09/2025 |
-| **[Hito_2]** | ... | ⏳ En Proceso |26/09/2025|
+| **[Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2)** | Análisis de Requerimientos y Diseño de Interacciones |  ✅ Completo | 26/09/2025 |
 | **[Hito_3]** | ...| ⏳ Pendiente  |  17/10/2025|
 | **[Hito_4]** | ... | ⏳ Pendiente | 07/11/2025|
 | **[Hito_5]** | ... | ⏳ Pendiente| 28/11/2025
