@@ -29,9 +29,8 @@ Representa el flujo en el que un cliente solicita simular un préstamo. Se inclu
 - Base de Datos
 
 **Imagen del diagrama:**  
-`![Diagrama 1](ruta/diag
-<img width="3028" height="2908" alt="Diagrama en blanco - dSecuencia2" src="https://github.com/user-attachments/assets/b6903187-3ad5-4bfc-b916-5ede0d25caa8" />
-rama1.png)`
+`![Diagrama 1](
+<img width="3028" height="2908" alt="Diagrama en blanco - dSecuencia2" src="https://github.com/user-attachments/assets/b6903187-3ad5-4bfc-b916-5ede0d25caa8" />)
 
 ## 📊 Diagrama 2: Registro de Usuario
 
