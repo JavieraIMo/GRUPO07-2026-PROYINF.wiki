@@ -46,7 +46,7 @@ Se incluyen las alternativas entre simulación básica y avanzada, así como el 
 
 **Historias de Usuarios Asociadas:**
  
-HU-4 / HU-5: "Simulador de Préstamos Básico / Avanzado"
+HU-4 / HU-5: "Simulación Básica / Avanzada de Préstamos"
 
 **Elementos principales:**
 - Cliente / Usuario
