@@ -29,7 +29,9 @@ Representa el flujo en el que un cliente solicita simular un préstamo. Se inclu
 - Base de Datos
 
 **Imagen del diagrama:**  
-<img width="3028" height="2908" alt="Diagrama en blanco - dSecuencia2" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
+<div align="center">
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/11bf4e0e-010d-4361-baad-c784a45f21a2" />
+</div>
 
 
 ## 📊 Diagrama 2: Registro de Usuario
