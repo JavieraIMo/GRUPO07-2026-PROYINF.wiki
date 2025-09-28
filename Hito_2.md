@@ -17,8 +17,6 @@ Se diseñan historias de usuario, se establecen criterios de aceptación y se mo
 
 El propósito de este entregable es asegurar que las necesidades del cliente hayan sido comprendidas correctamente y que exista una base estructurada para el diseño y desarrollo del sistema.
 
-Entregables principales:
-
 **Entregables principales:**
 - 12 historias de usuario priorizadas  
 - Criterios de aceptación asociados  
