@@ -3,9 +3,9 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [🧩 Historias de Usuario](#-historias-de-usuario)
-  - [📌 Criterios de Aceptación](#-criterios-de-aceptación)
-  - [📊 Diagramas de Secuencia](#-diagramas-de-secuencia)
+- [🧩 Historias de Usuario](#-historias-de-usuario)
+- [📌 Criterios de Aceptación](#-criterios-de-aceptación)
+- [📊 Diagramas de Secuencia](#-diagramas-de-secuencia)
 - [Navegación](#navegación)
 
 ---
