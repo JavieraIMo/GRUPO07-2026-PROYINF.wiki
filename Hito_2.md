@@ -4,7 +4,7 @@
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
    - [🧩 Historias de Usuario](#-historias-de-usuario)
-      - [📌 Criterios de Aceptación]
+      - 📌 Criterios de Aceptación 
    - [📊 Diagramas de Secuencia](#-diagramas-de-secuencia)
 - [Navegación](#navegación)
 
