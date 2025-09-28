@@ -30,7 +30,7 @@ Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acc
 
 **Imagen del diagrama:**    
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/0e28b871-5ba8-4400-9b50-23f58727f7f6" />
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/0222e691-87f2-46a3-a112-41865b7444df" />
 </div>
 
 ---
