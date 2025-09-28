@@ -32,7 +32,7 @@ Definición funcional del sistema desde la perspectiva de los actores involucrad
 
 **Contenido:**
 - 12 historias de usuario completas  
-- Formato estándar (Como X, quiero Y, para Z)  
+- Formato estándar (Como ... quiero ... para) 
 - Priorización y trazabilidad  
 - Relación actor-función
 
