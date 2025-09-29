@@ -49,6 +49,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ## 💰 Simulación de Préstamos
 
 - **HU-4: Simulación Básica (Usuario Anónimo)**  
+Como **visitante no registrado**
+Quiero **simular un préstamo básico**
+Para **conocer las condiciones antes de registrarme**
+
 **Criterios de Aceptación**  
 - [ ] Simulación sin necesidad de registro  
 - [ ] Inputs: monto ($100.000 - $50.000.000), plazo (12,24,36,48,60 meses)  
@@ -60,6 +64,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ---
 
 - **HU-5: Simulación Avanzada (Usuario Registrado)**  
+Como **usuario logueado**
+Quiero **realizar simulaciones detalladas**
+Para **obtener información más precisa y guardar mis consultas**
+
 **Criterios de Aceptación**  
 - [ ] Todas las funciones de simulación básica  
 - [ ] Tipos de préstamo: personal, auto, hipotecario, empresarial  
@@ -71,6 +79,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ---
 
 - **HU-6: Historial de Simulaciones**  
+Como **usuario logueado**
+Quiero **ver mis simulaciones anteriores**
+Para **comparar opciones y tomar mejores decisiones**
+
 **Criterios de Aceptación**  
 - [ ] Lista de simulaciones ordenadas por fecha  
 - [ ] Paginación (10 por página)  
@@ -83,6 +95,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ## 🎨 Interfaz y Experiencia de Usuario
 
 - **HU-7: Navegación Principal**  
+Como **usuario (registrado o no)**
+Quiero **navegar fácilmente por la plataforma**
+Para **encontrar rápidamente la información que busco**
+
 **Criterios de Aceptación**  
 - [ ] Header con logo y menú de navegación  
 - [ ] Enlaces: Simulador, Productos, Nosotros, Contacto  
@@ -93,6 +109,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ---
 
 - **HU-8: Página de Inicio Atractiva**  
+Como **visitante nuevo**
+Quiero **entender rápidamente qué ofrece la plataforma**
+Para **decidir si me interesa usar el servicio**
+
 **Criterios de Aceptación**  
 - [ ] Hero section con mensaje claro  
 - [ ] Call-to-action para comenzar simulación  
@@ -103,6 +123,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ---
 
 - **HU-9: Diseño Responsive**  
+Como **usuario en cualquier dispositivo**
+Quiero **usar la plataforma desde móvil, tablet o desktop**
+Para **simular préstamos desde cualquier lugar**
+
 **Criterios de Aceptación**  
 - [ ] Diseño adaptable a móviles (320px+)  
 - [ ] Navegación optimizada para touch  
@@ -115,6 +139,10 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 ## 🚀 Futuro: Aplicación Formal de Préstamos
 
 - **HU-10: Solicitud de Préstamo**  
+Como **usuario que simuló un préstamo**
+Quiero **aplicar formalmente al préstamo**
+Para **obtener el dinero en mi cuenta**
+
 **Criterios de Aceptación**  
 - [ ] Formulario con datos personales + préstamo  
 - [ ] Validación de campos obligatorios  
