@@ -122,7 +122,7 @@ Para **decidir si me interesa usar el servicio**
 
 ---
 
-- **HU-9: Diseño Responsive**  
+- **HU-9: Diseño Responsivo**  
 Como **usuario en cualquier dispositivo**  
 Quiero **usar la plataforma desde móvil, tablet o desktop**  
 Para **simular préstamos desde cualquier lugar**  
