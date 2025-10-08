@@ -125,7 +125,7 @@ Para **obtener el dinero en mi cuenta**
 
 # Priorización de Historias
 
-### 🔥 MVP (Mínimo Producto Viable)  
+### MVP (Mínimo Producto Viable)  
 - HU-1, HU-2, HU-3 → Gestión de Usuarios  
 - HU-4, HU-5 → Simulaciones básica y avanzada  
 - HU-7 → Interfaz responsive  
@@ -156,5 +156,5 @@ Para **obtener el dinero en mi cuenta**
    - El diseño es responsive y mantiene coherencia visual en todo el flujo.  
 
 6. **Métricas de validación del MVP**  
-   - ✅ 100% de las historias del MVP completadas (**HU-1 a HU-5 + HU-7**).  
-   - ✅ Al menos una **solicitud de préstamo completada exitosamente (HU-8)**.  
+   - 100% de las historias del MVP completadas (**HU-1 a HU-5 + HU-7**).  
+   - Al menos una **solicitud de préstamo completada exitosamente (HU-8)**.  
