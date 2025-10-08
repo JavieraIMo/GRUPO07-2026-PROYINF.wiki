@@ -34,7 +34,7 @@ HU-1: "Registro de Usuario"
 
 **Imagen del diagrama:**    
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/0222e691-87f2-46a3-a112-41865b7444df" />
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/a07a4786-9a85-40e9-9a22-3f1d2c5d6bf8" />
 </div>
 
 ---
