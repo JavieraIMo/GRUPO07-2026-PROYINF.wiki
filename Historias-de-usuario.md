@@ -1,6 +1,6 @@
 # 📖 Historias de Usuario
 
-## 👥 Gestión de Usuarios
+## Gestión de Usuarios
 
 - **HU-1: Registro de Usuario**  
 Como **usuario interesado en préstamos**  
@@ -46,7 +46,7 @@ Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
 
 ---
 
-## 💰 Simulación de Préstamos
+## Simulación de Préstamos
 
 - **HU-4: Simulación Básica (Usuario Anónimo)**  
 Como **visitante no registrado**  
@@ -92,23 +92,9 @@ Para **comparar opciones y tomar mejores decisiones**
 
 ---
 
-## 🎨 Interfaz y Experiencia de Usuario
+## Interfaz y Experiencia de Usuario
 
-- **HU-7: Navegación Principal**  
-Como **usuario (registrado o no)**  
-Quiero **navegar fácilmente por la plataforma**  
-Para **encontrar rápidamente la información que busco**  
-
-**Criterios de Aceptación**  
-- [ ] Header con logo y menú de navegación  
-- [ ] Enlaces: Simulador, Productos, Nosotros, Contacto  
-- [ ] Botón de login prominente  
-- [ ] Menú responsive  
-- [ ] Footer con información legal y contacto  
-
----
-
-- **HU-8: Página de Inicio Atractiva**  
+- **HU-7: Página de Inicio Atractiva**  
 Como **visitante nuevo**  
 Quiero **entender rápidamente qué ofrece la plataforma**  
 Para **decidir si me interesa usar el servicio**  
@@ -122,23 +108,9 @@ Para **decidir si me interesa usar el servicio**
 
 ---
 
-- **HU-9: Diseño Responsivo**  
-Como **usuario en cualquier dispositivo**  
-Quiero **usar la plataforma desde móvil, tablet o desktop**  
-Para **simular préstamos desde cualquier lugar**  
+## Futuro: Aplicación Formal de Préstamos
 
-**Criterios de Aceptación**  
-- [ ] Diseño adaptable a móviles (320px+)  
-- [ ] Navegación optimizada para touch  
-- [ ] Formularios usables en móviles  
-- [ ] Textos legibles en todas resoluciones  
-- [ ] Botones adecuados para touch  
-
----
-
-## 🚀 Futuro: Aplicación Formal de Préstamos
-
-- **HU-10: Solicitud de Préstamo**  
+- **HU-8: Solicitud de Préstamo**  
 Como **usuario que simuló un préstamo**  
 Quiero **aplicar formalmente al préstamo**  
 Para **obtener el dinero en mi cuenta**  
@@ -151,10 +123,38 @@ Para **obtener el dinero en mi cuenta**
 
 ---
 
-# 📊 Priorización de Historias
+# Priorización de Historias
 
 ### 🔥 MVP (Mínimo Producto Viable)  
 - HU-1, HU-2, HU-3 → Gestión de Usuarios  
 - HU-4, HU-5 → Simulaciones básica y avanzada  
-- HU-7, HU-8, HU-9 → Interfaz responsive  
+- HU-7 → Interfaz responsive  
 
+---
+
+# Criterios de Éxito del Proyecto
+
+1. **Flujo completo de préstamo funcional**  
+   - Un usuario puede simular un préstamo, registrarse, iniciar sesión y enviar una solicitud formal sin errores.  
+
+2. **Gestión de usuarios estable y segura**  
+   - Los registros, inicios de sesión y ediciones de perfil funcionan correctamente.  
+   - Las contraseñas están encriptadas y los tokens JWT se manejan de forma segura.  
+
+3. **Simulaciones precisas y almacenadas correctamente**  
+   - Los cálculos de intereses, cuotas y montos totales se muestran de forma coherente tanto en simulaciones básicas como avanzadas.  
+   - Los usuarios logueados pueden acceder a su historial de simulaciones previas.  
+
+4. **Solicitud de préstamo enviada exitosamente (HU-8)**  
+   - El formulario de solicitud valida correctamente los campos obligatorios.  
+   - Los datos se registran correctamente en la base de datos.  
+   - El usuario recibe una confirmación visual y/o correo electrónico tras enviar la solicitud.  
+
+5. **Interfaz clara, profesional y atractiva**  
+   - La página de inicio comunica claramente la propuesta de valor del sistema.  
+   - La navegación es intuitiva para usuarios nuevos y registrados.  
+   - El diseño es responsive y mantiene coherencia visual en todo el flujo.  
+
+6. **Métricas de validación del MVP**  
+   - ✅ 100% de las historias del MVP completadas (**HU-1 a HU-5 + HU-7**).  
+   - ✅ Al menos una **solicitud de préstamo completada exitosamente (HU-8)**.  
