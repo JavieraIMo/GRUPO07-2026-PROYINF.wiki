@@ -75,7 +75,7 @@ Modela la interacción en la que el cliente solicita un préstamo a la entidad p
 
 **Historia de Usuario Asociada:**
  
-HU-10: "Solicitud de Préstamo"
+HU-8: "Solicitud de Préstamo"
 
 **Imagen del diagrama:**  
 <div align="center">
