@@ -56,9 +56,8 @@ HU-4 / HU-5: "Simulación Básica / Avanzada de Préstamos"
 
 **Imagen del diagrama:**  
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/f8676cb3-8cac-4195-82c1-cccbe8e6efcb" />
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/7ef543c0-80cf-49b0-b214-f6aa140b64e0" />
 </div>
-
 ---
 
 ## 📊 Diagrama 3: Solicitud de Préstamo
