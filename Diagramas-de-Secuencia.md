@@ -34,7 +34,7 @@ HU-1: "Registro de Usuario"
 
 **Imagen del diagrama:**    
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/a07a4786-9a85-40e9-9a22-3f1d2c5d6bf8" />
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/94216774-ad4c-4a24-bf39-ead982a6462b" />
 </div>
 
 ---
@@ -56,7 +56,7 @@ HU-4 / HU-5: "Simulación Básica / Avanzada de Préstamos"
 
 **Imagen del diagrama:**  
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/20919fd7-36dc-4a36-99f7-a085ce4c159b" />
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/f8676cb3-8cac-4195-82c1-cccbe8e6efcb" />
 </div>
 
 ---
