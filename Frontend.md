@@ -4,7 +4,6 @@ Las pantallas fueron creadas con React y estilizadas con componentes reutilizabl
 ### 🖼️ 1. Página Principal
 > Capturas de la pantalla inicial (Home).
 ![image](https://github.com/user-attachments/assets/426f26c6-827f-49c0-8e6f-d5d42bc91a7d)
-
 ![image (1)](https://github.com/user-attachments/assets/bdd7e137-e6dc-47fb-bead-7c661cd5c95c)
 Página de inicio del sistema de préstamos, desde la cual el usuario puede acceder al formulario de registro o iniciar sesión.
 Se muestra la estructura general de navegación del frontend.
