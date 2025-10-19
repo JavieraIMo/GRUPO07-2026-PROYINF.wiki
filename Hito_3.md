@@ -31,7 +31,7 @@ Se validó la persistencia de los datos, la autenticación de usuarios y la comu
 
 ## Documentación Detallada
 
-### 💻 Frontend
+### 💻 [[Frontend]]
 El frontend fue desarrollado con React, creando una interfaz moderna y funcional.
 Se implementaron componentes reutilizables para cada vista y se integró la comunicación con el backend.  
 Principales características:
