@@ -39,3 +39,8 @@ Esta pantalla confirma el flujo completo desde el registro hasta la autenticaci�
 
 ### 🧩 Conclusión de las pruebas
 Las pruebas confirman que el sistema cumple con los criterios de aceptación definidos en la historia de usuario HU-1.
+En conclusión, la HU-1 se ha validado correctamente cumpliendo los criterios de aceptación definidos.
+El formulario incluye todos los campos requeridos (nombre, apellido, email, contraseña, teléfono y RUT) y aplica las validaciones necesarias, como correo único, formato de RUT y seguridad de contraseña.
+
+Se verificó que los datos se almacenan correctamente en la base de datos PostgreSQL, con la contraseña encriptada, y que el sistema muestra un mensaje de registro exitoso.
+Además, se confirmó el inicio de sesión y la redirección al perfil del usuario, completando así el flujo funcional esperado.
