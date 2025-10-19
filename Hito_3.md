@@ -40,7 +40,7 @@ Principales características:
 
 * Formularios para el registro de usuarios
 
-### 🔌Backend
+### 🔌Backend (#backend)
 
 El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la estructura inicial del sistema.  
 Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.  
