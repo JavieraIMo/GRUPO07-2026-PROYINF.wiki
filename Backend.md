@@ -17,3 +17,5 @@ En este punto, la tabla se encuentra vacía o con registros de prueba iniciales.
 ![image (5)](https://github.com/user-attachments/assets/6e364b86-6cee-485a-91c0-81aca1588e54)
 Estado de la tabla cliente luego de completar el proceso de registro desde el frontend.
 Se evidencia la inserción del nuevo usuario, confirmando la correcta comunicación entre el frontend, backend y la base de datos PostgreSQL.
+
+**⬅️ Volver a:** [[Hito_3]]  
