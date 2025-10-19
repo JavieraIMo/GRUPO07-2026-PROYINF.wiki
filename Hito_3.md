@@ -7,7 +7,6 @@
      - 🎥 Evidencia Visual
   - [🔌Backend](#backend)
      - 🧱 Base de Datos
-     - 📊 Modelo ER
   - [🧪 Pruebas y Validaciones](#-pruebas-y-validaciones)
 - [Navegación](#navegación)
 
@@ -46,7 +45,18 @@ El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la es
 Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.  
 Además, se elaboró un Modelo Entidad-Relación (E-R) que representa las conexiones entre las tablas principales.
 
-## Navegación
+### 🧪 [[Pruebas y Validaciones]]
+Se realizaron diversas pruebas funcionales e integradas para garantizar el correcto funcionamiento de la historia de usuario 1:  
+* ✅ Pruebas funcionales:
+   *  Se validó el formulario de registro verificando campos requeridos, formato de correo y longitud mínima de contraseña.
+   * Se comprobó que los datos ingresados se guardan correctamente en la base de datos PostgreSQL.
+   * Se verificó el correcto manejo de errores en caso de usuario duplicado o datos inválidos.
+* 🔗 Pruebas de integración:
+   * Se confirmó la conexión entre el backend y la base de datos a través de Docker Compose.
+   * Se probó el flujo completo: registro desde el frontend → envío al backend → persistencia en PostgreSQL → redirección a la galería.
+* 🔒 Validaciones adicionales:
+   * Test manual de usabilidad en navegador (interfaz fluida, redirección correcta).
+## Navegación 
 
 **⬅️ Volver a:** [[Home]]  
 **⬅️ Volver a:** [[Hito_2]]  
