@@ -6,9 +6,9 @@
   - [⚙️ Arquitectura General](#️-arquitectura-general)
   - [🧱 Base de Datos](#-base-de-datos)
   - [💻 Frontend](#-frontend)
-> Página Principal del Sitio Web
-  - [🔌 Backend](#-backend)
->  [📊 Modelo ER](#-modelo-er)
+     - Página Principal del Sitio Web
+  - [🔌Backend](#-backend)
+     - [📊 Modelo ER](#-modelo-er)
   - [🧪 Pruebas y Validaciones](#-pruebas-y-validaciones)
 - [Navegación](#navegación)
 
