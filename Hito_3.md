@@ -3,7 +3,7 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [💻 Frontend](#frontend)
+  - [💻 Frontend](#-frontend)
      - 🎥 Evidencia Visual
   - [🔌Backend](#backend)
      - 🧱 Base de Datos
