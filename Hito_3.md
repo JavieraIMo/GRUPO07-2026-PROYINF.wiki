@@ -44,3 +44,11 @@ Principales características:
 El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la estructura inicial del sistema.  
 Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.  
 Además, se elaboró un Modelo Entidad-Relación (E-R) que representa las conexiones entre las tablas principales.
+
+## Navegación
+
+**⬅️ Volver a:** [[Home]]  
+**⬅️ Volver a:** [[Hito_2]]  
+**➡️ Siguiente hito:** [[Hito 4]] *(próximo entregable)*
+
+---
