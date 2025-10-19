@@ -21,7 +21,7 @@ Se validó la persistencia de los datos, la autenticación de usuarios y la comu
 
 **Entregables principales:**
 - Funcionalidad completa de Registro e Inicio de Sesión  
-- Script SQL con la creación de tablas (`sistema_prestamos.sql`)  
+- Script SQL con la creación de tablas (`hu1_schema.sql`)  
 - Conexión Docker-PostgreSQL configurada en `docker-compose.yml`  
 - Páginas React para login y registro  
 - Pruebas de integración entre frontend, backend y base de datos  
