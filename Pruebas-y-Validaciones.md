@@ -45,3 +45,5 @@ El formulario incluye todos los campos requeridos (nombre, apellido, email, cont
 
 Se verificó que los datos se almacenan correctamente en la base de datos PostgreSQL, con la contraseña encriptada, y que el sistema muestra un mensaje de registro exitoso.
 Además, se confirmó el inicio de sesión y la redirección al perfil del usuario, completando así el flujo funcional esperado.
+
+**⬅️ Volver a:** [[Hito_3]]  
