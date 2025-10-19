@@ -55,6 +55,6 @@ Modelado visual de los flujos de interacción entre actores y el sistema.
 
 **⬅️ Volver a:** [[Home]]  
 **⬅️ Volver a:** [[Hito_1]]  
-**➡️ Siguiente hito:** [[Hito 3]] *(próximo entregable)*
+**➡️ Siguiente hito:** [[Hito_3]] *(próximo entregable)*
 
 ---
