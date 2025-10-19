@@ -38,7 +38,8 @@ El sistema valida los datos contra la base de datos y permite el acceso al usuar
 Esta pantalla confirma el flujo completo desde el registro hasta la autenticación del usuario.
 
 ### 🧩 Conclusión de las pruebas
-Las pruebas confirman que el sistema cumple con los criterios de aceptación definidos en la historia de usuario HU-1.
+Las pruebas confirman que el sistema cumple con los criterios de aceptación definidos en la historia de usuario HU-1.  
+
 En conclusión, la HU-1 se ha validado correctamente cumpliendo los criterios de aceptación definidos.
 El formulario incluye todos los campos requeridos (nombre, apellido, email, contraseña, teléfono y RUT) y aplica las validaciones necesarias, como correo único, formato de RUT y seguridad de contraseña.
 
