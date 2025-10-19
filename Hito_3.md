@@ -5,7 +5,7 @@
 - [Documentación Detallada](#documentación-detallada)
   - [💻 Frontend](#-frontend)
      - 🎥 Evidencia Visual
-  - [🔌Backend](#-backend)
+  - [🔌Backend](#backend)
      - 🧱 Base de Datos
      - 📊 Modelo ER
   - [🧪 Pruebas y Validaciones](#-pruebas-y-validaciones)
