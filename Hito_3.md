@@ -3,7 +3,6 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [⚙️ Arquitectura General](#️-arquitectura-general)
   - [🧱 Base de Datos](#-base-de-datos)
   - [💻 Frontend](#-frontend)
      - Página Principal del Sitio Web
@@ -32,14 +31,5 @@ Se validó la persistencia de los datos, la autenticación de usuarios y la comu
 
 ## Documentación Detallada
 
-### ⚙️ Arquitectura General
 
-El sistema se estructuró en tres capas principales, todas ejecutadas mediante contenedores Docker:
-
-- **Frontend:** React (interfaz de usuario)
-- **Backend:** Node.js + Express (API REST)
-- **Base de datos:** PostgreSQL
-- **Orquestador:** Docker Compose
-
-**Estructura de carpetas:**
 
