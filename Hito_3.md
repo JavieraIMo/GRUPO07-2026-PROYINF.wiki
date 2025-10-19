@@ -32,7 +32,7 @@ Se validó la persistencia de los datos, la autenticación de usuarios y la comu
 
 ### 💻 Frontend
 El frontend fue desarrollado con React, creando una interfaz moderna y funcional.
-Se implementaron componentes reutilizables para cada vista y se integró la comunicación con el backend.
+Se implementaron componentes reutilizables para cada vista y se integró la comunicación con el backend.  
 Principales características:
 
 * Página principal con navegación hacia las secciones del sistema.
@@ -41,6 +41,6 @@ Principales características:
 
 ### 🧱 Base de Datos
 
-El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la estructura inicial del sistema.
-Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.
+El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la estructura inicial del sistema.  
+Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.  
 Además, se elaboró un Modelo Entidad-Relación (E-R) que representa las conexiones entre las tablas principales.
