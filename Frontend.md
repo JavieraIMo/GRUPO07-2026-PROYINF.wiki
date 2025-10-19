@@ -19,3 +19,5 @@ Contiene campos básicos como nombre, correo electrónico y contraseña, con val
 ![image (2)](https://github.com/user-attachments/assets/d030d554-c639-4d38-adf6-7e87ef0e6e01)
 Vista de inicio de sesión para usuarios registrados.
 Permite autenticar credenciales contra el backend y redirige a la página de préstamos una vez validado.
+
+**⬅️ Volver a:** [[Hito_3]]  
