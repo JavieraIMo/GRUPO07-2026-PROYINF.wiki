@@ -1,7 +1,8 @@
+## 🧱 Base de Datos
+
 El backend se desarrolló estando conectado a una base de datos PostgreSQL mediante Docker Compose.
 El objetivo de esta parte es garantizar la comunicación entre los servicios y la correcta persistencia de los datos de registro enviados desde el frontend.
 
-## 🧱 Base de Datos
 A continuación, se presentan evidencias visuales del funcionamiento del backend y de la base de datos PostgreSQL.
 Las pruebas se realizaron sobre la tabla cliente, la cual almacena la información de los usuarios registrados en el sistema.
 
