@@ -41,7 +41,7 @@ Principales características:
 
 ### 🔌[[Backend]]
 
-El script SQL se encuentra en `backend/db/servicio_prestamos.sql` y define la estructura inicial del sistema.  
+El script SQL se encuentra en `backend/sql/hu1_schema.sql` y define la estructura inicial del sistema.  
 Este archivo define las tablas y relaciones del sistema, permitiendo una estructura relacional consistente.  
 Además, se elaboró un Modelo Entidad-Relación (E-R) que representa las conexiones entre las tablas principales.
 
