@@ -3,10 +3,10 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [🧱 Base de Datos](#-base-de-datos)
   - [💻 Frontend](#-frontend)
      - 🎥 Evidencia Visual
   - [🔌Backend](#-backend)
+     - 🧱 Base de Datos
      - 📊 Modelo ER
   - [🧪 Pruebas y Validaciones](#-pruebas-y-validaciones)
 - [Navegación](#navegación)
