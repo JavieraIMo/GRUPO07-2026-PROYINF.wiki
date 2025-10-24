@@ -69,6 +69,6 @@ Modelado visual de los principales flujos de interacción entre los usuarios y e
 
 **⬅️ Volver a:** [[Home]]  
 **⬅️ Volver a:** [[Hito_1]]  
-**➡️ Siguiente hito:** [[Hito_3]] *(próximo entregable)*
+**➡️ Siguiente hito:** [[Hito_3]]
 
 ---
