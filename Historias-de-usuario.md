@@ -1,156 +1,179 @@
-# 📖 Historias de Usuario 
+# 📖 Historias de Usuario
 
-## Simulación de Préstamos
+Definición funcional del módulo de **Simulación y Gestión de Préstamos**, orientada a la **generación de valor medible** en atracción, conversión y retención de usuarios.  
+Cada historia sigue el formato *Como [actor], quiero [acción], para [objetivo]*, con criterios de aceptación verificables y valor comercial explícito.
 
-- **HU1: Simulación Básica (Usuario Anónimo)**  
+---
+
+## 💡 Simulación de Préstamos
+
+### **HU1: Simulación Básica (Usuario Anónimo)**
 Como **visitante no registrado**  
 Quiero **simular un préstamo básico**  
 Para **conocer las condiciones antes de registrarme**
 
-**Criterios de Aceptación**  
-- [x] Simulación sin necesidad de registro  
-- [x] Inputs: monto ($100.000 - $50.000.000), plazo (12,24,36,48,60 meses)  
-- [x] Cálculo automático de cuota mensual  
-- [x] Mostrar total a pagar e intereses  
-- [x] Tasa fija del 8% anual  
-- [x] Formato CLP  
+**Criterios de Aceptación**
+- [ ] Permite simular sin registro previo  
+- [ ] Inputs: monto ($100.000 - $50.000.000) y plazo (12, 24, 36, 48, 60 meses)  
+- [ ] Cálculo automático de cuota mensual  
+- [ ] Muestra total a pagar e intereses  
+- [ ] Tasa fija del 8% anual  
+- [ ] Resultados en formato CLP  
 
-**💼 Valor para el negocio:** Atrae nuevos usuarios sin fricción inicial y genera leads para el registro.
+**💼 Valor para el negocio:** Aumenta la captación de leads mediante una experiencia sin fricción inicial.
 
 ---
 
-- **HU2: Simulación Avanzada (Usuario Registrado)**  
+### **HU2: Simulación Avanzada Interna (sin verificación crediticia)**
 Como **usuario logueado**  
-Quiero **realizar simulaciones detalladas**  
-Para **obtener información más precisa y guardar mis consultas**
+Quiero **realizar simulaciones avanzadas usando mis propios datos**  
+Para **obtener resultados más precisos sin validaciones externas**
 
-**Criterios de Aceptación**  
-- [ ] Todas las funciones de simulación básica  
-- [ ] Tipos de préstamo: personal, auto, hipotecario, empresarial  
-- [ ] Tasas diferenciadas por tipo de préstamo  
+**Criterios de Aceptación**
+- [ ] Incluye todas las funciones de la simulación básica (HU1)  
+- [ ] Tipos de préstamo: personal, automotriz, hipotecario, empresarial  
+- [ ] Tasas diferenciadas por tipo de préstamo (definidas internamente)  
 - [ ] Tabla de amortización (primeros 12 meses)  
-- [ ] Guardar simulación automáticamente  
-- [ ] Resultados formateados y detallados  
+- [ ] Guardado automático de simulaciones  
+- [ ] Resultados con formato detallado en CLP  
 
-**💼 Valor para el negocio:** Permite segmentar usuarios y generar data para ofertas personalizadas.
+**💼 Valor para el negocio:** Facilita la segmentación y genera data útil sin fricción ni dependencias externas.
 
 ---
 
-- **HU3: Historial de Simulaciones**  
+### **HU3: Simulación Avanzada con Validación Crediticia (con DICOM o scoring)**
+Como **usuario registrado**  
+Quiero **realizar una simulación que considere mi información crediticia real**  
+Para **recibir resultados personalizados y una preaprobación técnica**
+
+**Criterios de Aceptación**
+- [ ] Solicita consentimiento para consultar información crediticia  
+- [ ] Integración con DICOM u otra fuente de scoring  
+- [ ] Ajuste de tasa y condiciones según perfil crediticio  
+- [ ] Resultado indica “preaprobado” o “sujeto a revisión”  
+- [ ] Enlace directo a la solicitud formal (HU5)  
+
+**💼 Valor para el negocio:** Aumenta la tasa de conversión mediante simulaciones realistas y confianza en el proceso.
+
+---
+
+### **HU4: Historial de Simulaciones**
 Como **usuario logueado**  
-Quiero **ver mis simulaciones anteriores**  
-Para **comparar opciones y tomar mejores decisiones**
+Quiero **visualizar mis simulaciones previas**  
+Para **comparar opciones y optimizar mi decisión de crédito**
 
-**Criterios de Aceptación**  
-- [ ] Lista de simulaciones ordenadas por fecha  
-- [ ] Filtros por monto, fecha, tipo de préstamo  
-- [ ] Ver detalles de simulación específica  
+**Criterios de Aceptación**
+- [ ] Listado ordenado por fecha  
+- [ ] Filtros por monto, tipo de préstamo y fecha  
+- [ ] Acceso a detalles de cada simulación  
 
-**💼 Valor para el negocio:** Aumenta la retención y fomenta la conversión de simulaciones a solicitudes reales.
+**💼 Valor para el negocio:** Potencia la retención y fomenta la conversión desde simulaciones hacia solicitudes reales.
 
 ---
 
-## Conversión y Seguimiento
+## 🚀 Conversión y Seguimiento
 
-- **HU4: Solicitud de Préstamo**  
-Como **usuario que simuló un préstamo**  
-Quiero **aplicar formalmente al préstamo**  
-Para **obtener el dinero en mi cuenta**
+### **HU5: Solicitud de Préstamo**
+Como **usuario que realizó una simulación**  
+Quiero **enviar una solicitud formal de préstamo**  
+Para **recibir el dinero en mi cuenta**
 
-**Criterios de Aceptación**  
-- [ ] Formulario con datos personales + préstamo  
+**Criterios de Aceptación**
+- [ ] Formulario con datos personales y del préstamo  
 - [ ] Validación de campos obligatorios  
-- [ ] Confirmación de envío exitoso  
+- [ ] Confirmación visual del envío exitoso  
 - [ ] Registro de la solicitud en el sistema  
 
-**💼 Valor para el negocio:** Genera ingresos directos al convertir simulaciones en solicitudes reales.
+**💼 Valor para el negocio:** Genera ingresos directos mediante la conversión de leads en clientes activos.
 
 ---
 
-- **HU5: Preaprobación Automática**  
+### **HU6: Preaprobación Automática**
 Como **usuario que simuló un préstamo**  
-Quiero **recibir una preaprobación instantánea basada en mis datos**  
-Para **saber si califico sin pasar por todo el proceso manual**
+Quiero **recibir una preaprobación inmediata**  
+Para **saber si califico sin completar todo el proceso manual**
 
-**Criterios de Aceptación**  
-- [ ] Cálculo de puntaje basado en ingresos y monto solicitado  
-- [ ] Mensaje de “preaprobado” o “en revisión”  
-- [ ] Opción para avanzar a la solicitud formal (HU4)  
+**Criterios de Aceptación**
+- [ ] Evaluación automática basada en ingresos y monto solicitado  
+- [ ] Mensaje de resultado: “preaprobado” o “en revisión”  
+- [ ] Enlace directo para completar la solicitud formal (HU5)  
 
-**💼 Valor para el negocio:** Mejora la conversión al ofrecer respuestas inmediatas y reducir la incertidumbre del cliente.
+**💼 Valor para el negocio:** Aumenta la tasa de conversión al reducir la incertidumbre y acelerar el proceso.
 
 ---
 
-- **HU6: Notificaciones y Seguimiento de Solicitudes**  
+### **HU7: Notificaciones y Seguimiento de Solicitudes**
 Como **usuario que aplicó a un préstamo**  
-Quiero **recibir notificaciones del estado de mi solicitud**  
-Para **saber en qué etapa se encuentra mi préstamo**
+Quiero **recibir notificaciones sobre el estado de mi solicitud**  
+Para **mantenerme informado en cada etapa del proceso**
 
-**Criterios de Aceptación**  
+**Criterios de Aceptación**
 - [ ] Estados: Recibida, En evaluación, Aprobada, Rechazada  
-- [ ] Notificaciones vía email o panel del usuario  
+- [ ] Notificaciones vía correo electrónico y panel del usuario  
 
-**💼 Valor para el negocio:** Fideliza usuarios y reduce la carga del soporte al mantenerlos informados.
+**💼 Valor para el negocio:** Fideliza clientes y disminuye la carga de soporte al ofrecer información proactiva.
 
 ---
 
-- **HU7: Recomendaciones Personalizadas**  
+### **HU8: Recomendaciones Personalizadas**
 Como **usuario registrado**  
-Quiero **recibir sugerencias de préstamos o mejoras basadas en mi historial**  
+Quiero **recibir sugerencias de préstamos o mejoras según mi historial**  
 Para **elegir la opción más conveniente para mí**
 
-**Criterios de Aceptación**  
-- [ ] Recomendaciones según historial de simulaciones  
-- [ ] Mostrar tasas o plazos sugeridos  
-- [ ] Botón “Simular nuevamente”  
+**Criterios de Aceptación**
+- [ ] Recomendaciones basadas en historial de simulaciones  
+- [ ] Muestra tasas o plazos sugeridos  
+- [ ] Botón “Simular nuevamente” para acción inmediata  
 
-**💼 Valor para el negocio:** Aumenta la retención y el ticket promedio al promover nuevas simulaciones.
+**💼 Valor para el negocio:** Aumenta la retención y el ticket promedio al incentivar nuevas simulaciones o upgrades.
 
 ---
 
-- **HU8: Campañas de Retención**  
+### **HU9: Campañas de Retención**
 Como **usuario inactivo**  
 Quiero **recibir recordatorios o promociones personalizadas**  
-Para **motivarme a volver y completar una solicitud**
+Para **volver a usar la plataforma o completar una solicitud pendiente**
 
-**Criterios de Aceptación**  
+**Criterios de Aceptación**
 - [ ] Envío automático de correos a usuarios inactivos por 30 días  
-- [ ] Mensajes con tasas promocionales  
+- [ ] Mensajes con beneficios o tasas promocionales  
 
-**💼 Valor para el negocio:** Incrementa la tasa de retorno y convierte usuarios dormidos en clientes activos.
+**💼 Valor para el negocio:** Reactiva usuarios dormidos y mejora la tasa de retorno al sistema.
 
 ---
 
 ## 🧭 Priorización de Historias
 
-| Prioridad | Historia | Justificación |
-|------------|-----------|----------------|
-| Alta | HU1 | Genera interés inicial y atrae leads |
-| Alta | HU2 | Segmenta usuarios y guarda información útil |
-| Alta | HU4 | Genera ingresos directos |
-| Media | HU5 | Mejora la conversión con preaprobaciones rápidas |
-| Media | HU6 | Fideliza y reduce carga de soporte |
-| Media | HU7 | Retención mediante personalización |
-| Baja | HU8 | Mejora retención a largo plazo |
+| Prioridad | Historia |                              Justificación                                |
+|-----------|----------|---------------------------------------------------------------------------|
+| **Alta**  | **HU1**  | Genera interés inicial y atrae nuevos leads                               |
+| **Alta**  | **HU2**  | Permite segmentación y registro de datos clave sin fricción               |
+| **Alta**  | **HU4**  | Incrementa retención y engagement al ofrecer trazabilidad de simulaciones |
+| **Alta**  | **HU5**  | Impacto directo en ingresos al convertir simulaciones en solicitudes      |
+| **Media** | **HU3**  | Aumenta la conversión con validación crediticia real                      |
+| **Media** | **HU6**  | Mejora la conversión con respuesta inmediata                              |
+| **Media** | **HU7**  | Fideliza usuarios y reduce carga de soporte con transparencia del proceso |
+| **Media** | **HU8**  | Fortalece la retención mediante personalización de recomendaciones        |
+| **Baja**  | **HU9**  | Favorece la reactivación de usuarios a largo plazo                        |
 
 ---
 
 ## 🎯 Criterios de Éxito del Proyecto
 
-1. **Flujo completo de préstamo funcional**  
-   - Un usuario puede simular, registrarse, y solicitar un préstamo exitosamente.
+1. **Flujo completo de préstamo operativo**  
+   - El usuario puede simular, registrarse y solicitar un préstamo exitosamente.  
 
-2. **Simulaciones precisas y almacenadas correctamente**  
-   - Los cálculos de intereses y cuotas son coherentes; las simulaciones quedan registradas.
+2. **Simulaciones precisas y persistentes**  
+   - Los cálculos son coherentes y se almacenan correctamente en el sistema.  
 
-3. **Solicitud de préstamo enviada exitosamente (HU4)**  
-   - Validación completa y confirmación visual o por correo.
+3. **Solicitud formal validada y registrada (HU5)**  
+   - El envío es exitoso y se notifica al usuario.  
 
-4. **Seguimiento automatizado de solicitudes (HU6)**  
-   - Estados actualizados y notificaciones activas.
+4. **Seguimiento automatizado (HU7)**  
+   - Estados actualizados con notificaciones activas.  
 
-5. **Recomendaciones personalizadas y retención efectiva**  
-   - Usuarios reciben sugerencias o promociones relevantes que aumentan el retorno.
+5. **Recomendaciones y retención efectivas**  
+   - Los usuarios reciben sugerencias relevantes que impulsan nuevas simulaciones.  
 
-6. **Métricas del MVP cumplidas**  
-   - HU1, HU2, HU4 y HU5 operativas en entorno de prueba.
+6. **Cumplimiento de métricas del MVP**  
+   - Historias HU1, HU2, HU4, HU8 y HU9 plenamente funcionales en entorno de prueba.
