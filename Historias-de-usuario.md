@@ -1,57 +1,11 @@
-# 📖 Historias de Usuario
-
-## Gestión de Usuarios
-
-- **HU-1: Registro de Usuario**  
-Como **usuario interesado en préstamos**  
-Quiero **poder registrarme en la plataforma**  
-Para **acceder a simulaciones personalizadas y guardar mi historial**
-
-**Criterios de Aceptación**  
-- [ ] Formulario con campos: nombre, apellido, email, contraseña, teléfono, RUT  
-- [ ] Validación de email único  
-- [ ] Contraseña con al menos 6 caracteres (mayúscula, minúscula, número)  
-- [ ] Validación de formato RUT chileno  
-- [ ] Encriptación segura de contraseña  
-- [ ] Confirmación de registro exitoso  
-
----
-
-- **HU-2: Inicio de Sesión**  
-Como **usuario registrado**  
-Quiero **iniciar sesión en la plataforma**  
-Para **acceder a mis simulaciones y datos guardados**
-
-**Criterios de Aceptación**  
-- [ ] Login con email y contraseña  
-- [ ] Validación de credenciales  
-- [ ] Modal de login accesible y usable  
-- [ ] Redirección automática tras login exitoso  
-- [ ] Manejo de errores claros en autenticación  
-- [ ] Token JWT para sesión segura  
-
----
-
-- **HU-3: Gestión de Perfil**  
-Como **usuario logueado**  
-Quiero **ver y actualizar mi información personal**  
-Para **mantener mis datos actualizados y mejorar las ofertas de préstamos**
-
-**Criterios de Aceptación**  
-- [ ] Ver información personal actual  
-- [ ] Editar: nombre, apellido, teléfono, fecha de nacimiento  
-- [ ] Agregar ingresos mensuales (opcional)  
-- [ ] Ver historial de simulaciones  
-- [ ] Cerrar sesión de forma segura  
-
----
+# 📖 Historias de Usuario 
 
 ## Simulación de Préstamos
 
-- **HU-4: Simulación Básica (Usuario Anónimo)**  
+- **HU1: Simulación Básica (Usuario Anónimo)**  
 Como **visitante no registrado**  
 Quiero **simular un préstamo básico**  
-Para **conocer las condiciones antes de registrarme**  
+Para **conocer las condiciones antes de registrarme**
 
 **Criterios de Aceptación**  
 - [ ] Simulación sin necesidad de registro  
@@ -61,12 +15,14 @@ Para **conocer las condiciones antes de registrarme**
 - [ ] Tasa fija del 8% anual  
 - [ ] Formato CLP  
 
+**💼 Valor para el negocio:** Atrae nuevos usuarios sin fricción inicial y genera leads para el registro.
+
 ---
 
-- **HU-5: Simulación Avanzada (Usuario Registrado)**  
+- **HU2: Simulación Avanzada (Usuario Registrado)**  
 Como **usuario logueado**  
 Quiero **realizar simulaciones detalladas**  
-Para **obtener información más precisa y guardar mis consultas**  
+Para **obtener información más precisa y guardar mis consultas**
 
 **Criterios de Aceptación**  
 - [ ] Todas las funciones de simulación básica  
@@ -76,44 +32,30 @@ Para **obtener información más precisa y guardar mis consultas**
 - [ ] Guardar simulación automáticamente  
 - [ ] Resultados formateados y detallados  
 
+**💼 Valor para el negocio:** Permite segmentar usuarios y generar data para ofertas personalizadas.
+
 ---
 
-- **HU-6: Historial de Simulaciones**  
+- **HU3: Historial de Simulaciones**  
 Como **usuario logueado**  
 Quiero **ver mis simulaciones anteriores**  
-Para **comparar opciones y tomar mejores decisiones**  
+Para **comparar opciones y tomar mejores decisiones**
 
 **Criterios de Aceptación**  
 - [ ] Lista de simulaciones ordenadas por fecha  
-- [ ] Paginación (10 por página)  
 - [ ] Filtros por monto, fecha, tipo de préstamo  
 - [ ] Ver detalles de simulación específica  
-- [ ] (Futuro) Exportar simulación  
+
+**💼 Valor para el negocio:** Aumenta la retención y fomenta la conversión de simulaciones a solicitudes reales.
 
 ---
 
-## Interfaz y Experiencia de Usuario
+## Conversión y Seguimiento
 
-- **HU-7: Página de Inicio Atractiva**  
-Como **visitante nuevo**  
-Quiero **entender rápidamente qué ofrece la plataforma**  
-Para **decidir si me interesa usar el servicio**  
-
-**Criterios de Aceptación**  
-- [ ] Hero section con mensaje claro  
-- [ ] Call-to-action para comenzar simulación  
-- [ ] Características destacadas del servicio  
-- [ ] Diseño estilo bancario profesional  
-- [ ] (Futuro) Testimonios o beneficios  
-
----
-
-## Futuro: Aplicación Formal de Préstamos
-
-- **HU-8: Solicitud de Préstamo**  
+- **HU4: Solicitud de Préstamo**  
 Como **usuario que simuló un préstamo**  
 Quiero **aplicar formalmente al préstamo**  
-Para **obtener el dinero en mi cuenta**  
+Para **obtener el dinero en mi cuenta**
 
 **Criterios de Aceptación**  
 - [ ] Formulario con datos personales + préstamo  
@@ -121,40 +63,94 @@ Para **obtener el dinero en mi cuenta**
 - [ ] Confirmación de envío exitoso  
 - [ ] Registro de la solicitud en el sistema  
 
----
-
-# Priorización de Historias
-
-### MVP (Mínimo Producto Viable)  
-- HU-1, HU-2, HU-3 → Gestión de Usuarios  
-- HU-4, HU-5 → Simulaciones básica y avanzada  
-- HU-7 → Interfaz responsive  
+**💼 Valor para el negocio:** Genera ingresos directos al convertir simulaciones en solicitudes reales.
 
 ---
 
-# Criterios de Éxito del Proyecto
+- **HU5: Preaprobación Automática**  
+Como **usuario que simuló un préstamo**  
+Quiero **recibir una preaprobación instantánea basada en mis datos**  
+Para **saber si califico sin pasar por todo el proceso manual**
+
+**Criterios de Aceptación**  
+- [ ] Cálculo de puntaje basado en ingresos y monto solicitado  
+- [ ] Mensaje de “preaprobado” o “en revisión”  
+- [ ] Opción para avanzar a la solicitud formal (HU4)  
+
+**💼 Valor para el negocio:** Mejora la conversión al ofrecer respuestas inmediatas y reducir la incertidumbre del cliente.
+
+---
+
+- **HU6: Notificaciones y Seguimiento de Solicitudes**  
+Como **usuario que aplicó a un préstamo**  
+Quiero **recibir notificaciones del estado de mi solicitud**  
+Para **saber en qué etapa se encuentra mi préstamo**
+
+**Criterios de Aceptación**  
+- [ ] Estados: Recibida, En evaluación, Aprobada, Rechazada  
+- [ ] Notificaciones vía email o panel del usuario  
+
+**💼 Valor para el negocio:** Fideliza usuarios y reduce la carga del soporte al mantenerlos informados.
+
+---
+
+- **HU7: Recomendaciones Personalizadas**  
+Como **usuario registrado**  
+Quiero **recibir sugerencias de préstamos o mejoras basadas en mi historial**  
+Para **elegir la opción más conveniente para mí**
+
+**Criterios de Aceptación**  
+- [ ] Recomendaciones según historial de simulaciones  
+- [ ] Mostrar tasas o plazos sugeridos  
+- [ ] Botón “Simular nuevamente”  
+
+**💼 Valor para el negocio:** Aumenta la retención y el ticket promedio al promover nuevas simulaciones.
+
+---
+
+- **HU8: Campañas de Retención**  
+Como **usuario inactivo**  
+Quiero **recibir recordatorios o promociones personalizadas**  
+Para **motivarme a volver y completar una solicitud**
+
+**Criterios de Aceptación**  
+- [ ] Envío automático de correos a usuarios inactivos por 30 días  
+- [ ] Mensajes con tasas promocionales  
+
+**💼 Valor para el negocio:** Incrementa la tasa de retorno y convierte usuarios dormidos en clientes activos.
+
+---
+
+## 🧭 Priorización de Historias
+
+| Prioridad | Historia | Justificación |
+|------------|-----------|----------------|
+| Alta | HU1 | Genera interés inicial y atrae leads |
+| Alta | HU2 | Segmenta usuarios y guarda información útil |
+| Alta | HU4 | Genera ingresos directos |
+| Media | HU5 | Mejora la conversión con preaprobaciones rápidas |
+| Media | HU6 | Fideliza y reduce carga de soporte |
+| Media | HU7 | Retención mediante personalización |
+| Baja | HU8 | Mejora retención a largo plazo |
+
+---
+
+## 🎯 Criterios de Éxito del Proyecto
 
 1. **Flujo completo de préstamo funcional**  
-   - Un usuario puede simular un préstamo, registrarse, iniciar sesión y enviar una solicitud formal sin errores.  
+   - Un usuario puede simular, registrarse, y solicitar un préstamo exitosamente.
 
-2. **Gestión de usuarios estable y segura**  
-   - Los registros, inicios de sesión y ediciones de perfil funcionan correctamente.  
-   - Las contraseñas están encriptadas y los tokens JWT se manejan de forma segura.  
+2. **Simulaciones precisas y almacenadas correctamente**  
+   - Los cálculos de intereses y cuotas son coherentes; las simulaciones quedan registradas.
 
-3. **Simulaciones precisas y almacenadas correctamente**  
-   - Los cálculos de intereses, cuotas y montos totales se muestran de forma coherente tanto en simulaciones básicas como avanzadas.  
-   - Los usuarios logueados pueden acceder a su historial de simulaciones previas.  
+3. **Solicitud de préstamo enviada exitosamente (HU4)**  
+   - Validación completa y confirmación visual o por correo.
 
-4. **Solicitud de préstamo enviada exitosamente (HU-8)**  
-   - El formulario de solicitud valida correctamente los campos obligatorios.  
-   - Los datos se registran correctamente en la base de datos.  
-   - El usuario recibe una confirmación visual y/o correo electrónico tras enviar la solicitud.  
+4. **Seguimiento automatizado de solicitudes (HU6)**  
+   - Estados actualizados y notificaciones activas.
 
-5. **Interfaz clara, profesional y atractiva**  
-   - La página de inicio comunica claramente la propuesta de valor del sistema.  
-   - La navegación es intuitiva para usuarios nuevos y registrados.  
-   - El diseño es responsive y mantiene coherencia visual en todo el flujo.  
+5. **Recomendaciones personalizadas y retención efectiva**  
+   - Usuarios reciben sugerencias o promociones relevantes que aumentan el retorno.
 
-6. **Métricas de validación del MVP**  
-   - 100% de las historias del MVP completadas (**HU-1 a HU-5 + HU-7**).  
-   - Al menos una **solicitud de préstamo completada exitosamente (HU-8)**.  
+6. **Métricas del MVP cumplidas**  
+   - HU1, HU2, HU4 y HU5 operativas en entorno de prueba.
