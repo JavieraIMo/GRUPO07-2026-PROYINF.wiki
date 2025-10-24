@@ -32,22 +32,23 @@ Asegurar una comprensión clara de cómo la plataforma aporta valor tanto al usu
 Definición funcional del sistema desde la perspectiva de los actores involucrados, centrada en la **generación de valor medible**.
 
 **Contenido:**
-- 8 historias de usuario con impacto en conversión, retención y seguimiento  
+- 9 historias de usuario con impacto en atracción, conversión, retención y seguimiento  
 - Formato estándar: *Como [actor], quiero [acción], para [objetivo]*  
-- Priorización según valor comercial y aporte al MVP  
-- Criterios de aceptación claros y verificables  
+- Priorización basada en valor comercial y aporte al MVP  
+- Criterios de aceptación claros, verificables y trazables con los objetivos del negocio  
 
 **Historias clave incluidas:**
-- HU1: Simulación básica (atracción de leads)  
-- HU2: Simulación avanzada (registro y segmentación)  
-- HU3: Historial de simulaciones (retención)  
-- HU4: Solicitud formal de préstamo (conversión directa)  
-- HU5: Preaprobación automática (mejora de conversión)  
-- HU6: Notificaciones y seguimiento (fidelización)  
-- HU7: Recomendaciones personalizadas (retención)  
-- HU8: Campañas de retención (reactivación de usuarios)
+- **HU1:** Simulación básica (atracción de leads)  
+- **HU2:** Simulación avanzada interna (registro y segmentación sin validación crediticia)  
+- **HU3:** Simulación avanzada con validación crediticia (integración DICOM o scoring)  
+- **HU4:** Historial de simulaciones (retención y análisis del usuario)  
+- **HU5:** Solicitud formal de préstamo (conversión directa)  
+- **HU6:** Preaprobación automática (mejora de conversión inmediata)  
+- **HU7:** Notificaciones y seguimiento (fidelización y transparencia)  
+- **HU8:** Recomendaciones personalizadas (retención activa)  
+- **HU9:** Campañas de retención (reactivación de usuarios inactivos)
 
-Cada Historia de Usuario presenta **criterios de aceptación específicos** que aseguran la trazabilidad entre la necesidad y su validación técnica.
+Cada Historia de Usuario presenta **criterios de aceptación específicos** que aseguran la trazabilidad entre la necesidad funcional y su validación técnica, contribuyendo al cumplimiento de los **criterios de éxito del MVP**.
 
 ---
 
