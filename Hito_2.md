@@ -12,42 +12,56 @@
 
 ## Resumen Ejecutivo
 
-Este hito se centra en la definición funcional del sistema mediante la identificación de requerimientos desde la perspectiva del usuario y la representación de las interacciones que son clave en el sistema. 
-Se diseñan historias de usuario, se establecen criterios de aceptación y se modelan los principales flujos mediante diagramas de secuencia.
+Este hito define los requerimientos funcionales del sistema mediante la identificación de necesidades clave de negocio y la representación de interacciones entre usuarios y plataforma.  
+Se levantaron historias de usuario con valor tangible para el negocio, criterios de aceptación verificables y diagramas de secuencia que reflejan los principales flujos operativos.
 
-El propósito de este entregable es asegurar que las necesidades del cliente hayan sido comprendidas correctamente y que exista una base estructurada para el diseño y desarrollo del sistema.
+**Objetivo principal:**  
+Asegurar una comprensión clara de cómo la plataforma aporta valor tanto al usuario final como a la institución, facilitando la priorización del desarrollo y la validación temprana del MVP.
 
 **Entregables principales:**
-- 10 historias de usuario priorizadas  
-- Criterios de aceptación asociados  
-- 3 diagramas de secuencia representativos del sistema  
-- Representación de flujos alternativos y principales
+- 8 historias de usuario priorizadas y con valor de negocio  
+- Criterios de aceptación definidos y trazables  
+- 3 diagramas de secuencia representativos de los flujos críticos  
+- Flujos alternativos y principales documentados  
 
 ---
 
-## Documentación
+## Documentación Detallada
 
 ### 🧩 [[Historias de Usuario]]
-Definición funcional del sistema desde la perspectiva de los actores involucrados.
+Definición funcional del sistema desde la perspectiva de los actores involucrados, centrada en la **generación de valor medible**.
 
 **Contenido:**
-- 10 historias de usuario completas  
-- Formato estándar (Como ... quiero ... para) 
-- Priorización y trazabilidad  
-- Relación actor-función
+- 8 historias de usuario con impacto en conversión, retención y seguimiento  
+- Formato estándar: *Como [actor], quiero [acción], para [objetivo]*  
+- Priorización según valor comercial y aporte al MVP  
+- Criterios de aceptación claros y verificables  
 
-Cada Historia de Usuario presenta al menos 2 Criterios de Aceptación, estos corresponden a las condiciones necesarias para validar el cumplimiento de cada HU.
+**Historias clave incluidas:**
+- HU1: Simulación básica (atracción de leads)  
+- HU2: Simulación avanzada (registro y segmentación)  
+- HU3: Historial de simulaciones (retención)  
+- HU4: Solicitud formal de préstamo (conversión directa)  
+- HU5: Preaprobación automática (mejora de conversión)  
+- HU6: Notificaciones y seguimiento (fidelización)  
+- HU7: Recomendaciones personalizadas (retención)  
+- HU8: Campañas de retención (reactivación de usuarios)
+
+Cada Historia de Usuario presenta **criterios de aceptación específicos** que aseguran la trazabilidad entre la necesidad y su validación técnica.
 
 ---
 
 ### 📊 [[Diagramas de Secuencia]]
-Modelado visual de los flujos de interacción entre actores y el sistema.
+Modelado visual de los principales flujos de interacción entre los usuarios y el sistema.
 
 **Contenido:**
-- 3 diagramas de secuencia basados en 4 Historias de Usuario  
-- Flujos normales y alternativos (uso de Alt)  
-- Participantes clave (internos y externos)  
-- Validación de coherencia con las HU
+- 3 diagramas de secuencia desarrollados a partir de HU críticas:  
+  - **Flujo de Simulación y Registro (HU1–HU2)**  
+  - **Flujo de Solicitud de Préstamo (HU4–HU5)**  
+  - **Flujo de Seguimiento y Notificaciones (HU6–HU7)**  
+- Representación de flujos normales y alternativos mediante bloques `alt`  
+- Actores: usuario anónimo, usuario registrado, sistema interno y administrador  
+- Validación de coherencia funcional con las HU definidas  
 
 ---
 
