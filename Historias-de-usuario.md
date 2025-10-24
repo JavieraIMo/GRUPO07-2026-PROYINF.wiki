@@ -8,12 +8,12 @@ Quiero **simular un préstamo básico**
 Para **conocer las condiciones antes de registrarme**
 
 **Criterios de Aceptación**  
-- [ ] Simulación sin necesidad de registro  
-- [ ] Inputs: monto ($100.000 - $50.000.000), plazo (12,24,36,48,60 meses)  
-- [ ] Cálculo automático de cuota mensual  
-- [ ] Mostrar total a pagar e intereses  
-- [ ] Tasa fija del 8% anual  
-- [ ] Formato CLP  
+- [x] Simulación sin necesidad de registro  
+- [x] Inputs: monto ($100.000 - $50.000.000), plazo (12,24,36,48,60 meses)  
+- [x] Cálculo automático de cuota mensual  
+- [x] Mostrar total a pagar e intereses  
+- [x] Tasa fija del 8% anual  
+- [x] Formato CLP  
 
 **💼 Valor para el negocio:** Atrae nuevos usuarios sin fricción inicial y genera leads para el registro.
 
