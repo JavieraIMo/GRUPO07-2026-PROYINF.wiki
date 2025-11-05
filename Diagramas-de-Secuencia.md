@@ -2,7 +2,7 @@
 
 ## Índice
 - [Contexto](#contexto)
-- [📊 Diagrama 1: Simulación de Préstamo](#-diagrama-1-simulación-de-préstamo)
+- [📊 Diagrama 1: Simulación Básica de Préstamo](#-diagrama-1-simulación-básica-de-préstamo)
 - [📊 Diagrama 2: Registro de Usuario](#-diagrama-2-registro-de-usuario)
 - [📊 Diagrama 3: Solicitud de Préstamo](#-diagrama-3-pago-de-cuota)
 - [Navegación](#navegación)
@@ -17,24 +17,32 @@ A continuación, se presentan los tres diagramas de secuencia desarrollados para
 
 ---
 
-## 📊 Diagrama 1: Registro de Usuario
+## 📊 Diagrama 1: Simulación Básica (Usuario Anónimo)
 
-**Descripción:**  
-Representa el proceso mediante el cual un nuevo cliente crea una cuenta para acceder al sistema. Se controla el flujo del proceso con Alt, en caso de que el usuario ya se encuentre en la Base de Datos de Registro.
+**Descripción:**
+Representa el proceso mediante el cual un visitante no registrado puede realizar una simulación de préstamo básica.
+El sistema calcula automáticamente la cuota mensual, el total a pagar e intereses, con una tasa fija del 8% anual, mostrando los resultados en formato CLP.
+No requiere autenticación ni registro previo.
 
 **Historia de Usuario Asociada:**
  
-HU-1: "Registro de Usuario"
+HU-1: Simulación Básica (Usuario Anónimo)
 
 **Elementos principales:**
-- Cliente / Usuario
-- Sistema de Registro
-- Base de Datos
+- Visitante / Usuario Anónimo
+- Sistema de Simulación
+- Motor de Cálculo de Préstamos
+
+**Flujo principal:**
+- El usuario ingresa monto y plazo.
+- El sistema valida que los valores estén en rango permitido.
+- Se calcula la cuota mensual y el total a pagar.
+- Se muestran los resultados al usuario.
 
 
 **Imagen del diagrama:**    
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/94216774-ad4c-4a24-bf39-ead982a6462b" />
+  <img width="850" alt="Diagrama de Secuencia 1" src="https://github.com/user-attachments/assets/1af7cf97-530a-4d67-9635-54b08bcc1788" />
 </div>
 
 ---
