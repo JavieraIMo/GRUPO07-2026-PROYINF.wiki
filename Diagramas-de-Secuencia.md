@@ -34,10 +34,10 @@ HU-1: Simulación Básica (Usuario Anónimo)
 - Motor de Cálculo de Préstamos
 
 **Flujo principal:**
-- El usuario ingresa monto y plazo.
-- El sistema valida que los valores estén en rango permitido.
-- Se calcula la cuota mensual y el total a pagar.
-- Se muestran los resultados al usuario.
+1.  El usuario ingresa monto y plazo.
+2.  El sistema valida que los valores estén en rango permitido.
+3.  Se calcula la cuota mensual y el total a pagar.
+4.  Se muestran los resultados al usuario.
 
 
 **Imagen del diagrama:**    
@@ -46,28 +46,45 @@ HU-1: Simulación Básica (Usuario Anónimo)
 </div>
 
 ---
-## 📊 Diagrama 2: Simulación de Préstamo
+## 📊 Diagrama 2: Simulación Avanzada (Interna y con Validación Crediticia)
 
 **Descripción:**  
-Representa el flujo en el que un cliente solicita simular un préstamo.
-Se incluyen las alternativas entre simulación básica y avanzada, así como el cálculo de cuotas y entrega de resultados.
+Representa el flujo en el que un usuario registrado realiza una **simulación avanzada de préstamo**, abarcando tanto el escenario **interno (HU2)** como el que incluye **validación crediticia (HU3)**.  
+El sistema coordina los módulos de tasas y, en caso de consentimiento, consulta fuentes externas (DICOM o Equifax) para ajustar las condiciones del préstamo según el perfil crediticio.
 
-**Historias de Usuarios Asociadas:**
- 
-HU-4 / HU-5: "Simulación Básica / Avanzada de Préstamos"
+**Historias de Usuario Asociadas:**
+
+- **HU-2:** Simulación Avanzada Interna (sin verificación crediticia)  
+- **HU-3:** Simulación Avanzada con Validación Crediticia (con DICOM o scoring)
 
 **Elementos principales:**
-- Cliente / Usuario
-- Sistema de Préstamos  
-- Entidad Financiera para Servicios relacionados a tasas de interés
-- Base de Datos
+- Usuario / Cliente  
+- Sistema de Simulación  
+- Módulo de Tasas Internas  
+- DICOM / Equifax (validación crediticia externa)  
+- Base de Datos  
+
+**Flujo principal (Simulación Avanzada Interna):**
+1. El usuario solicita una simulación avanzada indicando tipo de préstamo, monto y plazo.  
+2. El sistema obtiene la tasa correspondiente desde el módulo de tasas internas.  
+3. Se calculan las cuotas, intereses y se genera la tabla de amortización.  
+4. El sistema guarda la simulación en la base de datos.  
+5. Finalmente, se muestran los resultados detallados en CLP (tasa, cuotas, amortización).
+
+**Flujo alternativo (Simulación con Validación Crediticia):**
+1. El sistema solicita consentimiento al usuario para consultar su información crediticia.  
+2. Tras el consentimiento, el sistema consulta DICOM / Equifax.  
+3. Se recibe el estado crediticio y se ajusta la tasa según el perfil.  
+4. Se generan los cálculos actualizados y se guardan los resultados.  
+5. El sistema muestra la simulación ajustada, indicando si el usuario está **preaprobado** o **sujeto a revisión**, además de ofrecer un enlace hacia la solicitud formal de préstamo.
+
+
 
 **Imagen del diagrama:**  
 <div align="center">
-  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/7ef543c0-80cf-49b0-b214-f6aa140b64e0" />
+  <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/caa9875d-627d-4399-ba75-ac7817529a3b" />
 </div>
 ---
-
 ## 📊 Diagrama 3: Solicitud de Préstamo
 
 **Descripción:**  
@@ -82,7 +99,7 @@ Modela la interacción en la que el cliente solicita un préstamo a la entidad p
 
 **Historia de Usuario Asociada:**
  
-HU-8: "Solicitud de Préstamo"
+HU-5: "Solicitud de Préstamo"
 
 **Imagen del diagrama:**  
 <div align="center">
