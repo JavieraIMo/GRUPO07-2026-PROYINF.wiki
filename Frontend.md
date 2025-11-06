@@ -24,7 +24,7 @@ El sistema valida los datos ingresados antes de realizar el cálculo.
 ![image (4)](https://github.com/user-attachments/assets/ac882266-fb7b-48a5-be50-65590fccc2ff)
 
 Esta vista muestra la **fórmula financiera aplicada por el sistema** para calcular la **cuota mensual del préstamo**.  
-Se emplea el modelo de amortización clásico con **tasa fija del 8% anual**, expresado en términos mensuales, aplicando la ecuación mostrada en la imagen.
+Se emplea el modelo de amortización clásico con **tasa fija del 8% anual**, expresado en términos mensuales, aplicando la ecuación mostrada en la imagen.  
 Donde:  
 - **P** = monto solicitado  
 - **r** = tasa mensual (8% anual / 12)  
