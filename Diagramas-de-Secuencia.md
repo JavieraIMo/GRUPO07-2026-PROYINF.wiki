@@ -84,6 +84,8 @@ El sistema coordina los módulos de tasas y, en caso de consentimiento, consulta
 <div align="center">
   <img width="850" alt="Diagrama de Secuencia 2" src="https://github.com/user-attachments/assets/caa9875d-627d-4399-ba75-ac7817529a3b" />
 </div>
+
+
 ---
 ## 📊 Diagrama 3: Solicitud de Préstamo
 
