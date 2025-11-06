@@ -1,18 +1,22 @@
 ## 🎥 Evidencia Visual
-A continuación, se presentan capturas de las principales vistas desarrolladas para la HU-1: Registro de Usuario.
-Las pantallas fueron creadas con React y estilizadas con componentes reutilizables, siguiendo un diseño simple y funcional.
+A continuación, se presentan capturas de las principales vistas desarrolladas para la **HU-1: Simulación Básica (Usuario Anónimo)**.  
+Las pantallas fueron creadas con **React** y estilizadas con componentes reutilizables, siguiendo un diseño simple, limpio y funcional.
 ### 🖼️ 1. Página Principal
 > Capturas de la pantalla inicial (Home).
 ![image](https://github.com/user-attachments/assets/426f26c6-827f-49c0-8e6f-d5d42bc91a7d)
 ![image (1)](https://github.com/user-attachments/assets/bdd7e137-e6dc-47fb-bead-7c661cd5c95c)
-Página de inicio del sistema de préstamos, desde la cual el usuario puede acceder al formulario de registro o iniciar sesión.
-Se muestra la estructura general de navegación del frontend.
+Página de inicio del sistema de préstamos.  
+Desde aquí el usuario puede acceder directamente al **módulo de simulación básica**, sin necesidad de registro previo.  
+Se muestra la estructura general de navegación del frontend, con enlaces al simulador y otras secciones informativas.
 
-### 🖼️ 2. Formulario de Registro
-> Captura del formulario vacío, solo la interfaz, sin datos ingresados.
-![image (3)](https://github.com/user-attachments/assets/e7cd0e71-6c15-4793-9b75-0d2152ca825e)
-Vista del formulario de registro de nuevos usuarios.
-Contiene campos básicos como nombre, correo electrónico y contraseña, con validaciones integradas en el frontend.
+### 🖼️ 2. Formulario de Simulación Básica
+> Captura del formulario vacío, con campos disponibles para ingresar los datos del préstamo.
+
+![image (3)](https://github.com/user-attachments/assets/10a9f10d-921a-4576-8e63-29e54fd1f48e)
+
+Vista principal de la **Simulación Básica de Préstamos**.  
+El usuario ingresa el **monto solicitado** y el **plazo en meses**, dentro de los rangos definidos en los criterios de aceptación (100.000 a 50.000.000 CLP y 12 a 60 meses).  
+El sistema valida los datos ingresados antes de realizar el cálculo.
 
 ### 🖼️ 3. Formulario de Inicio de Sesión
 > Captura del formulario vacío, sin datos ingresados.
