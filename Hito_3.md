@@ -22,7 +22,7 @@ El sistema calcula la **cuota estimada** utilizando una tasa de interés predefi
 
 Además, se implementó un flujo general que valida el correcto funcionamiento de la plataforma: frontend, backend y base de datos conectados mediante **Docker Compose**.
 
-** 🧾 Entregables principales
+**🧾 Entregables principales**
 - Funcionalidad completa de simulación sin necesidad de registro  
 - Script SQL con la estructura base del sistema (`hu1_schema.sql`)  
 - Integración entre servicios (backend ↔ base de datos) con Docker Compose  
