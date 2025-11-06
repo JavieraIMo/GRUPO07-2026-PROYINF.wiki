@@ -15,7 +15,7 @@ Se muestra la estructura general de navegación del frontend, con enlaces al sim
 ![image (3)](https://github.com/user-attachments/assets/10a9f10d-921a-4576-8e63-29e54fd1f48e)
 
 Vista principal de la **Simulación Básica de Préstamos**.  
-El usuario ingresa el **monto solicitado** y el **plazo en meses**, dentro de los rangos definidos en los criterios de aceptación (100.000 a 50.000.000 CLP y 12 a 60 meses).  
+El usuario ingresa el monto solicitado y el plazo en meses, dentro de los rangos definidos en los criterios de aceptación (100.000 a 50.000.000 CLP y 12 a 60 meses).  
 El sistema valida los datos ingresados antes de realizar el cálculo.
 
 ### 🖼️ 3. Fórmula de Cálculo de la Simulación
@@ -24,8 +24,7 @@ El sistema valida los datos ingresados antes de realizar el cálculo.
 ![image (4)](https://github.com/user-attachments/assets/ac882266-fb7b-48a5-be50-65590fccc2ff)
 
 Esta vista muestra la **fórmula financiera aplicada por el sistema** para calcular la **cuota mensual del préstamo**.  
-Se emplea el modelo de amortización clásico con **tasa fija del 8% anual**, expresado en términos mensuales, aplicando la ecuación mostrada en la imagén.
-
+Se emplea el modelo de amortización clásico con **tasa fija del 8% anual**, expresado en términos mensuales, aplicando la ecuación mostrada en la imagen.
 Donde:  
 - **P** = monto solicitado  
 - **r** = tasa mensual (8% anual / 12)  
