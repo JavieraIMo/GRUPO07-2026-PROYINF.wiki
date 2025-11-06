@@ -3,8 +3,8 @@
 ## Índice
 - [Contexto](#contexto)
 - [📊 Diagrama 1: Simulación Básica de Préstamo](#-diagrama-1-simulación-básica-de-préstamo)
-- [📊 Diagrama 2: Registro de Usuario](#-diagrama-2-registro-de-usuario)
-- [📊 Diagrama 3: Solicitud de Préstamo](#-diagrama-3-pago-de-cuota)
+- [📊 Diagrama 2: Simulación Avanzada de Préstamo](#-diagrama-2-simulación-avanzada-de-préstamo)
+- [📊 Diagrama 3: Solicitud de Préstamo](#-diagrama-3-solicitud-de-préstamo)
 - [Navegación](#navegación)
 
 ---
