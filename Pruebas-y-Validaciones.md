@@ -1,5 +1,4 @@
-El objetivo de esta sección es demostrar el correcto funcionamiento de la historia de usuario HU-1 (Registro en la plataforma), validando la interacción entre el frontend, el backend y la base de datos PostgreSQL.
-
+El objetivo de esta sección es mostrar la navegación principal validando la interacción entre el frontend, el backend y la base de datos PostgreSQL.  
 Se realizaron pruebas de registro, inicio de sesión y verificación de persistencia de datos, tanto a nivel de interfaz como de base de datos.
 
 ### 🖼️ 1. Tabla cliente antes del registro
@@ -36,14 +35,5 @@ El sistema valida los datos contra la base de datos y permite el acceso al usuar
 > Vista del perfil o dashboard principal luego del inicio de sesión exitoso.
 ![image (11)](https://github.com/user-attachments/assets/23b780ce-5838-4460-9fe3-b28dccaa476f)
 Esta pantalla confirma el flujo completo desde el registro hasta la autenticación del usuario.
-
-### 🧩 Conclusión de las pruebas
-Las pruebas confirman que el sistema cumple con los criterios de aceptación definidos en la historia de usuario HU-1.  
-
-En conclusión, la HU-1 se ha validado correctamente cumpliendo los criterios de aceptación definidos.
-El formulario incluye todos los campos requeridos (nombre, apellido, email, contraseña, teléfono y RUT) y aplica las validaciones necesarias, como correo único, formato de RUT y seguridad de contraseña.
-
-Se verificó que los datos se almacenan correctamente en la base de datos PostgreSQL, con la contraseña encriptada, y que el sistema muestra un mensaje de registro exitoso.
-Además, se confirmó el inicio de sesión y la redirección al perfil del usuario, completando así el flujo funcional esperado.
 
 **⬅️ Volver a:** [[Hito_3]]  
