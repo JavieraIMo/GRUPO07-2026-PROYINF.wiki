@@ -18,10 +18,24 @@ Vista principal de la **Simulación Básica de Préstamos**.
 El usuario ingresa el **monto solicitado** y el **plazo en meses**, dentro de los rangos definidos en los criterios de aceptación (100.000 a 50.000.000 CLP y 12 a 60 meses).  
 El sistema valida los datos ingresados antes de realizar el cálculo.
 
-### 🖼️ 3. Formulario de Inicio de Sesión
-> Captura del formulario vacío, sin datos ingresados.
-![image (2)](https://github.com/user-attachments/assets/d030d554-c639-4d38-adf6-7e87ef0e6e01)
-Vista de inicio de sesión para usuarios registrados.
-Permite autenticar credenciales contra el backend y redirige a la página de préstamos una vez validado.
+### 🖼️ 3. Fórmula de Cálculo de la Simulación
+> Captura de la fórmula utilizada para calcular la cuota mensual estimada.
 
+![image (4)](https://github.com/user-attachments/assets/ac882266-fb7b-48a5-be50-65590fccc2ff)
+
+Esta vista muestra la **fórmula financiera aplicada por el sistema** para calcular la **cuota mensual del préstamo**.  
+Se emplea el modelo de amortización clásico con **tasa fija del 8% anual**, expresado en términos mensuales, aplicando la siguiente ecuación:
+
+\[
+\text{Cuota} = \frac{P \times r \times (1 + r)^n}{(1 + r)^n - 1}
+\]
+
+Donde:  
+- **P** = monto solicitado  
+- **r** = tasa mensual (8% anual / 12)  
+- **n** = número de cuotas (plazo en meses)
+
+Esta fórmula se implementa directamente en el backend del simulador, garantizando coherencia entre las simulaciones básicas y futuras funcionalidades avanzadas.
+
+---
 **⬅️ Volver a:** [[Hito_3]]  
