@@ -57,9 +57,9 @@ Modelado visual de los principales flujos de interacción entre los usuarios y e
 
 **Contenido:**
 - 3 diagramas de secuencia desarrollados a partir de HU críticas:  
-  - **Flujo de Simulación y Registro (HU1–HU2)**  
-  - **Flujo de Solicitud de Préstamo (HU4–HU5)**  
-  - **Flujo de Seguimiento y Notificaciones (HU6–HU7)**  
+  - **Flujo de Simulación Básica de Préstamo (HU-1)**  
+  - **Flujo de Simulación Avanzada de Préstamo (HU2–HU3)**  
+  - **Flujo de Solicitud de Préstamo (HU-5)**  
 - Representación de flujos normales y alternativos mediante bloques `alt`  
 - Actores: usuario anónimo, usuario registrado, sistema interno y administrador  
 - Validación de coherencia funcional con las HU definidas  
