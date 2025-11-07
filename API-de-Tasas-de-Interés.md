@@ -1,9 +1,9 @@
-API de Tasas de Interés — CMF Chile
+# CMF Chile
 
 ## 📑 Índice
-1. [Descripción General](#-descripción-general)
-2. [Uso en el Sistema](#-uso-en-el-sistema)
-3. [Ejemplo de Implementación](#-ejemplo-de-implementación)
+* [Descripción General](#-descripción-general)
+* [Uso en el Sistema](#-uso-en-el-sistema)
+* [Ejemplo de Implementación](#-ejemplo-de-implementación)
 
 ---
 
