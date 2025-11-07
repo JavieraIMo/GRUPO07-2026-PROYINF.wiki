@@ -77,7 +77,8 @@ echo json_encode([
 ]);
 
 ### 📦 Ejemplo de Respuesta (formato JSON)
-{
+
+```{
   "TasasInteres": [
     {
       "Tipo": "Préstamos de Consumo",
@@ -95,6 +96,7 @@ echo json_encode([
     }
   ]
 }
+```
 
 ### 🌐 Endpoint Principal
 
