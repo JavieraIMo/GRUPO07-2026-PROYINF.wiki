@@ -2,6 +2,7 @@
 * [Descripción General](#-descripción-general)
 * [Uso en el Sistema](#-uso-en-el-sistema)
 * [Ejemplo de Implementación](#-ejemplo-de-implementación)
+*  [Navegación](#navegación)
 
 ---
 
