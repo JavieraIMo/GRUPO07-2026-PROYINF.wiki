@@ -36,8 +36,6 @@ El uso de esta API aporta un valor funcional y estratégico:
 El backend del sistema de préstamos utiliza la API de la **Comisión para el Mercado Financiero (CMF)** para obtener en tiempo real las tasas de interés vigentes.  
 Esto permite que cada simulación de préstamo se base en información actualizada del mercado financiero chileno.
 
----
-
 ### 🔄 Flujo General de Uso
 
 1. El usuario ingresa el monto del préstamo y el plazo (en meses o años).  
@@ -78,6 +76,25 @@ echo json_encode([
 ]);
 ?>
 
+### 📦 Ejemplo de Respuesta (formato JSON)
+{
+  "TasasInteres": [
+    {
+      "Tipo": "Préstamos de Consumo",
+      "Moneda": "Pesos",
+      "Plazo": "90 a 365 días",
+      "TasaPromedio": 17.6,
+      "Fecha": "2025-10-31"
+    },
+    {
+      "Tipo": "Créditos Hipotecarios",
+      "Moneda": "UF",
+      "Plazo": "8 a 20 años",
+      "TasaPromedio": 4.2,
+      "Fecha": "2025-10-31"
+    }
+  ]
+}
 
 ### 🌐 Endpoint Principal
 
