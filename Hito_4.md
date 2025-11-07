@@ -4,7 +4,7 @@
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
   - [🎥 Evidencia Visual](#evidencia-visual)
-  - [🔌 Backend](#backend.)
+  - [🔌 Backend](#backend)
      * 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
 - [Navegación](#navegación)
@@ -51,7 +51,7 @@ Se desarrollaron pantallas principales para:
 
 ---
 
-### 🔌 [[Backend.]]
+### 🔌Backend
 
 El backend fue implementado en **Node.js (Express)** y conectado a **PostgreSQL**.  
 Se ampliaron los controladores y rutas para soportar las nuevas operaciones de simulación avanzada y recuperación de historial de simulaciones del usuario autenticado.
