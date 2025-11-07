@@ -89,11 +89,6 @@ Se realizaron pruebas exhaustivas para garantizar la correcta ejecución de los 
 - Pruebas completas de flujo:  
   `inicio de sesión → simulación avanzada → registro en base de datos → visualización en historial`
 
-#### 🔒 Validaciones adicionales
-- Control de acceso (solo usuarios logueados pueden acceder a simulaciones avanzadas e historial)  
-- Test manual de usabilidad y rendimiento de consultas SQL  
-- Verificación del formato monetario CLP y coherencia de cálculos  
-
 ---
 
 ## Navegación 
