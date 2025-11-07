@@ -3,7 +3,7 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [💻 Frontend](#-frontend)
+  - [💻 Frontend](#-frontend-hu-2-y-hu-4)
      - 🎥 Evidencia Visual
   - [🔌 Backend](#-backend)
      - 🧱 Base de Datos
@@ -33,7 +33,7 @@ Estas implementaciones fortalecen la experiencia de usuario y la toma de decisio
 
 ## Documentación Detallada
 
-### 💻 [[Frontend]]
+### 💻 [[Frontend HU-2 Y HU-4]]
 
 El **frontend** fue desarrollado en **React**, incorporando nuevas vistas y componentes para las simulaciones avanzadas y el historial del usuario.  
 Se optimizó la interfaz para usuarios registrados, manteniendo la coherencia con el diseño de la simulación básica (HU-1).
