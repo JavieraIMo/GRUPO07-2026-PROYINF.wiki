@@ -52,6 +52,7 @@ Esto permite que cada simulación de préstamo se base en información actualiza
 
 El frontend en React recibe la respuesta del backend con la cuota y la tasa aplicada, y la muestra al usuario dentro del módulo de simulación.
 Además, guarda la información de la simulación en el historial del usuario logueado, para futuras comparaciones o solicitudes de préstamo.
+
 ---
 
 ## Ejemplo de implementación
