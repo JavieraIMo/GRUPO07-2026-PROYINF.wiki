@@ -14,7 +14,16 @@ En el contexto del sistema de préstamos, esta API se usa en las historias:
 - **HU-2:** Simulación Avanzada (usuario logueado)
 - **HU-3:** Simulación con Validación Crediticia  
 - **HU-5:** Solicitud de Préstamo
-El propósito al hacer uso de esta API es obtener tasas reales y actualizadas, mejorando la precisión de los cálculos y la transparencia de las simulaciones.
+
+En este contexto, la API se utiliza para:
+- Obtener las **tasas de interés actuales** según el tipo de préstamo (personal, automotriz, hipotecario o empresarial).  
+- Permitir que los usuarios logueados realicen simulaciones más realistas, basadas en condiciones reales de mercado.  
+- Mantener un historial coherente de simulaciones, reflejando posibles variaciones en las tasas a lo largo del tiempo.
+
+El uso de esta API aporta valor agregado al negocio, ya que:
+- Aumenta la credibilidad del sistema, al basar sus resultados en fuentes oficiales.  
+- Mejora la experiencia del usuario, entregando información verídica y actualizada.  
+- Facilita la toma de decisiones tanto del cliente como de la entidad financiera.  
 
 ---
 
