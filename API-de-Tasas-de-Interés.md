@@ -6,24 +6,28 @@
 
 ---
 
-## Descripción General
+## 📘 Descripción General
 
-La **API de la Comisión para el Mercado Financiero (CMF Chile)** permite acceder a información oficial sobre tasas de interés vigentes en el sistema financiero chileno.
+La **API de Tasas de Interés de la Comisión para el Mercado Financiero (CMF Chile)** es un servicio oficial que entrega información actualizada sobre las tasas aplicadas por bancos y entidades financieras en Chile.
 
-En el contexto del sistema de préstamos, esta API se usa en las historias:
-- **HU-2:** Simulación Avanzada (usuario logueado)
+En el contexto del proyecto, esta API se incorporó durante el **Hito 4** para mejorar la precisión del módulo de **simulación de préstamos**.  
+Permite que el sistema utilice **tasas reales del mercado** al momento de calcular cuotas y montos totales, en lugar de depender de valores fijos o supuestos internos.
+
+### 💡 Rol dentro del sistema
+El servicio se utiliza principalmente en las siguientes historias de usuario:
+- **HU-2:** Simulación Avanzada (usuario logueado)  
 - **HU-3:** Simulación con Validación Crediticia  
-- **HU-5:** Solicitud de Préstamo
+- **HU-5:** Solicitud de Préstamo  
 
-En este contexto, la API se utiliza para:
-- Obtener las **tasas de interés actuales** según el tipo de préstamo (personal, automotriz, hipotecario o empresarial).  
-- Permitir que los usuarios logueados realicen simulaciones más realistas, basadas en condiciones reales de mercado.  
-- Mantener un historial coherente de simulaciones, reflejando posibles variaciones en las tasas a lo largo del tiempo.
+En estos escenarios, la API entrega la tasa de interés vigente correspondiente al tipo de préstamo seleccionado (personal, automotriz, hipotecario o empresarial).  
+Dicha tasa es empleada por el backend para **calcular automáticamente la cuota mensual, el total a pagar y los intereses**, logrando simulaciones más realistas y confiables.
 
-El uso de esta API aporta valor agregado al negocio, ya que:
-- Aumenta la credibilidad del sistema, al basar sus resultados en fuentes oficiales.  
-- Mejora la experiencia del usuario, entregando información verídica y actualizada.  
-- Facilita la toma de decisiones tanto del cliente como de la entidad financiera.  
+### 🎯 Beneficios para el proyecto
+El uso de esta API aporta un valor funcional y estratégico:
+- **Mayor realismo:** las simulaciones reflejan las condiciones financieras reales del mercado chileno.  
+- **Transparencia:** los resultados se sustentan en datos oficiales de la CMF.  
+- **Escalabilidad:** permite incorporar nuevas fuentes o tipos de tasas en futuras versiones del sistema.  
+- **Valor de negocio:** mejora la confianza del usuario y potencia la conversión hacia solicitudes reales de préstamo.
 
 ---
 
