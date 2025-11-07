@@ -57,7 +57,7 @@ Además, guarda la información de la simulación en el historial del usuario lo
 
 ### Ejemplo simplificado de conexión a la API CMF
 
-```$apikey = "TU_API_KEY";
+$apikey = "TU_API_KEY";
 $url = "https://api.cmfchile.cl/api-sbifv3/recursos_api/tasasinteres?apikey=$apikey&formato=json";
 
 $response = file_get_contents($url);
@@ -75,10 +75,8 @@ echo json_encode([
   'tasa' => $tasaPersonal,
   'cuota' => round($cuota, 2)
 ]);
-?>
 
 ### 📦 Ejemplo de Respuesta (formato JSON)
-```json
 {
   "TasasInteres": [
     {
