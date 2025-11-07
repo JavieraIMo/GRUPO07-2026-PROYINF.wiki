@@ -8,7 +8,8 @@
   - [🔌 Backend](#-backend)
      - 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
-- [💻 API de Tasas de Interés](#-api-de-tasas-de-interés)
+- [Servicios](#-servicios)
+     - [💻 API de Tasas de Interés](#-api-de-tasas-de-interés)
 - [Navegación](#navegación)
 
 ---
@@ -91,7 +92,8 @@ Se realizaron pruebas exhaustivas para garantizar la correcta ejecución de los 
   `inicio de sesión → simulación avanzada → registro en base de datos → visualización en historial`
 
 ---
-## 💻 [[API de Tasas de Interés]]
+## Servicios
+### 💻 [[API de Tasas de Interés]]
 
 Las APIs de tasas de interés permiten acceder de forma automática y actualizada a los valores de interés que las instituciones financieras aplican en distintos tipos de créditos o préstamos.  
 A través de estas interfaces, los sistemas pueden consultar las tasas reales directamente desde fuentes oficiales como la Comisión para el Mercado Financiero (CMF), sin necesidad de ingreso manual o cálculos estimados.
