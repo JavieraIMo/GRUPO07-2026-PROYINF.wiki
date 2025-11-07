@@ -4,7 +4,7 @@
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
   - [🎥 Evidencia Visual](#evidencia-visual)
-  - [🔌 Backend](#-backend.)
+  - [🔌 Backend](#backend.)
      * 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
 - [Navegación](#navegación)
