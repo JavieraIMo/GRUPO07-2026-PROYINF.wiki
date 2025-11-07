@@ -8,6 +8,7 @@
   - [🔌 Backend](#-backend)
      - 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
+- [💻 API de Tasas de Interés](#-api-de-tasas-de-interés)
 - [Navegación](#navegación)
 
 ---
@@ -90,7 +91,8 @@ Se realizaron pruebas exhaustivas para garantizar la correcta ejecución de los 
   `inicio de sesión → simulación avanzada → registro en base de datos → visualización en historial`
 
 ---
-
+## 💻 [[API de Tasas de Interés]]
+---
 ## Navegación 
 
 **⬅️ Volver a:** [[Hito_3]]  
