@@ -5,7 +5,7 @@
 - [Documentación Detallada](#documentación-detallada)
   - [🎥 Evidencia Visual](#evidencia-visual)
   - [🔌 Backend](#-backend.)
-     -🧱 Base de Datos
+     * 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
 - [Navegación](#navegación)
 
