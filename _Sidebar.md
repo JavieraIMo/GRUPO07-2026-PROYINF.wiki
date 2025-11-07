@@ -8,4 +8,3 @@
 | **[Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4)** | Implementación HU-2 y HU-4 |  ✅ Completo| 07/11/2025|
 | **[Hito_5]** | ... | ⏳ Pendiente| 28/11/2025
 
-###S
