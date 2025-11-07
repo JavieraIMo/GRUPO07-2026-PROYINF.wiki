@@ -32,7 +32,7 @@ Estas implementaciones fortalecen la experiencia de usuario y la toma de decisio
 
 ## Documentación Detallada
 
-### 💻 [[Evidencia Visual]]
+### 🎥 [[Evidencia Visual]]
 
 El **frontend** fue desarrollado en **React**, incorporando nuevas vistas y componentes para las simulaciones avanzadas y el historial del usuario.  
 Se optimizó la interfaz para usuarios registrados, manteniendo la coherencia con el diseño de la simulación básica (HU-1).
@@ -44,7 +44,6 @@ Se optimizó la interfaz para usuarios registrados, manteniendo la coherencia co
 - Página de historial con filtros por monto, tipo de préstamo y fecha  
 - Componentes reutilizables y diseño responsive  
 
-#### 🎥 Evidencia Visual
 Se desarrollaron pantallas principales para:
 - **Página de Simulación Avanzada:** formulario con campos adicionales y selector de tipo de préstamo  
 - **Tabla de Amortización:** visualización dinámica de las primeras cuotas con intereses y saldo restante  
