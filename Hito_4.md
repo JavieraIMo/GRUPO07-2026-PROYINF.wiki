@@ -3,9 +3,10 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [🎥 Evidencia Visual](#evidencia-visual)
-  - [🔌 Backend](#backend)
-     * 🧱 Base de Datos
+  - [💻 Frontend hito 4](#-frontend-hito-4)
+     - 🎥 Evidencia Visual
+  - [🔌 Backend](#-backend)
+     - 🧱 Base de Datos
   - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
 - [Navegación](#navegación)
 
@@ -31,8 +32,8 @@ Estas implementaciones fortalecen la experiencia de usuario y la toma de decisio
 ---
 
 ## Documentación Detallada
-
-### 🎥 [[Evidencia Visual]]
+### 💻 [[Frontend hito 4]]
+####🎥 Evidencia Visual
 
 El **frontend** fue desarrollado en **React**, incorporando nuevas vistas y componentes para las simulaciones avanzadas y el historial del usuario.  
 Se optimizó la interfaz para usuarios registrados, manteniendo la coherencia con el diseño de la simulación básica (HU-1).
