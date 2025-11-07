@@ -75,10 +75,11 @@ echo json_encode([
   'tasa' => $tasaPersonal,
   'cuota' => round($cuota, 2)
 ]);
-?>```
+?>
 
 ### 📦 Ejemplo de Respuesta (formato JSON)
-```{
+```json
+{
   "TasasInteres": [
     {
       "Tipo": "Préstamos de Consumo",
@@ -95,7 +96,7 @@ echo json_encode([
       "Fecha": "2025-10-31"
     }
   ]
-}```
+}
 
 ### 🌐 Endpoint Principal
 
