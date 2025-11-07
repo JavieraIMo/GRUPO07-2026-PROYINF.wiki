@@ -1,5 +1,3 @@
-# CMF Chile
-
 ## 📑 Índice
 * [Descripción General](#-descripción-general)
 * [Uso en el Sistema](#-uso-en-el-sistema)
