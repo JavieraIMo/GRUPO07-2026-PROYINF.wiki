@@ -3,11 +3,10 @@
 ## Índice
 - [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Documentación Detallada](#documentación-detallada)
-  - [💻 Frontend](#-frontend-hu-2-y-hu-4)
-     - 🎥 Evidencia Visual
-  - [🔌 Backend](#-backend)
-     - 🧱 Base de Datos
-  - [🧪 Pruebas y Validaciones](#-pruebas-y-validaciones)
+  - [🎥 Evidencia Visual](#evidencia-visual)
+  - [🔌 Backend](#-backend.)
+     -🧱 Base de Datos
+  - [🧪 Pruebas y Validaciones Hito 4](#-pruebas-y-validaciones-hito-4)
 - [Navegación](#navegación)
 
 ---
@@ -33,7 +32,7 @@ Estas implementaciones fortalecen la experiencia de usuario y la toma de decisio
 
 ## Documentación Detallada
 
-### 💻 [[Frontend HU-2 Y HU-4]]
+### 💻 [[Evidencia Visual]]
 
 El **frontend** fue desarrollado en **React**, incorporando nuevas vistas y componentes para las simulaciones avanzadas y el historial del usuario.  
 Se optimizó la interfaz para usuarios registrados, manteniendo la coherencia con el diseño de la simulación básica (HU-1).
@@ -53,7 +52,7 @@ Se desarrollaron pantallas principales para:
 
 ---
 
-### 🔌 [[Backend]]
+### 🔌 [[Backend.]]
 
 El backend fue implementado en **Node.js (Express)** y conectado a **PostgreSQL**.  
 Se ampliaron los controladores y rutas para soportar las nuevas operaciones de simulación avanzada y recuperación de historial de simulaciones del usuario autenticado.
@@ -75,7 +74,7 @@ Las claves foráneas permiten relacionar cada simulación con el usuario y el ti
 
 ---
 
-### 🧪 [[Pruebas y Validaciones]]
+### 🧪 [[Pruebas y Validaciones Hito 4]]
 
 Se realizaron pruebas exhaustivas para garantizar la correcta ejecución de los nuevos módulos de simulación y gestión de historial.
 
