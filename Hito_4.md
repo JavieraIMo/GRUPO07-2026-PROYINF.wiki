@@ -92,6 +92,13 @@ Se realizaron pruebas exhaustivas para garantizar la correcta ejecución de los 
 
 ---
 ## 💻 [[API de Tasas de Interés]]
+
+Las APIs de tasas de interés permiten acceder de forma automática y actualizada a los valores de interés que las instituciones financieras aplican en distintos tipos de créditos o préstamos.  
+A través de estas interfaces, los sistemas pueden consultar las tasas reales directamente desde fuentes oficiales como la Comisión para el Mercado Financiero (CMF), sin necesidad de ingreso manual o cálculos estimados.
+
+En el contexto del proyecto, este tipo de API se utiliza para que las simulaciones de préstamos reflejen condiciones reales del mercado, mejorando así, la precisión de los cálculos y la confianza del usuario.  
+De esta forma, cada vez que un cliente simula un préstamo, el sistema consulta la API, obtiene la tasa vigente y calcula automáticamente la cuota mensual y el total a pagar.
+
 ---
 ## Navegación 
 
