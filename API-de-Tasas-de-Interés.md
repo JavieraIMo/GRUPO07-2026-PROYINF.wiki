@@ -48,7 +48,35 @@ Esto permite que cada simulación de préstamo se base en información actualiza
 6. Se aplica esta tasa al modelo de cálculo interno, generando la cuota mensual y el costo total.  
 7. Los resultados se envían al frontend en React, que los muestra al usuario en la interfaz de simulación.
 
+### 💬 Interpretación en el Frontend
+
+El frontend en React recibe la respuesta del backend con la cuota y la tasa aplicada, y la muestra al usuario dentro del módulo de simulación.
+Además, guarda la información de la simulación en el historial del usuario logueado, para futuras comparaciones o solicitudes de préstamo.
 ---
+
+## Ejemplo de implementación
+
+### Ejemplo simplificado de conexión a la API CMF
+$apikey = "TU_API_KEY";
+$url = "https://api.cmfchile.cl/api-sbifv3/recursos_api/tasasinteres?apikey=$apikey&formato=json";
+
+$response = file_get_contents($url);
+$data = json_decode($response, true);
+
+$tasaPersonal = $data['TasasInteres'][0]['TasaPromedio']; // Ejemplo de tasa para préstamos de consumo
+
+// Cálculo de la cuota mensual (método francés)
+$monto = $_POST['monto'];
+$plazo = $_POST['plazo']; // en meses
+$tasaMensual = ($tasaPersonal / 100) / 12;
+$cuota = $monto * ($tasaMensual / (1 - pow(1 + $tasaMensual, -$plazo)));
+
+echo json_encode([
+  'tasa' => $tasaPersonal,
+  'cuota' => round($cuota, 2)
+]);
+?>
+
 
 ### 🌐 Endpoint Principal
 
