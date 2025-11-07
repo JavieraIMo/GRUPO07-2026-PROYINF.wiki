@@ -8,3 +8,11 @@
 | **[Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4)** | Implementación HU-2 y HU-4 |  ✅ Completo| 07/11/2025|
 | **[Hito_5]** | ... | ⏳ Pendiente| 28/11/2025
 
+
+### 🧩 Servicios del Sistema
+
+| Servicio | Descripción | Estado |
+|-----------|--------------|---------|
+
+| [API para Tasa de Interés](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Clientes) | Consulta y gestión de tasas de interés del sistema bancario | ✅ Activo |
+| [API Principal](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Principal) | ... | ⚙️ En desarrollo |
