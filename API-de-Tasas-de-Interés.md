@@ -10,8 +10,8 @@
 
 La **API de Tasas de Interés de la Comisión para el Mercado Financiero (CMF Chile)** es un servicio oficial que entrega información actualizada sobre las tasas aplicadas por bancos y entidades financieras en Chile.
 
-En el contexto del proyecto, esta API se incorporó durante el **Hito 4** para mejorar la precisión del módulo de **simulación de préstamos**.  
-Permite que el sistema utilice **tasas reales del mercado** al momento de calcular cuotas y montos totales, en lugar de depender de valores fijos o supuestos internos.
+En el contexto del proyecto, esta API se incorporó durante el **Hito 4** para mejorar la precisión del módulo de simulación de préstamos.  
+Permite que el sistema utilice tasas reales del mercado al momento de calcular cuotas y montos totales, en lugar de depender de valores fijos o supuestos internos.
 
 ### 💡 Rol dentro del sistema
 El servicio se utiliza principalmente en las siguientes historias de usuario:
@@ -20,7 +20,7 @@ El servicio se utiliza principalmente en las siguientes historias de usuario:
 - **HU-5:** Solicitud de Préstamo  
 
 En estos escenarios, la API entrega la tasa de interés vigente correspondiente al tipo de préstamo seleccionado (personal, automotriz, hipotecario o empresarial).  
-Dicha tasa es empleada por el backend para **calcular automáticamente la cuota mensual, el total a pagar y los intereses**, logrando simulaciones más realistas y confiables.
+Dicha tasa es empleada por el backend para calcular automáticamente la cuota mensual, el total a pagar y los intereses, logrando simulaciones más realistas y confiables.
 
 ### 🎯 Beneficios para el proyecto
 El uso de esta API aporta un valor funcional y estratégico:
@@ -33,15 +33,25 @@ El uso de esta API aporta un valor funcional y estratégico:
 
 ## ⚙️ Uso en el Sistema
 
-El **backend** consulta la API cuando el usuario selecciona el tipo de préstamo (personal, automotriz, hipotecario o empresarial).
+El backend del sistema de préstamos utiliza la API de la **Comisión para el Mercado Financiero (CMF)** para obtener en tiempo real las tasas de interés vigentes.  
+Esto permite que cada simulación de préstamo se base en información actualizada del mercado financiero chileno.
 
-**Flujo general:**
-1. El usuario ingresa monto y plazo.
-2. El sistema solicita la tasa actual a la API CMF.
-3. Se aplica la tasa en el cálculo de la cuota mensual.
-4. Los resultados se muestran en la interfaz React.
+---
 
-**Endpoint principal:**
+### 🔄 Flujo General de Uso
+
+1. El usuario ingresa el monto del préstamo y el plazo (en meses o años).  
+2. Selecciona el tipo de préstamo (por ejemplo: personal, automotriz, hipotecario o empresarial).  
+3. El backend realiza una solicitud HTTP al endpoint de la API CMF.  
+4. La API responde con los datos de tasas vigentes publicadas por las instituciones financieras.  
+5. El sistema selecciona la tasa promedio o la más representativa según el tipo de préstamo.  
+6. Se aplica esta tasa al modelo de cálculo interno, generando la cuota mensual y el costo total.  
+7. Los resultados se envían al frontend en React, que los muestra al usuario en la interfaz de simulación.
+
+---
+
+### 🌐 Endpoint Principal
+
 ```bash
 GET https://api.cmfchile.cl/api-sbifv3/recursos_api/tasasinteres?apikey=TU_API_KEY&formato=json
 
