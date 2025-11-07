@@ -44,7 +44,6 @@ Tras realizar una simulación avanzada, se comprobó que:
 ![image]()
 
 ---
-
 ### 📊 4. Conclusión de Validaciones
 
 Todas las pruebas realizadas confirman el correcto funcionamiento del flujo general desde la simulación avanzada hasta el guardado en el historial.  
