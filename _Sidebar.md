@@ -13,5 +13,5 @@
 
 | Servicio | Descripción | Estado |
 |----------|-------------|--------|
-| **[API para Tasa de Interés](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Clientes) | Consulta y gestión de tasas de interés del sistema bancario | ✅ Activo |
-| **[API Principal](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Principal) | ... | ⚙️ En desarrollo |
+| [API para Tasa de Interés](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Clientes) | Consulta y gestión de tasas de interés del sistema bancario | ⚙️ En desarrollo |
+| [API Principal](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/API-Principal) | ... | ⚙️ En desarrollo |
