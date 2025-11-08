@@ -16,8 +16,6 @@ Se probaron los siguientes casos:
 **Resultado esperado:** el sistema bloquea entradas inválidas y muestra mensajes de validación visual.  
 **Resultado obtenido:** validaciones correctas en todos los campos y cálculo exitoso con tasa obtenida desde la API.
 
-![image]()
-
 ---
 
 ### ✅ 2. Cálculo Financiero y Tabla de Amortización
@@ -25,8 +23,6 @@ Se probaron los siguientes casos:
 
 Se verificó que la fórmula aplicada en el backend coincidiera con el resultado esperado del modelo de amortización francés (cuota fija).  
 Las cuotas mostradas en la tabla se compararon manualmente con un cálculo externo en Excel, obteniendo una coincidencia total en los valores de capital e interés.
-
-![image]()
 
 ---
 
@@ -40,8 +36,6 @@ Tras realizar una simulación avanzada, se comprobó que:
 
 **Resultado esperado:** datos guardados y visibles en la vista de historial.  
 **Resultado obtenido:** correcto funcionamiento en todos los escenarios probados.
-
-![image]()
 
 ---
 ### 📊 4. Conclusión de Validaciones
