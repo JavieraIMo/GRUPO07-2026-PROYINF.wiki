@@ -6,7 +6,7 @@ Las vistas fueron implementadas con **React**, siguiendo una estructura modular,
 
 ### 🖼️ 1. Página de Simulación Avanzada
 > Vista principal del módulo de simulación avanzada (usuario logueado).
-<img width="1334" height="721" alt="Captura de pantalla 2025-11-07 234246" src="https://github.com/user-attachments/assets/61c2b4e2-7a53-48ee-b9c9-0975b80d0bc7" />
+![image](https://github.com/user-attachments/assets/61c2b4e2-7a53-48ee-b9c9-0975b80d0bc7)
 La página permite al usuario seleccionar el tipo de préstamo (personal, automotriz, hipotecario o empresarial), e ingresar **monto y plazo**.  
 El sistema obtiene la tasa actual desde la API de la CMF y realiza el cálculo correspondiente.  
 Los resultados incluyen detalles adicionales como tasa aplicada, tipo de préstamo y resumen del total a pagar.
