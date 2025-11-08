@@ -24,11 +24,8 @@ Esta información permite una visualización clara del comportamiento del prést
 
 ### 🖼️ 3. Historial de Simulaciones
 > Vista del módulo que permite revisar las simulaciones anteriores del usuario logueado.
-
 ![image (2)](https://github.com/user-attachments/assets/ff80e5f1-5d85-4112-918d-0da83a65ab85)
 ![image (3)](https://github.com/user-attachments/assets/93f01165-c53b-4f70-853a-afda405400a4)
-
-
 Este componente implementa la **HU-4: Historial de Simulaciones**, donde el usuario puede revisar todas sus simulaciones previas.  
 Se incluyen funciones de:
 - Filtrado por tipo de préstamo, fecha o monto,  
