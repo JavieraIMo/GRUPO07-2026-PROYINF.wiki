@@ -30,7 +30,6 @@ Aunque las funcionalidades completas quedan para el siguiente periodo, en este h
 ### HU-7: Notificaciones y Seguimiento
 > **Como usuario que aplicó**, quiero recibir notificaciones del estado de mi solicitud.
 #### ✅ Avances logrados
-- Se implementó la **notificación de bienvenida** para nuevos usuarios
 - **Sistema de estados de solicitud** creado:
   - Recibida
 - Base del sistema de notificaciones preparada para **email o panel del usuario**
