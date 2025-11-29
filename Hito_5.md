@@ -113,6 +113,34 @@ El video incluye:
 3. Completar todos los estados del sistema de solicitudes
 4. Desarrollar sistema completo de notificaciones por email
 5. Crear panel de seguimiento detallado para usuarios
+---
+
+## 💭 Reflexión del Equipo
+
+Como equipo, este semestre representó un desafío significativo en términos de coordinación y ejecución técnica. Aunque no logramos completar el 100% de las funcionalidades planificadas, considero que los avances alcanzados son **sustanciales y de alta calidad**.
+
+### Aspectos Positivos
+Lo que más rescato de este proceso es:
+- **La cohesión del equipo**: A pesar de los tiempos ajustados, mantuvimos una comunicación constante y efectiva.
+- **El enfoque pragmático**: Priorizamos implementar bien las bases del sistema antes que apresurarnos con funcionalidades incompletas.
+- **El aprendizaje técnico**: La implementación del scoring crediticio y la arquitectura preparada para APIs externas nos obligó a investigar y crecer profesionalmente.
+
+### Desafíos Enfrentados
+Los principales obstáculos fueron:
+- **Tiempo limitado**: El semestre fue más corto de lo esperado, lo que nos obligó a replantear alcances.
+- **Complejidad de las integraciones**: Subestimamos la dificultad de preparar la arquitectura para APIs externas como DICOM.
+- **Coordinación de horarios**: Sincronizar los tiempos de todos los miembros fue un reto constante.
+
+### Aprendizajes Clave
+Este proyecto nos enseñó que:
+1. **La planificación realista es fundamental**: Es mejor prometer menos y entregar calidad, que sobreprometer.
+2. **La arquitectura bien diseñada paga dividendos**: El tiempo invertido en estructurar bien el sistema facilitará el trabajo del próximo semestre.
+3. **La comunicación es crítica**: Los mejores resultados llegaron cuando el equipo se sincronizaba adecuadamente.
+
+### Visión para el Próximo Semestre
+Estamos **motivados y preparados** para completar el sistema. Las bases están sólidas y tenemos claridad sobre los próximos pasos. Con la experiencia ganada este semestre, confiamos en que podremos integrar DICOM, completar las notificaciones y entregar un producto robusto y funcional.
+
+El trabajo realizado no es perfecto, pero es **honesto, técnicamente sólido y con mucho potencial**. Estoy orgulloso de lo que logramos como equipo.
 
 ---
 ## 🏁 Conclusiones
