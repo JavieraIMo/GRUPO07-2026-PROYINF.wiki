@@ -37,7 +37,7 @@ Aunque las funcionalidades completas quedan para el siguiente periodo, en este h
 ## 🎥 Video Demostrativo
 A continuación se presenta el video que demuestra el funcionamiento de las historias de usuario implementadas en este hito:
 
-**[Enlace al video]**
+**[[Enlace al video](https://www.youtube.com/watch?v=TPPrNLUADS8)]**
 ⚠️El video no posee audio, pues quien se encargó de grabarlo no tiene micrófono⚠️
 
 El video incluye:
