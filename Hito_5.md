@@ -117,7 +117,7 @@ El video incluye:
 
 ## 💭 Reflexión del Equipo
 
-Como equipo, este semestre representó un desafío significativo en términos de coordinación y ejecución técnica. Aunque no logramos completar el 100% de las funcionalidades planificadas, considero que los avances alcanzados son **sustanciales y de alta calidad**.
+Como equipo, este semestre representó un desafío significativo en términos de coordinación y ejecución técnica. Aunque no logramos completar parte de las funcionalidades planificadas, considero que los avances alcanzados son **sustanciales y de alta calidad**.
 
 ### Aspectos Positivos
 Lo que más rescato de este proceso es:
