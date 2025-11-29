@@ -55,7 +55,7 @@ El video incluye:
 |---------------------|--------|-------------|---------------|
 | HU-3: Simulación Avanzada | ✅ Iniciada | 70% | Funcional con scoring básico, pendiente API externa |
 | HU-5: Solicitud Formal | ✅ Iniciada | 40% | Formulario inicial, pendiente integración con DICOM |
-| HU-7: Notificaciones | ✅ Iniciada | 35% | Notificación de bienvenida implementada |
+| HU-7: Notificaciones | ✅ Iniciada | 20% | Bandeja de notificaciones implementada por agregar notificación de bienvenida |
 
 ### Funcionalidades Operativas
 ✅ **Completamente funcional:**
