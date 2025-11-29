@@ -10,7 +10,7 @@
 - [Conclusiones](#-conclusiones)
 ---
 ## 📌 Resumen del Hito 5
-En este **Hito 5**, correspondiente al último avance del semestre, se logró iniciar la implementación de las Historias de Usuario **HU-3**, **HU-5** y **HU-7**.****
+En este **Hito 5**, correspondiente al último avance del semestre, se logró iniciar la implementación de las Historias de Usuario **HU-3**, **HU-5** y **HU-7**.
 Aunque las funcionalidades completas quedan para el siguiente periodo, en este hito se desarrollaron **elementos clave** que habilitan el flujo crediticio inicial.
 ---
 ## 🚀 Avances por Historia de Usuario
