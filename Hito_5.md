@@ -93,7 +93,7 @@ El video incluye:
 
 ### Logros Destacados
 🎯 **Principales hitos alcanzados:**
-1. Sistema de simulación crediticia avanzada completamente operativo
+1. Sistema de simulación crediticia avanzada completamente operativo (sin API externa)
 2. Cálculo de scoring crediticio inicial implementado
 3. Base sólida para el flujo crediticio digital
 4. Arquitectura escalable preparada para integraciones externas (DICOM)
