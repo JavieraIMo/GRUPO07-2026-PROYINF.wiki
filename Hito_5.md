@@ -10,7 +10,7 @@
 ---
 ## 📌 Resumen del Hito 5
 En este **Hito 5**, correspondiente al último avance del semestre, se logró iniciar la implementación de las Historias de Usuario **HU-3**, **HU-5** y **HU-7**.
-Aunque las funcionalidades completas quedan para el siguiente periodo, en este hito se desarrollaron **elementos clave** que habilitan el flujo crediticio completo.
+Aunque las funcionalidades completas quedan para el siguiente periodo, en este hito se desarrollaron **elementos clave** que habilitan el flujo crediticio inicial.
 ---
 ## 🚀 Avances por Historia de Usuario
 ### HU-3: Simulación Avanzada con Validación Crediticia
@@ -48,7 +48,7 @@ El video incluye:
 ---
 ## 🏁 Conclusiones
 En este hito se inició la **implementación técnica** de las tres HU fundamentales del sistema:
-**Simulación avanzada:** ya operativa, con cálculo de scoring y registro en historial.
-**Solicitud formal:** ya se puede iniciar.
-**Notificaciones:** primer paso implementado con la bienvenida y estructura de estados.
-Este avance deja al sistema con **bases sólidas** para completar el flujo crediticio digital completo en el próximo semestre.
+**Simulación avanzada:** ya operativa, con cálculo de scoring y registro en historial (pendiente aplicación de API externa).  
+**Solicitud formal:** ya se peude acceder al formulario inicial.  
+**Notificaciones:** primer paso implementado.  
+Este avance deja al sistema con **bases sólidas** para completar el flujo crediticio digital completo en el próximo semestre.  
