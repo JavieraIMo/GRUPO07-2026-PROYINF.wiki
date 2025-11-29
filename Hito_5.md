@@ -6,6 +6,7 @@
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
 - [Video Demostrativo](#-video-demostrativo)
+- [Resultados Finales](#-resultados-finales)
 - [Conclusiones](#-conclusiones)
 ---
 ## 📌 Resumen del Hito 5
@@ -46,9 +47,77 @@ El video incluye:
 - Sistema de notificaciones inicial (HU-7)
 
 ---
+## 📊 Resultados Finales
+
+### Estado de Implementación del Sistema
+
+| Historia de Usuario | Estado | Completitud | Observaciones |
+|---------------------|--------|-------------|---------------|
+| HU-3: Simulación Avanzada | ✅ Iniciada | 70% | Funcional con scoring básico, pendiente API externa |
+| HU-5: Solicitud Formal | ✅ Iniciada | 40% | Formulario inicial, pendiente integración con DICOM |
+| HU-7: Notificaciones | ✅ Iniciada | 35% | Notificación de bienvenida implementada |
+
+### Funcionalidades Operativas
+✅ **Completamente funcional:**
+- Registro y autenticación de usuarios
+- Simulador de préstamos básico
+- Simulador avanzado con scoring
+- Historial de simulaciones
+- Notificación de bienvenida
+
+⚙️ **Parcialmente implementado:**
+- Formulario inicial de solicitud formal
+- Sistema de estados base (Recibida)
+
+🔄 **Pendiente para próximo semestre:**
+- Integración con API DICOM para validación crediticia externa
+- Completar formulario de solicitud formal
+- Validación por Clave Única
+- Sistema completo de notificaciones por email
+- Estados adicionales de solicitud (En evaluación, Aprobada, Rechazada)
+- Panel de seguimiento detallado para usuarios
+- Evaluación automática de solicitudes
+
+### Métricas del Proyecto
+
+#### Desarrollo
+- **Componentes principales implementados:** 3 HU iniciadas
+- **Flujos de usuario activos:** Simulación completa + Solicitud inicial
+- **Integraciones preparadas:** Estructura para DICOM y Clave Única
+
+#### Arquitectura
+- **Frontend:** Sistema de simulación y formularios
+- **Backend:** Gestión de simulaciones y usuarios
+- **Base de datos:** Historial de simulaciones y notificaciones
+- **Próximas integraciones:** APIs externas (DICOM, Clave Única)
+
+### Logros Destacados
+🎯 **Principales hitos alcanzados:**
+1. Sistema de simulación crediticia avanzada completamente operativo
+2. Cálculo de scoring crediticio inicial implementado
+3. Base sólida para el flujo crediticio digital
+4. Arquitectura escalable preparada para integraciones externas (DICOM)
+5. Sistema de notificaciones base establecido
+
+### Desafíos Superados
+💪 **Retos técnicos resueltos:**
+- Implementación de algoritmo de scoring crediticio en frontend
+- Diseño de arquitectura para futuras integraciones con APIs externas
+- Gestión de historial de simulaciones por usuario
+- Estructura inicial del sistema de notificaciones
+
+### Trabajo Pendiente Identificado
+📋 **Tareas priorizadas para el próximo semestre:**
+1. Integración completa con API de DICOM
+2. Implementación de validación por Clave Única
+3. Completar todos los estados del sistema de solicitudes
+4. Desarrollar sistema completo de notificaciones por email
+5. Crear panel de seguimiento detallado para usuarios
+
+---
 ## 🏁 Conclusiones
 En este hito se inició la **implementación técnica** de las tres HU fundamentales del sistema:
 **Simulación avanzada:** ya operativa, con cálculo de scoring y registro en historial (pendiente aplicación de API externa).  
-**Solicitud formal:** ya se peude acceder al formulario inicial.  
+**Solicitud formal:** ya se puede acceder al formulario inicial.  
 **Notificaciones:** primer paso implementado.  
-Este avance deja al sistema con **bases sólidas** para completar el flujo crediticio digital completo en el próximo semestre.  
+Este avance deja al sistema con **bases sólidas** para completar el flujo crediticio digital completo en el próximo semestre.
