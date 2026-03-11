@@ -6,7 +6,7 @@
 | **[Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2)** | Análisis de Requerimientos y Diseño de Interacciones |  ✅ Completo | 26/09/2025 |
 | **[Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3)** | Implementación HU-1 |  ✅ Completo | 19/10/2025 |
 | **[Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4)** | Implementación HU-2 y HU-4 |  ✅ Completo| 07/11/2025|
-| **[Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5)** | HU 3,5 Y 7 Iniciadas | ✅ Completo| 28/11/2025
+| **[Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5)** | Implementación HU-3, HU-5 Y HU-7 | ✅ Completo| 28/11/2025
 
 
 ### 🧩 Servicios del Sistema
