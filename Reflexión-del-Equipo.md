@@ -6,9 +6,7 @@
 - Desarrollo de una arquitectura escalable.
 - Aprendizaje técnico en integración de sistemas.
 
----
-
-## Desafíos Enfrentados
+>## Desafíos Enfrentados
 
 - Tiempo limitado del semestre.
 - Complejidad de integraciones externas.
