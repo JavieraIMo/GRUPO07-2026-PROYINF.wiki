@@ -44,3 +44,16 @@ Se agregó la tabla:
 | solicitudes_prestamo | Almacena solicitudes realizadas por usuarios |
 
 Cada solicitud se registra con el estado inicial **Recibida**.
+
+## Pruebas y Evidencia Visual 
+
+Se realizaron pruebas para verificar:
+> Cálculo correcto del scoring
+🖼️
+>🖼️
+- Registro de simulaciones en base de datos
+>🖼️
+- Visualización correcta del historial
+
+---
+**⬅️ Volver a:** [[Hito_5]] 
