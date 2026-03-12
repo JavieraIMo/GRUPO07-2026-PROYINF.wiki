@@ -30,21 +30,16 @@ En este hito se inició el desarrollo de las siguientes **Historias de Usuario**
 ### [[HU-3: Simulación Avanzada con Validación Crediticia]]
 Permite que los usuarios registrados puedan simular préstamos considerando un **scoring crediticio preliminar**, entregando estimaciones más realistas de su capacidad de endeudamiento.
 
-➡️ **Documentación:** [[HU-3_Simulacion_Avanzada]]
-
 ---
 
 ### [[HU-5: Solicitud Formal de Préstamo]]
 Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
 
-➡️ **Documentación:** [[HU-5_Solicitud_Prestamo]]
 
 ---
 
 ### [[HU-7: Notificaciones y Seguimiento]]
 Introduce un sistema inicial que permite informar al usuario sobre el estado de su solicitud dentro del sistema.
-
-➡️ **Documentación:** [[HU-7_Notificaciones]]
 
 ---
 ## 🎥 Video Demostrativo
@@ -55,7 +50,7 @@ A continuación se presenta el video que demuestra el funcionamiento de las hist
 ⚠️El video no incluye audio, ya que el equipo no disponía de micrófono al momento de grabar.
 
 ---
-## 📊 Resultados
+## 📊 [[Resultados]]
 
 A lo largo de este hito se ha logrado avanzar en la implementación de tres nuevas historias de usuario del sistema.  
 El desarrollo ha permitido extender el simulador de préstamos hacia un flujo más cercano a un proceso crediticio real, incorporando la simulación con scoring, el inicio del proceso de una solicitud formal y un sistema base de notificaciones.
@@ -66,7 +61,7 @@ Detalle completo del estado del sistema y las funcionalidades implementadas. ➡
 
 ---
 
-## 💭 Reflexión del Equipo
+## 💭 [[Reflexión del Equipo]]
 
 El desarrollo de este hito ha implicado desafíos tanto técnicos como organizacionales para el equipo. A pesar de las limitaciones de tiempo y la complejidad de algunas integraciones, se logró avanzar en la construcción de una arquitectura bastante sólida y escalable para el sistema.
 
