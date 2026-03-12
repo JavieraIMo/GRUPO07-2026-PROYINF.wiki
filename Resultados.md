@@ -12,19 +12,19 @@
 
 ## Funcionalidades del Sistema
 
-### Completamente funcional
+### ✅ Completamente funcional
 
 - Registro y autenticación de usuarios
 - Simulador básico
 - Simulación avanzada con scoring
 - Historial de simulaciones
 
-### Parcialmente implementado
+### ⚙️ Parcialmente implementado
 
 - Formulario de solicitud de préstamo
 - Sistema base de estados
 
-### Pendiente
+### 🔄 Pendiente
 
 - Integración con API DICOM
 - Validación mediante Clave Única
