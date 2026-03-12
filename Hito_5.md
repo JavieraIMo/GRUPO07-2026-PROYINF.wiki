@@ -1,14 +1,14 @@
 # Avances Finales del Semestre
 ## 📑 Índice
 - [Resumen Ejecutivo](#-resumen-ejecutivo)
-- [Historias de Usuario Implementadas](#historias-de-usuario-implementadas)
+- [👤 Historias de Usuario Implementadas](#-historias-de-usuario-implementadas)
   - [HU-3: Simulación Avanzada con Validación Crediticia](#hu-3-simulación-avanzada-con-validación-crediticia)
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
 - [🎥 Video Demostrativo](#-video-demostrativo)
-- [Resultados](#-resultados)
-- [Reflexión del Equipo](#-reflexión-del-equipo)
-- [Conclusiones](#-conclusiones)
+- [📊 Resultados](#-resultados)
+- [💭 Reflexión del Equipo](#-reflexión-del-equipo)
+- [📌 Conclusiones](#-conclusiones)
 - [Navegación](#navegación)
 
 ---
@@ -24,7 +24,7 @@ Las funcionalidades trabajadas en este hito incluyen:
 El objetivo principal fue establecer las bases técnicas necesarias para completar el flujo crediticio el próximo semestre, incluyendo futuras integraciones con servicios externos como **DICOM** y sistemas de autenticación.
 
 ---
-## Historias de Usuario Implementadas
+## 👤 Historias de Usuario Implementadas
 
 En este hito se inició el desarrollo de las siguientes **Historias de Usuario**:
 ### [[HU-3: Simulación Avanzada con Validación Crediticia]]
@@ -70,7 +70,7 @@ Este proceso permitió al equipo fortalecer habilidades de coordinación, planif
 Análisis completo del proceso, incluyendo desafíos enfrentados y aprendizajes obtenidos ➡️ [[Reflexion_Equipo_Hito_5]]
 
 ---
-## 🏁 Conclusiones
+## 📌 Conclusiones
 
 En este hito se inició la implementación técnica de tres componentes clave del sistema:
 
