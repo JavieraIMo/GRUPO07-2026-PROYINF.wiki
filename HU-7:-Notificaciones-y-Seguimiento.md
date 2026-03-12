@@ -41,3 +41,16 @@ El sistema fue diseñado para permitir:
 
 - Notificaciones por email
 - Notificaciones dentro del panel del usuario
+
+## Pruebas y Evidencia Visual 
+
+Se realizaron pruebas para verificar:
+> Cálculo correcto del scoring
+🖼️
+>🖼️
+- Registro de simulaciones en base de datos
+>🖼️
+- Visualización correcta del historial
+
+---
+**⬅️ Volver a:** [[Hito_5]] 
