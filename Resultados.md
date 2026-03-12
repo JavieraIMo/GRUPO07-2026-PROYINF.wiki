@@ -31,4 +31,4 @@
 - Sistema completo de notificaciones
 - Estados adicionales de solicitudes
 ---
-**⬅️ Volver a:**[[Hito_5]]
+**⬅️ Volver a: **[[Hito_5]]
