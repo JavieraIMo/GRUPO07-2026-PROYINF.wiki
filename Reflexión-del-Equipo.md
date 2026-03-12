@@ -1,7 +1,7 @@
 # 💭 Reflexión del Equipo
 
 ## Aspectos Positivos
-
+>
 - Buena comunicación entre las integrantes del equipo.
 - Desarrollo de una arquitectura escalable.
 - Aprendizaje técnico en integración de sistemas.
