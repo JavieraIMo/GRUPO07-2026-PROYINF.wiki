@@ -30,9 +30,7 @@ En este hito se inició el desarrollo de las siguientes **Historias de Usuario**
 ### [[HU-3: Simulación Avanzada con Validación Crediticia]]
 Permite que los usuarios registrados puedan simular préstamos considerando un **scoring crediticio preliminar**, entregando estimaciones más realistas de su capacidad de endeudamiento.
 
->
-
-### [[HU-5: Solicitud Formal de Préstamo]]
+> ### [[HU-5: Solicitud Formal de Préstamo]]
 Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
 
 
