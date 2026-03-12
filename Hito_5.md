@@ -27,19 +27,15 @@ El objetivo principal fue establecer las bases técnicas necesarias para complet
 ## 👤 Historias de Usuario Implementadas
 
 En este hito se inició el desarrollo de las siguientes **Historias de Usuario**:
-### [[HU-3: Simulación Avanzada con Validación Crediticia]]
+> ### [[HU-3: Simulación Avanzada con Validación Crediticia]]
 Permite que los usuarios registrados puedan simular préstamos considerando un **scoring crediticio preliminar**, entregando estimaciones más realistas de su capacidad de endeudamiento.
 
 > ### [[HU-5: Solicitud Formal de Préstamo]]
 Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
 
-
->
-
-### [[HU-7: Notificaciones y Seguimiento]]
+> ### [[HU-7: Notificaciones y Seguimiento]]
 Introduce un sistema inicial que permite informar al usuario sobre el estado de su solicitud dentro del sistema.
 
->
 ## 🎥 Video Demostrativo
 A continuación se presenta el video que demuestra el funcionamiento de las historias de usuario implementadas en este hito.
 
