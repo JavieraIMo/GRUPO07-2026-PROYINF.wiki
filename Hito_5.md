@@ -34,14 +34,14 @@ Permite que los usuarios registrados puedan simular préstamos considerando un *
 
 ---
 
-### HU-5: Solicitud Formal de Préstamo
+### [[HU-5: Solicitud Formal de Préstamo]]
 Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
 
 ➡️ **Documentación:** [[HU-5_Solicitud_Prestamo]]
 
 ---
 
-### HU-7: Notificaciones y Seguimiento
+### [[HU-7: Notificaciones y Seguimiento]]
 Introduce un sistema inicial que permite informar al usuario sobre el estado de su solicitud dentro del sistema.
 
 ➡️ **Documentación:** [[HU-7_Notificaciones]]
