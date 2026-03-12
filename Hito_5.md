@@ -1,18 +1,50 @@
 # Avances Finales del Semestre
 ## 📑 Índice
-- [Resumen del Hito 5](#-resumen-del-hito-5)
-- [Avances por Historia de Usuario](#-avances-por-historia-de-usuario)
+- [Resumen Ejecutivo](#-resumen-ejecutivo-hito5)
+- [Historias de Usuario Implementadas](#historias-de-usuario-implementadas)
   - [HU-3: Simulación Avanzada con Validación Crediticia](#hu-3-simulación-avanzada-con-validación-crediticia)
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
 - [Video Demostrativo](#-video-demostrativo)
-- [Resultados Finales](#-resultados-finales)
+- [Resultados](#-resultados)
 - [Conclusiones](#-conclusiones)
+- [Navegación](#navegación)
+
 ---
-## 📌 Resumen del Hito 5
-En este **Hito 5**, correspondiente al último avance del semestre, se logró iniciar la implementación de las Historias de Usuario **HU-3**, **HU-5** y **HU-7**.
-Aunque las funcionalidades completas quedan para el siguiente periodo, en este hito se desarrollaron **elementos clave** que habilitan el flujo crediticio inicial.
+## 📌 Resumen Ejecutivo
+Este **Hito 5** corresponde al último avance del semestre del **Sistema de Préstamos Digitales**, y se ha logrado iniciar la implementación de las Historias de Usuario **HU-3**, **HU-5** y **HU-7**.
+
+Las funcionalidades trabajadas en este hito incluyen:
+- **Simulación avanzada con validación crediticia**
+- **Inicio del proceso de solicitud formal de préstamo**
+- **Sistema inicial de notificaciones y seguimiento de solicitudes**
+
+El objetivo principal fue establecer las bases técnicas necesarias para completar el flujo crediticio el próximo semestre, incluyendo futuras integraciones con servicios externos como **DICOM** y sistemas de autenticación.
 ---
+## Historias de Usuario Implementadas
+
+En este hito se inició el desarrollo de las siguientes **Historias de Usuario**:
+### HU-3: Simulación Avanzada con Validación Crediticia
+Permite que los usuarios registrados puedan simular préstamos considerando un **scoring crediticio preliminar**, entregando estimaciones más realistas de su capacidad de endeudamiento.
+
+➡️ **Documentación completa:** [[HU-3_Simulacion_Avanzada]]
+
+---
+
+### HU-5: Solicitud Formal de Préstamo
+Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
+
+➡️ **Documentación completa:** [[HU-5_Solicitud_Prestamo]]
+
+---
+
+### HU-7: Notificaciones y Seguimiento
+Introduce un sistema inicial que permite informar al usuario sobre el estado de su solicitud dentro del sistema.
+
+➡️ **Documentación completa:** [[HU-7_Notificaciones]]
+
+---
+
 ## 🚀 Avances por Historia de Usuario
 ### HU-3: Simulación Avanzada con Validación Crediticia
 > **Como usuario registrado**, quiero simular un préstamo considerando mi información crediticia real.
