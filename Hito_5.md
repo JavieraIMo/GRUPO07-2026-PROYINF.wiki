@@ -51,8 +51,6 @@ El desarrollo ha permitido extender el simulador de préstamos hacia un flujo m�
 
 En términos generales, el sistema actualmente cuenta con una **simulación avanzada funcional**, un **formulario inicial de solicitud de préstamo** y una **estructura básica para el seguimiento de solicitudes**.
 
-Detalle completo del estado del sistema y las funcionalidades implementadas. ➡️ [[Resultados_Hito_5]]
-
 ---
 
 ## 💭 [[Reflexión del Equipo]]
@@ -61,7 +59,6 @@ El desarrollo de este hito ha implicado desafíos tanto técnicos como organizac
 
 Este proceso permitió al equipo fortalecer habilidades de coordinación, planificación y desarrollo de software, además de adquirir experiencia en la preparación de sistemas para futuras integraciones.
 
-Análisis completo del proceso, incluyendo desafíos enfrentados y aprendizajes obtenidos ➡️ [[Reflexion_Equipo_Hito_5]]
 
 ---
 ## 📌 Conclusiones
@@ -73,8 +70,9 @@ En este hito se inició la implementación técnica de tres componentes clave de
 - Sistema base de **notificaciones y seguimiento**
 
 Estos avances permiten que el sistema evolucione desde una herramienta de simulación hacia una plataforma más completa de gestión de préstamos digitales.
-
 Las bases técnicas que han sido desarrolladas permitirán continuar el desarrollo del proyecto en el próximo semestre, integrando validaciones externas y completando el flujo de evaluación crediticia.
+
+
 ---
 
 ## Navegación
