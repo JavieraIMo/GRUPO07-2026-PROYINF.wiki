@@ -7,7 +7,7 @@
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
 - [Video Demostrativo](#-video-demostrativo)
 - [Resultados](#-resultados)
-- [Reflexión del Equipo](#reflexión-del-equipo)
+- [Reflexión del Equipo](#-reflexión-del-equipo)
 - [Conclusiones](#-conclusiones)
 - [Navegación](#navegación)
 
