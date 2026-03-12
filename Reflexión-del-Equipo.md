@@ -12,17 +12,14 @@
 - Complejidad de integraciones externas.
 - Coordinación de horarios.
 
----
 
-## Aprendizajes
+>## Aprendizajes
 
 1. Importancia de una planificación realista.
 2. Valor de una arquitectura bien diseñada.
 3. Necesidad de comunicación constante en el equipo.
 
----
-
-## Proyección
+>## Proyección
 
 El sistema cuenta con bases sólidas para continuar el desarrollo el próximo semestre, integrando servicios externos y completando el flujo crediticio digital.
 
