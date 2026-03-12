@@ -18,6 +18,8 @@ Las funcionalidades trabajadas en este hito incluyen:
 - **Simulación avanzada con validación crediticia**
 - **Inicio del proceso de solicitud formal de préstamo**
 - **Sistema inicial de notificaciones y seguimiento de solicitudes**
+
+
 El objetivo principal fue establecer las bases técnicas necesarias para completar el flujo crediticio el próximo semestre, incluyendo futuras integraciones con servicios externos como **DICOM** y sistemas de autenticación.
 
 ---
@@ -27,21 +29,21 @@ En este hito se inició el desarrollo de las siguientes **Historias de Usuario**
 ### HU-3: Simulación Avanzada con Validación Crediticia
 Permite que los usuarios registrados puedan simular préstamos considerando un **scoring crediticio preliminar**, entregando estimaciones más realistas de su capacidad de endeudamiento.
 
-➡️ **Documentación completa:** [[HU-3_Simulacion_Avanzada]]
+➡️ **Documentación:** [[HU-3_Simulacion_Avanzada]]
 
 ---
 
 ### HU-5: Solicitud Formal de Préstamo
 Permite iniciar el proceso formal de solicitud de un préstamo luego de realizar una simulación.
 
-➡️ **Documentación completa:** [[HU-5_Solicitud_Prestamo]]
+➡️ **Documentación:** [[HU-5_Solicitud_Prestamo]]
 
 ---
 
 ### HU-7: Notificaciones y Seguimiento
 Introduce un sistema inicial que permite informar al usuario sobre el estado de su solicitud dentro del sistema.
 
-➡️ **Documentación completa:** [[HU-7_Notificaciones]]
+➡️ **Documentación:** [[HU-7_Notificaciones]]
 
 ---
 
@@ -67,19 +69,13 @@ Introduce un sistema inicial que permite informar al usuario sobre el estado de 
 - Base del sistema de notificaciones preparada para **email o panel del usuario**
 ---
 ## 🎥 Video Demostrativo
-A continuación se presenta el video que demuestra el funcionamiento de las historias de usuario implementadas en este hito:
+A continuación se presenta el video que demuestra el funcionamiento de las historias de usuario implementadas en este hito.
 
-**[[Enlace al video](https://www.youtube.com/watch?v=TPPrNLUADS8)]**
-⚠️El video no posee audio, pues quien se encargó de grabarlo no tiene micrófono⚠️
-
-El video incluye:
-- Demostración del flujo de simulación avanzada (HU-3)
-- Cálculo de scoring crediticio en tiempo real
-- Proceso de inicio de solicitud formal (HU-5)
-- Sistema de notificaciones inicial (HU-7)
+**[[Ver video demostrativo](https://www.youtube.com/watch?v=TPPrNLUADS8)]**
+⚠️El video no incluye audio, ya que el equipo no disponía de micrófono al momento de grabar.⚠️
 
 ---
-## 📊 Resultados Finales
+## 📊 Resultados
 
 ### Estado de Implementación del Sistema
 
