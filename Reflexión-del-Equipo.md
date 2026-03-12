@@ -29,4 +29,4 @@
 El sistema cuenta con bases sólidas para continuar el desarrollo el próximo semestre, integrando servicios externos y completando el flujo crediticio digital.
 
 ---
-**⬅️ Volver a:** [Hito_5]
+**⬅️ Volver a:** [[Hito_5]]
