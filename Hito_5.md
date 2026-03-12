@@ -5,7 +5,7 @@
   - [HU-3: Simulación Avanzada con Validación Crediticia](#hu-3-simulación-avanzada-con-validación-crediticia)
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
-- [Video Demostrativo](#-video-demostrativo)
+- [🎥 Video Demostrativo](#-video-demostrativo)
 - [Resultados](#-resultados)
 - [Reflexión del Equipo](#-reflexión-del-equipo)
 - [Conclusiones](#-conclusiones)
