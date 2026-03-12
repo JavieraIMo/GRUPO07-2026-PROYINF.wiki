@@ -1,6 +1,6 @@
 # Avances Finales del Semestre
 ## 📑 Índice
-- [Resumen Ejecutivo](#resumen-ejecutivo)
+- [Resumen Ejecutivo](#📌-resumen-ejecutivo)
 - [Historias de Usuario Implementadas](#historias-de-usuario-implementadas)
   - [HU-3: Simulación Avanzada con Validación Crediticia](#hu-3-simulación-avanzada-con-validación-crediticia)
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
