@@ -18,8 +18,8 @@ Las funcionalidades trabajadas en este hito incluyen:
 - **Simulación avanzada con validación crediticia**
 - **Inicio del proceso de solicitud formal de préstamo**
 - **Sistema inicial de notificaciones y seguimiento de solicitudes**
-
 El objetivo principal fue establecer las bases técnicas necesarias para completar el flujo crediticio el próximo semestre, incluyendo futuras integraciones con servicios externos como **DICOM** y sistemas de autenticación.
+
 ---
 ## Historias de Usuario Implementadas
 
