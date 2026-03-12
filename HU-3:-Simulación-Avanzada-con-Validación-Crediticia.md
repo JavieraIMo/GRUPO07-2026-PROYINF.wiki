@@ -59,3 +59,7 @@ Se realizaron pruebas para verificar:
 - Registro de simulaciones en base de datos
 >🖼️
 - Visualización correcta del historial
+
+---
+**⬅️ Volver a:** [[Hito_5]] 
+---
