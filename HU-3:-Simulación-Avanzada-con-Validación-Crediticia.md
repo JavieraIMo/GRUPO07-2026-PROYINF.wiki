@@ -61,5 +61,5 @@ Se realizaron pruebas para verificar:
 - Visualización correcta del historial
 
 ---
-**⬅️ Volver a:** [[Hito_5]] 
+⬅️ Volver a:** [[Hito_5]] 
 ---
