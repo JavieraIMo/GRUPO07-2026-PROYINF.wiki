@@ -53,8 +53,8 @@ Se utilizó **PostgreSQL** para almacenar las simulaciones.
 ## Pruebas y Evidencia Visual 
 
 Se realizaron pruebas para verificar:
->🖼️
-- Cálculo correcto del scoring
+> Cálculo correcto del scoring
+🖼️
 >🖼️
 - Registro de simulaciones en base de datos
 >🖼️
