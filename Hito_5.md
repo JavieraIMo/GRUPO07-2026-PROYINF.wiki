@@ -1,12 +1,13 @@
 # Avances Finales del Semestre
 ## 📑 Índice
-- [Resumen Ejecutivo](#-resumen-ejecutivo-hito5)
+- [Resumen Ejecutivo](#resumen-ejecutivo)
 - [Historias de Usuario Implementadas](#historias-de-usuario-implementadas)
   - [HU-3: Simulación Avanzada con Validación Crediticia](#hu-3-simulación-avanzada-con-validación-crediticia)
   - [HU-5: Solicitud Formal de Préstamo](#hu-5-solicitud-formal-de-préstamo)
   - [HU-7: Notificaciones y Seguimiento](#hu-7-notificaciones-y-seguimiento)
 - [Video Demostrativo](#-video-demostrativo)
 - [Resultados](#-resultados)
+- [Reflexión del Equipo](#reflexión-del-equipo)
 - [Conclusiones](#-conclusiones)
 - [Navegación](#navegación)
 
@@ -46,36 +47,47 @@ Introduce un sistema inicial que permite informar al usuario sobre el estado de 
 ➡️ **Documentación:** [[HU-7_Notificaciones]]
 
 ---
-
-## 🚀 Avances por Historia de Usuario
-### HU-3: Simulación Avanzada con Validación Crediticia
-> **Como usuario registrado**, quiero simular un préstamo considerando mi información crediticia real.
-#### ✅ Avances logrados
-- Implementada la **simulación avanzada** con opción de usar o no scoring
-- Implementado el **cálculo inicial de scoring crediticio** en el frontend
-- Cada simulación se guarda en el **historial del usuario**
-- Estructura preparada para integrar **DICOM** u otras fuentes reales mediante API externa
----
-### HU-5: Solicitud Formal de Préstamo
-> **Como usuario que simuló un préstamo**, quiero aplicar formalmente al préstamo.
-#### ✅ Avances logrados
-- Implementación inicial del formulario para posterior implementación completa junto con API de DICOM.
----
-### HU-7: Notificaciones y Seguimiento
-> **Como usuario que aplicó**, quiero recibir notificaciones del estado de mi solicitud.
-#### ✅ Avances logrados
-- **Sistema de estados de solicitud** creado:
-  - Recibida
-- Base del sistema de notificaciones preparada para **email o panel del usuario**
----
 ## 🎥 Video Demostrativo
 A continuación se presenta el video que demuestra el funcionamiento de las historias de usuario implementadas en este hito.
 
-**[[Ver video demostrativo](https://www.youtube.com/watch?v=TPPrNLUADS8)]**
-⚠️El video no incluye audio, ya que el equipo no disponía de micrófono al momento de grabar.⚠️
+**[[Ver video demostrativo](https://www.youtube.com/watch?v=TPPrNLUADS8)]** 
+
+⚠️El video no incluye audio, ya que el equipo no disponía de micrófono al momento de grabar.
 
 ---
 ## 📊 Resultados
+
+Durante este hito se logró avanzar en la implementación inicial de tres nuevas historias de usuario del sistema.  
+El desarrollo permitió extender el simulador de préstamos hacia un flujo más cercano a un **proceso crediticio real**, incorporando simulación con scoring, el inicio del proceso de solicitud formal y un sistema base de notificaciones.
+
+En términos generales, el sistema cuenta actualmente con una **simulación avanzada funcional**, un **formulario inicial de solicitud de préstamo** y una **estructura básica para el seguimiento de solicitudes**.
+
+El detalle completo del estado del sistema y las funcionalidades implementadas se encuentra en: ➡️ [[Resultados_Hito_5]]
+
+---
+
+## 💭 Reflexión del Equipo
+
+El desarrollo de este hito implicó desafíos tanto técnicos como organizacionales para el equipo. A pesar de las limitaciones de tiempo y la complejidad de algunas integraciones, se logró avanzar en la construcción de una **arquitectura sólida y escalable** para el sistema.
+
+Este proceso permitió al equipo fortalecer habilidades de coordinación, planificación y desarrollo de software, además de adquirir experiencia en la preparación de sistemas para futuras integraciones externas.
+
+El análisis completo del proceso, incluyendo desafíos enfrentados y aprendizajes obtenidos, se encuentra en: ➡️ [[Reflexion_Equipo_Hito_5]]
+
+---
+## 🏁 Conclusiones
+
+En este hito se inició la **implementación técnica de tres componentes clave del sistema**:
+
+- Simulación avanzada con cálculo preliminar de **scoring crediticio**
+- Inicio del proceso de **solicitud formal de préstamo**
+- Sistema base de **notificaciones y seguimiento**
+
+Estos avances permiten que el sistema evolucione desde una herramienta de simulación hacia una **plataforma más completa de gestión de préstamos digitales**.
+
+Las bases técnicas desarrolladas permitirán continuar el desarrollo del proyecto en el próximo semestre, integrando validaciones externas y completando el flujo de evaluación crediticia.
+
+---
 
 ### Estado de Implementación del Sistema
 
@@ -88,16 +100,15 @@ A continuación se presenta el video que demuestra el funcionamiento de las hist
 ### Funcionalidades Operativas
 ✅ **Completamente funcional:**
 - Registro y autenticación de usuarios
-- Simulador de préstamos básico
-- Simulador avanzado con scoring
+- Simulador básico
+- Simulación avanzada con scoring
 - Historial de simulaciones
-- Notificación de bienvenida
 
 ⚙️ **Parcialmente implementado:**
-- Formulario inicial de solicitud formal
+- Formulario de solicitud de préstamo
 - Sistema de estados base (Recibida)
 
-🔄 **Pendiente para próximo semestre:**
+🔄 **Pendiente**
 - Integración con API DICOM para validación crediticia externa
 - Completar formulario de solicitud formal
 - Validación por Clave Única
@@ -177,3 +188,10 @@ En este hito se inició la **implementación técnica** de las tres HU fundament
 **Solicitud formal:** ya se puede acceder al formulario inicial.  
 **Notificaciones:** primer paso implementado.  
 Este avance deja al sistema con **bases sólidas** para completar el flujo crediticio digital completo en el próximo semestre.
+
+---
+
+## Navegación
+
+⬅️ **Volver a:** [[Hito_4]]  
+🏠 **Ir a:** [[Home]] 
