@@ -1,4 +1,4 @@
-### 📚 Hitos del Proyecto Semestre 2026-1
+### 📚 Hitos del Proyecto 2026-1
 
 | Hito | Descripción | Estado | Fecha |
 |------|------------|--------|--------|
@@ -8,7 +8,7 @@
 | [Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4) | — | ⏳ Pendiente | — |
 | [Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5) | —| ⏳ Pendiente | — |
 
-### 📚 Hitos del Proyecto Semestre 2025-2
+### 📚 Hitos del Proyecto 2025-2
 
 | Hito | Descripción | Estado | Fecha |
 |------|------------|--------|--------|
