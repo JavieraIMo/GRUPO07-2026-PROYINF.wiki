@@ -13,7 +13,7 @@
 
 ---
 
-## 📖 1. Descripción del Hito
+## 1. Descripción del Hito
 El objetivo de este hito es realizar una retrospectiva del proyecto base del semestre anterior (2025-2), evaluando su estado actual y definiendo una base para el desarrollo del presente semestre.
 
 ---
@@ -24,7 +24,7 @@ El objetivo de este hito es realizar una retrospectiva del proyecto base del sem
 
 ---
 
-## 🔎 3. Análisis del Proyecto Base
+## 3. Análisis del Proyecto Base
 - Descripción general del sistema
 - Tecnologías utilizadas
 - Estado actual del sistema
@@ -33,7 +33,7 @@ El objetivo de este hito es realizar una retrospectiva del proyecto base del sem
 
 ---
 
-## 📊 4. Evaluación con SEMAT
+## 4. Evaluación con SEMAT
 
 ### 4.1 Método utilizado
 Se utiliza el marco SEMAT para evaluar el estado del proyecto en función de sus Alphas.
@@ -43,7 +43,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## 🔺 5. Análisis de Alphas
+## 5. Análisis de Alphas
 
 | Alpha | Estado actual | Justificación |
 |------|-------------|--------------|
@@ -57,7 +57,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## 🎯 6. Priorización y Plan de Mejora
+## 6. Priorización y Plan de Mejora
 - Identificación de las 3 Alphas más críticas
 - Acciones concretas para avanzar al siguiente estado
 - Estrategia de mejora del proyecto
@@ -76,7 +76,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## ✅ 8. Conclusiones
+## 8. Conclusiones
 - Estado general del proyecto
 - Principales riesgos identificados
 - Próximos pasos para el desarrollo del sistema
