@@ -2,7 +2,7 @@
 
 ---
 
-## 🔗 Navegación
+## Navegación
 - [Descripción del Hito](#-1-descripción-del-hito)
 - [Equipo](#-2-actualización-del-equipo)
 - [Análisis del Proyecto](#-3-análisis-del-proyecto-base)
