@@ -1,6 +1,14 @@
-### 📚 Hitos del Proyecto
+### 📚 Hitos del Proyecto Semestre 2026-1
 
-### 📚 Hitos del Proyecto
+| Hito | Descripción | Estado | Fecha |
+|------|------------|--------|--------|
+| [Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1) | — | ⏳ Pendiente | — |
+| [Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2) | — | ⏳ Pendiente | — |
+| [Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3) | — | ⏳ Pendiente | — |
+| [Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4) | — | ⏳ Pendiente | — |
+| [Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5) | —| ⏳ Pendiente | — |
+
+### 📚 Hitos del Proyecto Semestre 2025-2
 
 | Hito | Descripción | Estado | Fecha |
 |------|------------|--------|--------|
