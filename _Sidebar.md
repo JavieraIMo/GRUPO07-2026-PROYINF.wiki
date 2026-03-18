@@ -1,5 +1,7 @@
 ### 📚 Hitos del Proyecto 2026-1
 
+🔙 [Home](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki)
+
 | Hito | Descripción | Estado | Fecha |
 |------|------------|--------|--------|
 | [Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1) | — | ⏳ Pendiente | — |
