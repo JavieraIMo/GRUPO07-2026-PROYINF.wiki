@@ -1,5 +1,3 @@
-# Hito_1
-
 🔙 [Volver al Home](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki)
 
 ---
