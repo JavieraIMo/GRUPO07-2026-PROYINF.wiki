@@ -43,7 +43,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## 5. Análisis de Alphas
+## 5. [[Análisis de Alphas]]
 
 | Alpha | Estado actual | Justificación |
 |------|-------------|--------------|
