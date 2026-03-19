@@ -3,7 +3,7 @@
 - [Tabla de Revisión de Historias de Usuario](#-tabla-de-revisión-de-historias-de-usuario)
 - [Resumen de Estado](#-resumen-de-estado)
 
-## Introducción
+## 🧩 Introducción
 
 En esta sección se revisan las historias de usuario definidas originalmente para el proyecto base, identificando su estado actual de implementación, la evidencia disponible en el sistema y observaciones relevantes para su continuidad.
 
@@ -11,7 +11,7 @@ Esta revisión permite distinguir los requisitos implementados, parcialmente imp
 
 ---
 
-## Tabla de Revisión de Historias de Usuario
+## 📊 Tabla de Revisión de Historias de Usuario
 
 Para facilitar el análisis, cada historia de usuario fue contrastada con el estado actual del sistema, considerando tanto la funcionalidad visible como los componentes implementados y los elementos aún pendientes. De esta forma, la revisión permite no solo medir avance, sino también identificar brechas concretas entre lo planificado originalmente y lo que fue desarrollado.
 
@@ -30,7 +30,7 @@ Para facilitar el análisis, cada historia de usuario fue contrastada con el est
 
 ---
 
-## Resumen de Estado
+## 📌 Resumen de Estado
 
 De un total de 10 historias de usuario revisadas, 2 se encuentran completamente implementadas, 4 presentan un grado de implementación parcial y 4 permanecen no implementadas. 
 
