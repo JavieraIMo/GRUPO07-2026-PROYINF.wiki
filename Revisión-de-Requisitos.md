@@ -7,13 +7,11 @@
 
 En esta sección se revisan las historias de usuario definidas originalmente para el proyecto base, identificando su estado actual de implementación, la evidencia disponible en el sistema y observaciones relevantes para su continuidad.
 
-Esta revisión permite distinguir los requisitos implementados, parcialmente implementados y no implementados, facilitando el diagnóstico del avance real del proyecto.
+Esta revisión permite distinguir los requisitos implementados, parcialmente implementados y no implementados, facilitando el diagnóstico del avance real del proyecto. Fue contrastado de esta forma para que el análisis permita, no solo medir avance, sino también identificar brechas concretas entre lo planificado originalmente y lo que fue desarrollado.
 
 ---
 
 ## 📊 Tabla de Revisión de Historias de Usuario
-
-Para facilitar el análisis, cada historia de usuario fue contrastada con el estado actual del sistema, considerando tanto la funcionalidad visible como los componentes implementados y los elementos aún pendientes. De esta forma, la revisión permite no solo medir avance, sino también identificar brechas concretas entre lo planificado originalmente y lo que fue desarrollado.
 
 | ID  | Requisito (HU) | Estado actual | Evidencia | Comentario |
 |-----|---------------|--------------|-----------|------------|
@@ -34,6 +32,8 @@ Para facilitar el análisis, cada historia de usuario fue contrastada con el est
 
 De un total de 10 historias de usuario revisadas, 2 se encuentran completamente implementadas, 4 presentan un grado de implementación parcial y 4 permanecen no implementadas. 
 
-A partir de la revisión realizada, se observa que el sistema cuenta con una base funcional sólida en el ámbito de simulaciones de préstamo, incluyendo funcionalidades básicas y avanzadas ya implementadas. Sin embargo, persisten requerimientos relevantes aún en estado parcial o no implementado, especialmente en lo relacionado con preaprobación automática, notificaciones, recomendaciones personalizadas, reactivación de usuarios y gestión de pagos. En términos generales, el sistema responde parcialmente a los objetivos planteados inicialmente, aunque requiere nuevas iteraciones para consolidar el flujo completo de préstamo digital.
+A partir de la revisión realizada, se observa que el sistema cuenta con una base funcional sólida en el ámbito de simulaciones de préstamo, incluyendo funcionalidades básicas y avanzadas ya implementadas. Sin embargo, existen requerimientos relevantes aún en estado parcial o no implementado, especialmente en lo relacionado con preaprobación automática, notificaciones, recomendaciones personalizadas, reactivación de usuarios y gestión de pagos. 
+
+En términos generales, el sistema responde parcialmente a los objetivos planteados inicialmente, aunque requiere de nuevas iteraciones para establecer el flujo completo de un préstamo digital.
 
 ---
