@@ -1,3 +1,5 @@
+# Estado actual y continuidad del proyecto
+
 ## Navegación
 - [Descripción del Hito](#-1-descripción-del-hito)
 - [Equipo](#-2-actualización-del-equipo)
