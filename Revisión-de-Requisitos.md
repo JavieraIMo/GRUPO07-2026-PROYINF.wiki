@@ -31,4 +31,4 @@ De un total de 10 historias de usuario revisadas, 2 se encuentran completamente 
 
 A partir de la revisión realizada, se observa que el sistema cuenta con una base funcional sólida en el ámbito de simulaciones de préstamo, incluyendo funcionalidades básicas y avanzadas ya implementadas. Sin embargo, persisten requerimientos relevantes aún en estado parcial o no implementado, especialmente en lo relacionado con preaprobación automática, notificaciones, recomendaciones personalizadas, reactivación de usuarios y gestión de pagos. En términos generales, el sistema responde parcialmente a los objetivos planteados inicialmente, aunque requiere nuevas iteraciones para consolidar el flujo completo de préstamo digital.
 
-
+---
