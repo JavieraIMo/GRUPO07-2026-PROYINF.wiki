@@ -72,3 +72,12 @@ El análisis considera cuáles requisitos se encuentran implementados, parcialme
 - Estado general del proyecto
 - Principales riesgos identificados
 - Próximos pasos para el desarrollo del sistema
+
+--- 
+
+## Navegación
+
+**⬅️ Volver a:** [[Home]]  
+**➡️ Siguiente hito:** [[Hito_2]]
+
+---
