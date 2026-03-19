@@ -2,7 +2,7 @@ En esta sección se revisan las historias de usuario definidas originalmente par
 
 ---
 
-##Tabla de revisión de historias de usuario
+## Tabla de Revisión de Historias de Usuario
 
 | ID  | Requisito (HU) | Estado actual | Evidencia | Comentario |
 |-----|---------------|--------------|-----------|------------|
