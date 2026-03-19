@@ -64,7 +64,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## 📋 7. Revisión de Requisitos
+## 📋 7. [[Revisión de Requisitos]]
 
 | ID  | Requisito (HU) | Estado actual | Evidencia | Comentario |
 |-----|---------------|--------------|-----------|------------|
