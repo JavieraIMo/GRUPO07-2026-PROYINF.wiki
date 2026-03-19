@@ -60,7 +60,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 ---
 
-## 📋 7. [[Revisión de Requisitos]]
+## 7. 📋 [[Revisión de Requisitos]]
 
 Revisión y análisis de los requisitos definidos originalmente para el proyecto base, con el objetivo de identificar su estado de implementación actual.
 
