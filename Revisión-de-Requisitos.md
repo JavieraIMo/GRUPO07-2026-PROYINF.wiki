@@ -1,7 +1,7 @@
 ## Índice
 - 🧩 [Introducción](#-introducción)
-- [Tabla de Revisión de Historias de Usuario](#-tabla-de-revisión-de-historias-de-usuario)
-- [Resumen de Estado](#-resumen-de-estado)
+- 📊 [Tabla de Revisión de Historias de Usuario](#-tabla-de-revisión-de-historias-de-usuario)
+- 📌 [Resumen de Estado](#-resumen-de-estado)
 
 ## 🧩 Introducción
 
