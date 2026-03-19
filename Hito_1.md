@@ -78,7 +78,7 @@ Entre los principales riesgos identificados se encuentra la posibilidad de que e
 
 Frente a estos riesgos, resulta fundamental priorizar los requisitos que permitan fortalecer y completar el flujo del sistema, comenzando por la formalización de solicitudes, la validación de datos y la incorporación de mecanismos relacionados con la preaprobación. Junto con ello, será importante mantener actualizada la evaluación de los requisitos y enfocar el desarrollo en funcionalidades que acerquen el sistema a una experiencia realmente utilizable.
 
-En este contexto, se puede considerar que el hito 1 no solo permitió revisar en qué estado se encuentra actualmente el proyecto, sino también reconocer con mayor claridad cuáles son sus principales fortalezas, debilidades y desafíos pendientes. Esto le entrega al equipo una base más clara para definir prioridades, organizar mejor el trabajo y orientar de forma más consciente la evolución del sistema durante el semestre.
+En este contexto, se puede considerar que el hito 1 no solo permitió revisar en qué estado se encuentra actualmente el proyecto, sino también reconocer con mayor claridad cuáles son sus principales fortalezas, debilidades y desafíos pendientes. Esto nos permite tener una base más clara para definir prioridades, organizar mejor el trabajo y orientar de forma más consciente la evolución del sistema durante el semestre.
 
 ## Navegación
 
