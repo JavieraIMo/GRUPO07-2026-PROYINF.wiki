@@ -1,7 +1,3 @@
-🔙 [Volver al Home](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki)
-
----
-
 ## Navegación
 - [Descripción del Hito](#-1-descripción-del-hito)
 - [Equipo](#-2-actualización-del-equipo)
