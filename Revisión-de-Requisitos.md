@@ -36,10 +36,10 @@ A partir de la revisión realizada, se observa que el sistema cuenta con una bas
 
 En términos generales, el sistema responde parcialmente a los objetivos planteados inicialmente, aunque requiere de nuevas iteraciones para establecer el flujo completo de un préstamo digital.
 
----
+--- 
 
 ## Navegación
 
-**⬅️ Volver a:** [[Home]]  
+**⬅️ Volver a:** [[Hito_1]]  
 
 ---
