@@ -7,7 +7,7 @@
 - 📋[Requisitos](#-7-revisión-de-requisitos)
   - 📊 Tabla de Revisión de Historias de Usuario
   - 📌 Resumen de Estado
-- [Conclusiones](#-8-conclusiones)
+- 📍[Conclusiones](#-8-conclusiones)
 
 ---
 
