@@ -1,5 +1,7 @@
 En esta sección se revisan las historias de usuario definidas originalmente para el proyecto base, identificando su estado actual de implementación, la evidencia disponible en el sistema y observaciones relevantes para su continuidad. Esta revisión permite distinguir los requisitos implementados, parcialmente implementados y no implementados, facilitando el diagnóstico del avance real del proyecto.
 
+---
+
 | ID  | Requisito (HU) | Estado actual | Evidencia | Comentario |
 |-----|---------------|--------------|-----------|------------|
 | [HU-1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/issues/4) | Simulación Básica (Usuario Anónimo) | ✅ Implementado | Simulación disponible sin registro, ingreso de monto y plazo, cálculo automático de cuota, total a pagar, intereses, tasa fija y formato CLP visibles en el sistema | La funcionalidad se encuentra completamente operativa y cumple con los criterios definidos para la simulación básica |
@@ -12,3 +14,9 @@ En esta sección se revisan las historias de usuario definidas originalmente par
 | [HU-8](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/issues/13) | Recomendaciones Personalizadas | ⏳ No implementado | No se ha implementado y tampoco existe evidencia de recomendaciones automáticas, sugerencias de tasas/plazos ni opción asociada a esta funcionalidad | La historia no ha sido desarrollada y queda pendiente para futuros hitos |
 | [HU-9](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/issues/14) | Campañas de Retención | ⏳ No implementado | No se ha implementado ninguna funcionalidad, por lo que no se observa envío automático de correos ni generación de promociones personalizadas para usuarios inactivos | La historia permanece pendiente en su totalidad, y podría ser considerada como mejora futura orientada a retención |
 | [HU-10](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/issues/16) | Pago de Cuotas | ⏳ No implementado | No ha sido implementada, por lo que no existe evidencia de módulo de pago, procesamiento de tarjeta, comprobante ni historial de pagos | Esta historia corresponde a una funcionalidad muy relevante, pero aún no ha sido abordada en el sistema actual |
+
+---
+
+A partir de la revisión realizada, se observa que el sistema cuenta con una base funcional sólida en el ámbito de simulaciones de préstamo, incluyendo funcionalidades básicas y avanzadas ya implementadas. Sin embargo, persisten requerimientos relevantes aún en estado parcial o no implementado, especialmente en lo relacionado con preaprobación automática, notificaciones, recomendaciones personalizadas, reactivación de usuarios y gestión de pagos. En términos generales, el sistema responde parcialmente a los objetivos planteados inicialmente, aunque requiere nuevas iteraciones para consolidar el flujo completo de préstamo digital.
+
+
