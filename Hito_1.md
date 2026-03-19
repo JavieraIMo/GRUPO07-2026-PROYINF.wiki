@@ -88,5 +88,5 @@ En este contexto, se puede considerar que el hito 1 no solo permitió revisar en
 
 **⬅️ Volver a:** [[Home]]  
 **➡️ Siguiente hito:** [[Hito_2]]
-
+ 
 ---
