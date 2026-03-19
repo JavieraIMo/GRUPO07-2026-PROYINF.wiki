@@ -7,7 +7,7 @@
 
 En esta sección se revisan las historias de usuario definidas originalmente para el proyecto base, identificando su estado actual de implementación, la evidencia disponible en el sistema y observaciones relevantes para su continuidad.
 
-Esta revisión permite distinguir los requisitos implementados, parcialmente implementados y no implementados, facilitando el diagnóstico del avance real del proyecto. Fue contrastado de esta forma para que el análisis permita, no solo medir avance, sino también identificar brechas concretas entre lo planificado originalmente y lo que fue desarrollado.
+Esta revisión permite distinguir los requisitos por estado de implementación, facilitando el diagnóstico del avance real del proyecto. Fue contrastado de esta forma para que el análisis permita, no solo medir avance, sino también identificar brechas concretas entre lo planificado originalmente y lo que fue desarrollado.
 
 ---
 
