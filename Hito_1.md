@@ -65,6 +65,7 @@ Resumen general de la evaluación realizada al proyecto base.
 Revisión y análisis de los requisitos definidos originalmente para el proyecto base, con el objetivo de identificar su estado de implementación actual.
 
 El análisis considera cuáles requisitos se encuentran implementados, parcialmente implementados o no implementados, junto con su evidencia y observaciones relevantes para la continuidad del proyecto.
+
 ---
 
 ## 8. Conclusiones
