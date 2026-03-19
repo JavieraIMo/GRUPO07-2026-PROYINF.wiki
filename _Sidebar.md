@@ -4,7 +4,7 @@
 
 | Hito | Descripción | Estado | Fecha |
 |------|------------|--------|--------|
-| [Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1) | — | ⏳ Pendiente | — |
+| [Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1) | Estado actual y continuidad del proyecto | ✅ | 27/03/2026 |
 | [Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2) | — | ⏳ Pendiente | — |
 | [Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3) | — | ⏳ Pendiente | — |
 | [Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4) | — | ⏳ Pendiente | — |
