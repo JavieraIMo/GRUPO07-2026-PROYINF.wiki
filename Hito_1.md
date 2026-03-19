@@ -70,7 +70,7 @@ El análisis considera cuáles requisitos se encuentran implementados, parcialme
 
 ---
 
-## 8. Conclusiones
+## 📍 8. Conclusiones
 - Estado general del proyecto
 - Principales riesgos identificados
 - Próximos pasos para el desarrollo del sistema
