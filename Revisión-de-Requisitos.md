@@ -1,3 +1,8 @@
+## Índice
+- [Introducción](#-introducción)
+- [Tabla de Revisión de Historias de Usuario](#-tabla-de-revisión-de-historias-de-usuario)
+- [Resumen de Estado](#-resumen-de-estado)
+
 ## Introducción
 
 En esta sección se revisan las historias de usuario definidas originalmente para el proyecto base, identificando su estado actual de implementación, la evidencia disponible en el sistema y observaciones relevantes para su continuidad.
