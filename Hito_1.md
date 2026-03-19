@@ -71,6 +71,15 @@ El análisis considera cuáles requisitos se encuentran implementados, parcialme
 ---
 
 ## 📍 8. Conclusiones
+
+El análisis realizado muestra, que en términos generales, el proyecto presenta un nivel de avance inicial sólido, especialmente en las funcionalidades asociadas a la simulación de préstamos tanto para usuarios registrados como para clientes ya logueados. Esto permite afirmar que el sistema cuenta con una base funcional coherente con el objetivo de digitalizar el proceso de préstamos. Sin embargo, el análisis hecho también muestra que aún persisten funcionalidades clave en estado parcial o no implementado, particularnebte en aspectos relacionados con la evaluación crediticia, la preaprobación automática, la formalización de solicitudes, recomendaciones personalizadas y gestión de pagos.
+
+Entre los principales riesgos identificados se encuentra, la posibilidad de que el proyecto centre su valor en la etapa de simulación sin lograr completar un flujo de préstamo digital. A esto se le suma la dependencia de futuras integraciones o desarrollos más complejos, como consultas a información crediticia y funcionalidades transaccionales asociadas a la gestión de pago, las cuáles podrían aumentar la dificultad técnica del sistema. Otro riesgo cae en la posibilidad de que los requisitos relevantes permanezcan demasiado tiempo en estado parcial, afectando la continuidad del proceso para el usuario.
+
+Frente a estos riesgos, resulta fundamental priorizar los requisitos que permitan fortalecer y consolidar el flujo completo del sistema, comenzando por la formalización de las solicitudes, la validación de datos y la incorporación progresiva de mecanismos relacionados a la preaprobación. Junto a esto, será de suma importancia mantener actualizada la trazabilidad de los requisitos y enfocar el desarrollo en funcionalidades que vayan a acercar el sistema a una experiencia realmente utilizable. 
+
+En este sentido, el hito cumple el propósito de establecer un diagnóstico claro del proyecto base y entregar una base concreta para orientar su evolución durante el semestre.
+
 - Estado general del proyecto
 - Principales riesgos identificados
 - Próximos pasos para el desarrollo del sistema
