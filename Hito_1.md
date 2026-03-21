@@ -70,7 +70,7 @@ Revisión y análisis de los requisitos definidos originalmente para el proyecto
 
 El análisis considera cuáles requisitos se encuentran implementados, parcialmente implementados o no implementados, junto con su evidencia y observaciones relevantes para la continuidad del proyecto.
 
-Hacer click aquí 👉 para ver la [[Revisión y análisis de Requisitos]].
+Hacer click aquí 👉 para ver la [[revisión y análisis de requisitos]].
 
 ---
 
