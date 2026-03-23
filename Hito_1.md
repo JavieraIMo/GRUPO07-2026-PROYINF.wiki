@@ -14,14 +14,27 @@
 ---
 
 ## 1. Descripción del Hito
-El objetivo de este hito es realizar una retrospectiva del proyecto base del semestre anterior (2025-2), evaluando su estado actual y definiendo una base para el desarrollo del presente semestre.
+El objetivo de este, es realizar una retrospectiva del proyecto base del semestre anterior (2025-2), evaluando su estado actual y definiendo una base para el desarrollo del presente semestre.
 
+
+****Entregables principales****
+- Actualización de integrantes.
+- Identificación del proyecto base.
+- Evaluación del estado de proyecto.
+
+> Se toma como proyecto base el que fue realizado por el grupo 17 en INF-236 del semestre 2025-2 puesto que todos los miembros del grupo del semestre ya mencionado son participes del presente grupo
 ---
 
-## 👥 2. Actualización del Equipo
-- Integrantes actuales del grupo
-- Cambios respecto al semestre anterior (si aplica)
+## 2. 👥 Equipo
+Para este semestre (2026-1) el grupo se encuentra conformado por:
 
+| Nombre | Rol | Ingreso|
+|------|-------------|--------------|
+| Álvaro Aceituno| 202273520-1 |2026-1|
+| Emile Allué | 202273564-3 |2026-1|
+| Javiera Ibaca  | 202273624-0|2025-2|
+| Fernanda López| 202373638-4 |2025-2|
+| Antonia Salinas | 202330512-K |2025-2|
 ---
 
 ## 3. Análisis del Proyecto Base
