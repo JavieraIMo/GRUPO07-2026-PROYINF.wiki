@@ -68,10 +68,6 @@ Resumen general de la evaluación realizada al proyecto base.
 | **Work** | Prepared | Se han logrado avances en el desarrollo y se conocen los riesgos del proyecto. Sin embargo, aún falta definir una planificación más clara para los próximos hitos. |
 | **Way of Working** | In use | El equipo utiliza herramientas y una metodología de trabajo acordada. No obstante, algunos integrantes aún deben profundizar en el uso de la estructura del proyecto y la relación con SEMAT. |
 
----
-
-## Evidencia y análisis detallado
-
 El análisis completo de cada alpha junto con su evidencia se encuentra en la siguiente sección:
 
 ➡ [Ver análisis detallado de Alphas](./alphas-detallados.md)
