@@ -70,7 +70,7 @@ Resumen general de la evaluación realizada al proyecto base.
 
 El análisis completo de cada alpha junto con su evidencia se encuentra en la siguiente sección:
 
-➡ [Ver análisis detallado de Alphas](./alphas-detallados.md)
+➡ [Ver análisis detallado de Alphas](./Análisis-de-Alphas)
 
 ---
 
