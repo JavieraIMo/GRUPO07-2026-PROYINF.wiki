@@ -75,9 +75,25 @@ El análisis completo de cada alpha junto con su evidencia se encuentra en la si
 ---
 
 ## 6. Priorización y Plan de Mejora
-- Identificación de las 3 Alphas más críticas
-- Acciones concretas para avanzar al siguiente estado
-- Estrategia de mejora del proyecto
+
+1. Stakeholders (Hacia el estado: "Involved")
+
+Es fundamental recibir feedback del cliente para evaluar si todo lo que hemos desarrollado hasta ahora es coherente con lo que él espera. Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funcionalidad específica o si el cliente quiere implementar algo nuevo en el proyecto.
+
+**Medidas**: Coordinar una reunión con el cliente para conocer su opinión sobre los avances actuales. A partir de ahí, definiremos el rumbo del proyecto para este semestre y acordaremos a qué funcionalidades les daremos prioridad.
+
+2. Requirements (Hacia el estado: "Acceptable")
+
+Como mencionamos antes en la alpha, aunque las funcionalidades del proyecto operan de forma independiente, todavía no logramos una navegación fluida entre ellas. Esto nos impide ver el impacto real de los requisitos ya implementados. Además, debemos estar preparados por si el cliente solicita nuevos requerimientos tras la revisión.
+
+**Medidas**: Revisar las Historias de Usuario (HU) realizadas para verificar cuáles cumplen con sus criterios de éxito y cuáles están incompletas. El objetivo es terminar de implementarlas y asegurar que coincidan exactamente con lo que el cliente nos ha solicitado.
+
+3. Software System (Hacia el estado: "Usable")
+
+El software todavía no cuenta con las integraciones de APIs necesarias para manejar el pago de las cuotas, consulta de datos y otras funciones clave, lo que limita las pruebas de rendimiento real. Además, necesitamos pulir la navegación actual de la página para que el sistema no sólo sea funcional. Al conectar estas partes y mejorar el flujo entre pantallas, el proyecto dejará de ser una simple demostración y pasará a ser una herramienta funcional.
+
+**Medidas**: Iniciar la conexión de APIs utilizando versiones "Mocks" (datos de prueba) para testear la estabilidad del sistema antes de pasar a la etapa final. En paralelo, rediseñar el flujo de navegación de la página para asegurar que el usuario pueda moverse entre los módulos sin errores.
+
 
 ---
 
