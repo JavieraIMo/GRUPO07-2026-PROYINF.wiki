@@ -92,7 +92,7 @@ Como mencionamos antes en la alpha, aunque las funcionalidades del proyecto oper
 
 El software todavía no cuenta con las integraciones de APIs necesarias para manejar el pago de las cuotas, consulta de datos y otras funciones clave, lo que limita las pruebas de rendimiento real. Además, necesitamos pulir la navegación actual de la página para que el sistema no sólo sea funcional. Al conectar estas partes y mejorar el flujo entre pantallas, el proyecto dejará de ser una simple demostración y pasará a ser una herramienta funcional.
 
-**Medidas**: Iniciar la conexión de APIs utilizando versiones "Mocks" (datos de prueba) para testear la estabilidad del sistema antes de pasar a la etapa final. En paralelo, rediseñar el flujo de navegación de la página para asegurar que el usuario pueda moverse entre los módulos sin errores.
+**Medidas**: Iniciar la conexión de APIs utilizando versiones "Mocks" (datos de prueba) para testear la estabilidad del sistema antes de pasar a la etapa final. Además de rediseñar el flujo de navegación de la página para asegurar que el usuario pueda moverse entre los módulos sin errores.
 
 
 ---
