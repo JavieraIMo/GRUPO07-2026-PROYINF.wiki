@@ -100,17 +100,17 @@ El software todavía no cuenta con las integraciones de APIs necesarias para man
 
 ---
 
-## 📋 7. Revisión de Requisitos
+##  7. Revisión de Requisitos
 
 Revisión y análisis de los requisitos definidos originalmente para el proyecto base, con el objetivo de identificar su estado de implementación actual.
 
 El análisis considera cuáles requisitos se encuentran implementados, parcialmente implementados o no implementados, junto con su evidencia y observaciones relevantes para la continuidad del proyecto.
 
-[Haz clic aquí 📌 para ver más.](Revisión-y-Análisis-de-Requisitos-Hito-1)
+[Haz clic aquí  para ver más.](Revisión-y-Análisis-de-Requisitos-Hito-1)
 
 ---
 
-## 📍 8. Conclusiones
+##  8. Conclusiones
 
 El análisis realizado muestra que, en términos generales, el proyecto presenta un nivel de avance inicial sólido, especialmente en las funcionalidades asociadas a la simulación de préstamos, tanto para usuarios no registrados como para usuarios logueados. Sin embargo, también se evidencia que todavía existen funcionalidades importantes en estado parcial o no implementado, especialmente en aspectos relacionados con la evaluación crediticia, la preaprobación automática, la formalización de solicitudes, las recomendaciones personalizadas y la gestión de pagos.
 
