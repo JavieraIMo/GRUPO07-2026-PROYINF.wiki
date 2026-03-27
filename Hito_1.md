@@ -49,10 +49,13 @@ Para este semestre (2026-1) el grupo se encuentra conformado por:
 ## 4. Evaluación con SEMAT
 
 ### 4.1 Método utilizado
-Se utiliza el marco SEMAT para evaluar el estado del proyecto en función de sus Alphas.
+
+Para evaluar el estado de nuestro proyecto, utilizamos el marco de trabajo SEMAT. Este método nos permite analizar el estado actual a través de sus Alphas (dimensiones clave), comparando nuestros avances reales con los puntos de control o checklists que propone la metodología. De esta forma, podemos identificar lo que hemos logrado, además de evaluar lo qué nos falta para avanzar.
 
 ### 4.2 Resultados
-Resumen general de la evaluación realizada al proyecto base.
+Tras realizar el diagnóstico SEMAT se logró determinar que el proyecto se encuentra en una etapa de consolidación técnica. Contamos con una base sólida en cuanto a la definición de la solución (Oportunidad) y la organización del equipo (Team/Way of Working).
+
+Actualmente, el foco está puesto en cerrar la brecha entre tener componentes que funcionan por separado para lograr un sistema integrado y validado. El mayor desafío en estos momentos, es fortalecer la relación con los Stakeholders para recibir feedback y evolucionar el Software System de un estado demostrable a uno completamente usable.
 
 ---
 
@@ -92,7 +95,7 @@ Como mencionamos antes en la alpha, aunque las funcionalidades del proyecto oper
 
 El software todavía no cuenta con las integraciones de APIs necesarias para manejar el pago de las cuotas, consulta de datos y otras funciones clave, lo que limita las pruebas de rendimiento real. Además, necesitamos pulir la navegación actual de la página para que el sistema no sólo sea funcional. Al conectar estas partes y mejorar el flujo entre pantallas, el proyecto dejará de ser una simple demostración y pasará a ser una herramienta funcional.
 
-**Medidas**: Iniciar la conexión de APIs utilizando versiones "Mocks" (datos de prueba) para testear la estabilidad del sistema antes de pasar a la etapa final. Además de rediseñar el flujo de navegación de la página para asegurar que el usuario pueda moverse entre los módulos sin errores.
+**Medidas**: Iniciar la conexión de APIs utilizando versiones "Mocks" (interfaces de prueba o de simulación) para testear la estabilidad del sistema antes de pasar a la etapa final. Además de rediseñar el flujo de navegación de la página para asegurar que el usuario pueda moverse entre los módulos sin errores.
 
 
 ---
