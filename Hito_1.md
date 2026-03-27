@@ -83,9 +83,8 @@ El análisis completo de cada alpha junto con su evidencia se encuentra en la si
 
 A continuación se presentan las tres alphas prioritarias del proyecto, junto con su estado objetivo y las medidas definidas para avanzar hacia él.
 
----
 
-### 1. Stakeholders → Estado objetivo: **Involved**
+### 6.1. Stakeholders → Estado objetivo: **Involved**
 
 Es fundamental recibir feedback del cliente para evaluar si todo lo que hemos desarrollado hasta ahora es coherente con lo que él espera.  
 Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funcionalidad específica o si el cliente quiere implementar algo nuevo en el proyecto.
@@ -104,7 +103,7 @@ Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funciona
 
 ---
 
-### 2. Requirements → Estado objetivo: **Acceptable**
+### 6.2. Requirements → Estado objetivo: **Acceptable**
 
 Aunque las funcionalidades del proyecto operan de forma independiente, todavía no logramos una **navegación fluida entre ellas**.  
 Esto nos impide observar el impacto real de los requisitos ya implementados.
@@ -125,7 +124,7 @@ Además, debemos estar preparados por si el cliente solicita **nuevos requerimie
 
 ---
 
-### 3. Software System → Estado objetivo: **Usable**
+### 6.3. Software System → Estado objetivo: **Usable**
 
 Actualmente el software **no cuenta con las integraciones de APIs necesarias** para manejar funciones clave como:
 
