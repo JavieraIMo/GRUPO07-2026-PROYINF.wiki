@@ -79,13 +79,13 @@ El análisis completo de cada alpha junto con su evidencia se encuentra en la si
 
 ## 6. Priorización y Plan de Mejora
 
-# Prioritized SEMAT Alphas
+## Alphas Prioritarias
 
 A continuación se presentan las tres alphas prioritarias del proyecto, junto con su estado objetivo y las medidas definidas para avanzar hacia él.
 
 ---
 
-## 1. Stakeholders → Estado objetivo: **Involved**
+### 1. Stakeholders → Estado objetivo: **Involved**
 
 Es fundamental recibir feedback del cliente para evaluar si todo lo que hemos desarrollado hasta ahora es coherente con lo que él espera.  
 Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funcionalidad específica o si el cliente quiere implementar algo nuevo en el proyecto.
@@ -96,7 +96,7 @@ Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funciona
 | **Importancia** | Permite validar si el desarrollo está alineado con las expectativas del cliente. |
 | **Riesgo actual** | Podríamos estar desarrollando funcionalidades que no son prioritarias o que necesitan cambios. |
 
-### Medidas
+#### Medidas
 - Coordinar una **reunión con el cliente** para presentar los avances actuales.
 - Recoger **feedback sobre funcionalidades existentes**.
 - Definir el **rumbo del proyecto para este semestre**.
@@ -104,7 +104,7 @@ Necesitamos saber si vamos por buen camino, si debemos priorizar alguna funciona
 
 ---
 
-## 2. Requirements → Estado objetivo: **Acceptable**
+### 2. Requirements → Estado objetivo: **Acceptable**
 
 Aunque las funcionalidades del proyecto operan de forma independiente, todavía no logramos una **navegación fluida entre ellas**.  
 Esto nos impide observar el impacto real de los requisitos ya implementados.
@@ -117,7 +117,7 @@ Además, debemos estar preparados por si el cliente solicita **nuevos requerimie
 | **Problema actual** | Las funcionalidades no están completamente integradas. |
 | **Impacto** | Dificulta evaluar si las historias de usuario realmente cumplen su propósito. |
 
-### Medidas
+#### Medidas
 - Revisar las **Historias de Usuario (HU)** implementadas.
 - Verificar cuáles cumplen sus **criterios de aceptación**.
 - Identificar **funcionalidades incompletas o pendientes**.
@@ -125,13 +125,13 @@ Además, debemos estar preparados por si el cliente solicita **nuevos requerimie
 
 ---
 
-## 3. Software System → Estado objetivo: **Usable**
+### 3. Software System → Estado objetivo: **Usable**
 
 Actualmente el software **no cuenta con las integraciones de APIs necesarias** para manejar funciones clave como:
 
-- Pago de cuotas
-- Consulta de datos
-- Otros servicios críticos del sistema
+- Pago de cuotas  
+- Consulta de datos  
+- Otros servicios críticos del sistema  
 
 Esto limita las **pruebas de funcionamiento real**.
 
@@ -143,13 +143,11 @@ Además, la **navegación de la página necesita mejoras** para que el sistema n
 | **Problema actual** | Falta integración con APIs y navegación poco fluida. |
 | **Impacto** | El sistema funciona más como demostración que como producto real. |
 
-### Medidas
+#### Medidas
 - Implementar integraciones con **APIs mediante versiones *Mock*** (interfaces simuladas) para probar estabilidad.
 - Realizar **pruebas de funcionamiento del sistema completo** antes de integrar servicios reales.
 - **Rediseñar el flujo de navegación** de la aplicación.
 - Asegurar que los usuarios puedan **moverse entre los módulos sin errores**.
-
----
 
 ##  7. Revisión de Requisitos
 
