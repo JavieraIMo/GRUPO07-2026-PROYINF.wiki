@@ -38,11 +38,19 @@ Para este semestre (2026-1) el grupo se encuentra conformado por:
 ---
 
 ## 3. Análisis del Proyecto Base
-- Descripción general del sistema
-- Tecnologías utilizadas
-- Estado actual del sistema
-- Principales problemas detectados
-- Oportunidades de mejora
+Grupo Alara es una aplicación web de simulación de préstamos crediticios desarrollada por el Grupo 7 durante el semestre 2025-2. El sistema permite a usuarios calcular préstamos, simular escenarios financieros y gestionar solicitudes a través de una interfaz profesional de estilo bancario.
+
+Al cierre del semestre 2025-2, el proyecto cuenta con 4 hitos completados y las siguientes funcionalidades implementadas:
+
+- Sistema de autenticación completo (registro, login, validación RUT chileno)
+- Simulador básico de préstamos con cálculo de cuotas e intereses
+- Base de datos PostgreSQL configurada con modelos definidos
+- Frontend responsive organizado por roles de usuario
+- Contenedorización completa con Docker Compose
+
+Las funcionalidades aún pendientes incluyen el simulador avanzado, el sistema de evaluación crediticia, el dashboard administrativo y la integración con medios de pago.
+
+Para ver más, haga click [aquí](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF?tab=readme-ov-file#proyecto-base)
 
 ---
 
