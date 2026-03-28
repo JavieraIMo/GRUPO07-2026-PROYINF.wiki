@@ -79,7 +79,7 @@ El análisis completo de cada alpha junto con su evidencia se encuentra en la si
 
 ## 6. Priorización y Plan de Mejora
 
-## Alphas Prioritarias
+### Alphas Prioritarias
 
 A continuación se presentan las tres alphas prioritarias del proyecto, junto con su estado objetivo y las medidas definidas para avanzar hacia él.
 
