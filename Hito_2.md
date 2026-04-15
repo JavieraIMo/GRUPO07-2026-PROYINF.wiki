@@ -47,10 +47,10 @@
 
 ## 2. Historias de Usuario (Nuevas)
 
->Las historias de usuario incorporadas en este hito buscan responder a los nuevos requerimientos del proyecto, permitiendo evolucionar el sistema desde una herramienta de simulación hacia una solución más completa y alineada con un proceso real de préstamos digitales.
+Las historias de usuario incorporadas en este hito buscan responder a los nuevos requerimientos del proyecto, permitiendo evolucionar el sistema desde una herramienta de simulación hacia una solución más completa y alineada con un proceso real de préstamos digitales.
 Cada historia de usuario ha sido definida junto a sus criterios de aceptación y se encuentra documentada en detalle en los issues del repositorio, donde además se puede observar su relación con funcionalidades existentes.
 
-[Haz clic aquí para ver las nuevas HU.](Nuevas-Historias-Usuario-hito2)
+👉[Haz clic aquí para ver las nuevas HU.](Nuevas-Historias-Usuario-hito2)
 
 ---
 
