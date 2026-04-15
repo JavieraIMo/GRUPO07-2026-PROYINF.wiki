@@ -14,6 +14,7 @@ para **conocer una oferta personalizada con alta probabilidad de aprobación**.
 - [ ] Se muestra la probabilidad de aprobación
 - [ ] La recomendación se presenta como "oferta recomendada"
 - [ ] El usuario puede elegir continuar o modificar condiciones asociadas a la oferta
+> Esta historia de usuario introduce una mejora en el proceso de simulación, permitiendo que el sistema no solo entregue resultados en base a parámetros ingresados, sino que también recomiende condiciones óptimas de préstamo considerando la información financiera del usuario. Esto permite entregar una experiencia más personalizada y cercana a un escenario real.
 ---
 
 ### [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18): Captura automática de datos
