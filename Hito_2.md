@@ -49,7 +49,8 @@
 
 ## 2. Historias de Usuario (Nuevas)
 
-> Las siguientes 5 HUs fueron identificadas a partir de los **nuevos requisitos del cliente**. Cada una está vinculada a los post-its del tablero de alcance. Recordar que "iniciar sesión" no constituye una historia de usuario válida.
+>Las historias de usuario incorporadas en este hito buscan responder a los nuevos requerimientos del proyecto, permitiendo evolucionar el sistema desde una herramienta de simulación hacia una solución más completa y alineada con un proceso real de préstamos digitales.
+Cada historia de usuario ha sido definida junto a sus criterios de aceptación y se encuentra documentada en detalle en los issues del repositorio, donde además se puede observar su relación con funcionalidades existentes.
 
 ---
 
