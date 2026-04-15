@@ -182,3 +182,10 @@ Como [rol], quiero [acción] para [objetivo].
 ## 5. Material Adicional
 
 > Incluir aquí cualquier material complementario que el equipo considere relevante para el contexto del Hito 2 (entrevistas, bocetos, notas de reunión, etc.).
+
+
+## Navegación
+
+**⬅️ Volver a:** [[Home]] 
+**⬅️ Volver a:** [[Hito_2]]  
+**➡️ Siguiente hito:** [[Hito_3]]
