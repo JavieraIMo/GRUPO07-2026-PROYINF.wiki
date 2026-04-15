@@ -47,11 +47,13 @@
 
 ## 2. Historias de Usuario (Nuevas)
 
+## 2. Historias de Usuario (Nuevas)
+
 > Las siguientes 5 HUs fueron identificadas a partir de los **nuevos requisitos del cliente**. Cada una está vinculada a los post-its del tablero de alcance. Recordar que "iniciar sesión" no constituye una historia de usuario válida.
 
 ---
 
-### [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17): [Recomendación inteligente]
+### [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17): Recomendación inteligente
 
 **Descripción:**
 Como **usuario registrado**, 
@@ -66,7 +68,7 @@ para **conocer una oferta personalizada con alta probabilidad de aprobación**.
 
 ---
 
-### HU-XX: [Título de la Historia]
+### [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18): Captura automática de datos
 
 **Descripción:**
 Como [rol], quiero [acción] para [objetivo].
@@ -79,7 +81,7 @@ Como [rol], quiero [acción] para [objetivo].
 
 ---
 
-### HU-XX: [Título de la Historia]
+### [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19): Evaluación de riesgo
 
 **Descripción:**
 Como [rol], quiero [acción] para [objetivo].
@@ -92,7 +94,7 @@ Como [rol], quiero [acción] para [objetivo].
 
 ---
 
-### HU-XX: [Título de la Historia]
+### [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20): Firma digital
 
 **Descripción:**
 Como [rol], quiero [acción] para [objetivo].
@@ -105,7 +107,7 @@ Como [rol], quiero [acción] para [objetivo].
 
 ---
 
-### HU-XX: [Título de la Historia]
+### [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/21): Preaprobación
 
 **Descripción:**
 Como [rol], quiero [acción] para [objetivo].
@@ -115,6 +117,8 @@ Como [rol], quiero [acción] para [objetivo].
 **Criterios de aceptación:**
 - _Dado_ [contexto], _cuando_ [acción], _entonces_ [resultado esperado].
 - _Dado_ [contexto], _cuando_ [acción], _entonces_ [resultado esperado].
+
+### [HU-16](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22): Desembolso
 
 ---
 
