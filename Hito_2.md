@@ -15,9 +15,13 @@
 
 ## 1. Tablero de Alcance del Sistema de Información
 
+Para ver el tablero completo haga click en el siguiente enlace. [tablero digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
+
 ### 1.1 Objetivo del Proyecto (actualizado)
 
-> Describir el objetivo del proyecto actualizado en base a los nuevos requisitos del cliente.
+* Transformación Digital de un Sistema Financiero
+* Automatización en captura de los datos
+* Prestamos personalizados
 
 ### 1.2 Actores Relevantes (actualizados)
 
