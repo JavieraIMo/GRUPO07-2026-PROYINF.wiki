@@ -41,23 +41,23 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 | Post-it / Funcionalidad | Estado |
 |---|---|
-| P-04 | En desarrollo / En revisión / En lanzamiento |
-| P-06 | En desarrollo / En revisión / En lanzamiento |
-| P-05 | En desarrollo / En revisión / En lanzamiento |
-| P-56 | En desarrollo / En revisión / En lanzamiento |
-| P-55 | En desarrollo / En revisión / En lanzamiento |
-| P-10 | En desarrollo / En revisión / En lanzamiento |
-| P-09 | En desarrollo / En revisión / En lanzamiento |
-| P-08 | En desarrollo / En revisión / En lanzamiento |
-| P-30 | En desarrollo / En revisión / En lanzamiento |
-| P-31 | En desarrollo / En revisión / En lanzamiento |
-| P-54 | En desarrollo / En revisión / En lanzamiento |
-| P-17 | En desarrollo / En revisión / En lanzamiento |
-| P-21 | En desarrollo / En revisión / En lanzamiento |
-| P-37 | En desarrollo / En revisión / En lanzamiento |
-| P-36 | En desarrollo / En revisión / En lanzamiento |
-| P-47 | En desarrollo / En revisión / En lanzamiento |
-| P-45 | En desarrollo / En revisión / En lanzamiento |
+| P-04 | En desarrollo |
+| P-06 | Por Hacer |
+| P-05 | En desarrollo |
+| P-56 | Por Hacer |
+| P-55 | En desarrollo |
+| P-10 | En desarrollo |
+| P-09 | En desarrollo |
+| P-08 | Por Hacer |
+| P-30 | Completado |
+| P-31 | Por Hacer |
+| P-54 | Completado |
+| P-17 | Por Hacer |
+| P-21 | En desarrollo |
+| P-37 | Completado |
+| P-36 | En desarrollo |
+| P-47 | Por Hacer |
+| P-45 | Por Hacer|
 
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
