@@ -15,7 +15,8 @@
 
 ## 1. Tablero de Alcance del Sistema de Información
 
-Para ver el tablero completo haga click en el siguiente enlace. [tablero digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
+Para ver el tablero completo haga click en el siguiente enlace. 
+[Tablero Digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
 
 ### 1.1 Objetivo del Proyecto (actualizado)
 
@@ -27,9 +28,12 @@ Para ver el tablero completo haga click en el siguiente enlace. [tablero digital
 
 > Listar y describir los roles/actores relevantes del sistema, actualizados según los nuevos requisitos.
 
-| Actor | Descripción |
-|---|---|
-| ... | ... |
+| Actor | Descripción | ID posit|
+|---|---|---|
+|Cliente| Persona natural que solicita el préstamo| P-04 |
+|Administrador| Usuario interno que define reglas de negocio y gestiona el sistema. | P-05 |
+|Trabajador de Scoring| Es el encargado de la salud financiera de la institución y de la prevención de fraudes. | P-06 |
+|Encargado de Campañas| Encargado de realizar el sistema de campañas de prestamos |P-07|
 
 ### 1.3 Alcance Actual del Producto (As-Is)
 
@@ -62,7 +66,7 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 ### Escala de Story Points utilizada
 
-**Escala:**Fibonacci 1 – 2 – 3 – 5 – 8
+**Escala:** Fibonacci 1 – 2 – 3 – 5 – 8
 
 ### Resultado de la estimación
 
