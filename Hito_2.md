@@ -51,10 +51,12 @@
 
 ---
 
-### HU-XX: [Título de la Historia]
+### [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17): [Recomendación inteligente]
 
 **Descripción:**
-Como [rol], quiero [acción] para [objetivo].
+Como **usuario registrado**, 
+quiero **que el sistema me recomiende un un préstamo basado en mis datos financieros** 
+para **conocer una oferta personalizada con alta probabilidad de aprobación**.
 
 **Post-it(s) vinculado(s):** [nombre del post-it]
 
