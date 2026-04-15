@@ -15,6 +15,7 @@ para **conocer una oferta personalizada con alta probabilidad de aprobación**.
 - [ ] La recomendación se presenta como "oferta recomendada"
 - [ ] El usuario puede elegir continuar o modificar condiciones asociadas a la oferta
 > Esta historia de usuario introduce una mejora en el proceso de simulación, permitiendo que el sistema no solo entregue resultados en base a parámetros ingresados, sino que también recomiende condiciones óptimas de préstamo considerando la información financiera del usuario. Esto permite entregar una experiencia más personalizada y cercana a un escenario real.
+👉 [Ver detalle en issue](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17)
 ---
 
 ### [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18): Captura automática de datos
@@ -32,6 +33,7 @@ para **evitar ingresar información manualmente**.
 - [ ] Los campos del formulario se completan de forma automática
 - [ ] En caso de que falten datos, el usuario los puede completar manualmente
 - [ ] Si se presenta alguna inconsistencia, el sistema muestra error y no se le permite al usuario continuar
+>Esta historia de usuario incorpora reglas de negocio que permiten validar si el usuario cumple con condiciones mínimas antes de enviar una solicitud. Su objetivo es evitar el procesamiento de solicitudes inválidas y asegurar que el flujo continúe solo con casos viables, alineándose con prácticas reales del sistema financiero.
 ---
 
 ### [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19): Evaluación de riesgo
@@ -48,6 +50,7 @@ para **decidir si la solicitud se aprueba o se rechaza**.
 - [x] Aplicando reglas de evaluación de riesgo, el sistema determina si está aprobado, rechazado o en revisión
 - [x] El resultado se muestra al usuario, guardándose automáticamente en el sistema
 - [ ] Solo las solicitudes aprobadas pueden continuar a la parte de firma 
+>Esta historia de usuario corresponde a una de las funcionalidades centrales del sistema, ya que permite evaluar el riesgo del cliente mediante un modelo de scoring. A partir de este análisis, el sistema puede determinar si una solicitud es aprobada, rechazada o queda en revisión, incorporando lógica de decisión propia del negocio.
 ---
 
 ### [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20): Firma digital
