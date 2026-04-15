@@ -59,13 +59,13 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 | Post-it / Funcionalidad nueva | Estado |
 |---|---|
-| P-06 | Por Hacer |
-| P-56 | Por Hacer |
-| P-08 | Por Hacer |
-| P-31 | Por Hacer |
-| P-17 | Por Hacer |
-| P-47 | Por Hacer |
-| P-45 | Por Hacer|
+| P-06 Administrador| Por Hacer |
+| P-56 Actualizar Perfil del cliente | Por Hacer |
+| P-08 Formulario sobre ingresos/gastos del cliente| Por Hacer |
+| P-31 Flujo de venta y evaluación| Por Hacer |
+| P-17 Reporte de simulación y Oferta| Por Hacer |
+| P-47 Canales de acceso| Por Hacer |
+| P-45 Experiencia de usuario (UX) proactiva| Por Hacer|
 
 ---
 
