@@ -41,22 +41,24 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 | Post-it / Funcionalidad | Estado |
 |---|---|
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
-| ... | En desarrollo / En revisión / En lanzamiento |
+| P-04 | En desarrollo / En revisión / En lanzamiento |
+| P-06 | En desarrollo / En revisión / En lanzamiento |
+| P-05 | En desarrollo / En revisión / En lanzamiento |
+| P-56 | En desarrollo / En revisión / En lanzamiento |
+| P-55 | En desarrollo / En revisión / En lanzamiento |
+| P-10 | En desarrollo / En revisión / En lanzamiento |
+| P-09 | En desarrollo / En revisión / En lanzamiento |
+| P-08 | En desarrollo / En revisión / En lanzamiento |
+| P-30 | En desarrollo / En revisión / En lanzamiento |
+| P-31 | En desarrollo / En revisión / En lanzamiento |
+| P-54 | En desarrollo / En revisión / En lanzamiento |
+| P-17 | En desarrollo / En revisión / En lanzamiento |
+| P-21 | En desarrollo / En revisión / En lanzamiento |
+| P-37 | En desarrollo / En revisión / En lanzamiento |
+| P-36 | En desarrollo / En revisión / En lanzamiento |
+| P-47 | En desarrollo / En revisión / En lanzamiento |
+| P-45 | En desarrollo / En revisión / En lanzamiento |
+
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
 
