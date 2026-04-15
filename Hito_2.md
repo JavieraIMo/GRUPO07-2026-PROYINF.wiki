@@ -126,12 +126,9 @@ Como [rol], quiero [acción] para [objetivo].
 
 ### Escala de Story Points utilizada
 
-> Ejemplo: Fibonacci reducida (1, 2, 3, 5, 8) o escala lineal (1–8). Justificar la elección.
-
-**Escala:** 1 – 2 – 3 – 5 – 8
+**Escala:**Fibonacci 1 – 2 – 3 – 5 – 8
 
 ### Resultado de la estimación
-
 
 
 | Usuario | Alvaro | Emile | Javiera | Fernanda | Antonia | **Total** |
@@ -144,8 +141,6 @@ Como [rol], quiero [acción] para [objetivo].
 | **HU16** | 3 | 5 | 5 | 3 | 3 | **19** |
 
 
-
-
 ### HU de Mayor Prioridad: HU-XX
 
 **Justificación de prioridad:**
@@ -155,9 +150,9 @@ Como [rol], quiero [acción] para [objetivo].
 
 | # | Tarea | Tiempo estimado | Tiempo real | Responsable |
 |---|---|---|---|---|
-| 1 | ... | ... | ... | ... |
-| 2 | ... | ... | ... | ... |
-| 3 | ... | ... | ... | ... |
+| 13 | ... | ... | ... | ... |
+| 12| ... | ... | ... | ... |
+| 14 | ... | ... | ... | ... |
 
 > El registro detallado de cada tarea (descripción y tiempo empleado) se encuentra documentado como comentarios en el Issue correspondiente en el repositorio: [enlace al issue].
 
