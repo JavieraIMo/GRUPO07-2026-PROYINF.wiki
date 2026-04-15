@@ -187,5 +187,5 @@ Como [rol], quiero [acción] para [objetivo].
 ## Navegación
 
 **⬅️ Volver a:** [[Home]]   
-**⬅️ Volver a:** [[Hito_1]]   
+**⬅️ Hito anterior:** [[Hito_1]]   
 **➡️ Siguiente hito:** [[Hito_3]]
