@@ -42,6 +42,21 @@ Para ver el tablero completo haga click en el siguiente enlace.
 | Post-it / Funcionalidad | Estado |
 |---|---|
 | ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
+| ... | En desarrollo / En revisión / En lanzamiento |
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
 
