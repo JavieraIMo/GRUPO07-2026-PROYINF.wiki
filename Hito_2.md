@@ -126,13 +126,16 @@ Como [rol], quiero [acción] para [objetivo].
 
 ### Resultado de la estimación
 
-| HU | Descripción breve | Story Points asignados | Justificación |
-|---|---|---|---|
-| HU-XX | ... | ... | ... |
-| HU-XX | ... | ... | ... |
-| HU-XX | ... | ... | ... |
-| HU-XX | ... | ... | ... |
-| HU-XX | ... | ... | ... |
+
+  | Alvaro | Emile | Javiera | Fernanda | Antonia | Total| Justificación
+-- | -- | -- | -- | -- | -- | --|
+HU11 | 5 | 3 | 3 | 5 | 3 | 19|
+HU12 | 5 | 3 | 8 | 3 | 5 | 24|
+HU13 | 5 | 5 | 8 | 8 | 8 | 34|
+HU14 | 3 | 5 | 3 | 5 | 5 | 21|
+HU15 | 2 | 1 | 3 | 1 | 1 | 8|
+HU16 | 3 | 5 | 5 | 3 | 3 | 19|
+
 
 ### HU de Mayor Prioridad: HU-XX
 
