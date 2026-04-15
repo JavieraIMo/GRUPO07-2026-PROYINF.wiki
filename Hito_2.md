@@ -42,22 +42,15 @@ Para ver el tablero completo haga click en el siguiente enlace.
 | Post-it / Funcionalidad | Estado |
 |---|---|
 | P-04 | En desarrollo |
-| P-06 | Por Hacer |
 | P-05 | En desarrollo |
-| P-56 | Por Hacer |
 | P-55 | En desarrollo |
 | P-10 | En desarrollo |
 | P-09 | En desarrollo |
-| P-08 | Por Hacer |
 | P-30 | Completado |
-| P-31 | Por Hacer |
 | P-54 | Completado |
-| P-17 | Por Hacer |
 | P-21 | En desarrollo |
 | P-37 | Completado |
 | P-36 | En desarrollo |
-| P-47 | Por Hacer |
-| P-45 | Por Hacer|
 
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
@@ -66,7 +59,13 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 | Post-it / Funcionalidad nueva | Estado |
 |---|---|
-| ... | Por hacer |
+| P-06 | Por Hacer |
+| P-56 | Por Hacer |
+| P-08 | Por Hacer |
+| P-31 | Por Hacer |
+| P-17 | Por Hacer |
+| P-47 | Por Hacer |
+| P-45 | Por Hacer|
 
 ---
 
