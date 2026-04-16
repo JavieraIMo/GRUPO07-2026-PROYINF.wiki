@@ -16,6 +16,7 @@
 ## 1. Tablero de Alcance del Sistema de Información
 
 Para ver el tablero completo haga click en el siguiente enlace. 
+
 [Tablero Digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
 
 ### 1.1 Objetivo del Proyecto (actualizado)
@@ -26,8 +27,6 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 ### 1.2 Actores Relevantes (actualizados)
 
-> Listar y describir los roles/actores relevantes del sistema, actualizados según los nuevos requisitos.
-
 | Actor | Descripción | ID posit|
 |---|---|---|
 |Cliente| Persona natural que solicita el préstamo| P-04 |
@@ -37,7 +36,6 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 ### 1.3 Alcance Actual del Producto (As-Is)
 
-> Descripción del estado actual del producto según lo desarrollado en Análisis y Diseño. Refleja las funcionalidades ya implementadas completa o parcialmente, plasmadas en el tablero mediante post-its.
 
 | Post-it / Funcionalidad | Estado |
 |---|---|
@@ -54,8 +52,6 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
-
-> Nuevos requisitos identificados a partir del cliente. Todos los post-its nuevos se marcan como **"Por hacer"**.
 
 | Post-it / Funcionalidad nueva | Estado |
 |---|---|
@@ -105,13 +101,13 @@ Para calcular los Story Points usamos la escala de Fibonacci 1 – 2 – 3 – 5
 
 ### Descomposición en Tareas
 
-Para más detalle presione el link de las HU que desea revisar con más detalles.
+Para más detalle presione la historia de usuario al cual desee revisar con más detalle
 
  Tarea | Tiempo estimado | Tiempo real |
 |---|---|---|
-| HU13 | 2 Semanas | 3 Semanas |  
-| HU12| 2 Semanas | 3 Semanas | 
-| HU14 | 2 Semanas | 3 Semanas | 
+| [HU13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | 2 Semanas | 3 Semanas |  
+| [HU12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | 2 Semanas | 3 Semanas | 
+| [HU14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | 2 Semanas | 3 Semanas | 
 
 
 
