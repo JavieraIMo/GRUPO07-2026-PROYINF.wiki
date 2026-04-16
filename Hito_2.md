@@ -39,16 +39,16 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 | Post-it / Funcionalidad | Estado |
 |---|---|
-| P-04 | En desarrollo |
-| P-05 | En desarrollo |
-| P-55 | En desarrollo |
-| P-10 | En desarrollo |
-| P-09 | En desarrollo |
-| P-30 | Completado |
-| P-54 | Completado |
-| P-21 | En desarrollo |
-| P-37 | Completado |
-| P-36 | En desarrollo |
+| P-04 Cliente | En desarrollo |
+| P-05 Trabajador de Scoring| En desarrollo |
+| P-55 Formulario de Consentimiento Cliente | En desarrollo |
+| P-10 Configuración del Sistema de Scoring | En desarrollo |
+| P-09 Formulario de Datos Personales para la solicitud de credito  | En desarrollo |
+| P-30 Gestión de Clientes y Prospectos | Completado |
+| P-54 Historial de Simulaciones | Completado |
+| P-21 Resultados de Simulación Proactiva | En desarrollo |
+| P-37 Lógica de Simulación y Filtro de "No Calificación" | Completado |
+| P-36 Gestión de Cobranza Automática | En desarrollo |
 
 
 ### 1.4 Alcance Nuevo del Producto (To-Be)
