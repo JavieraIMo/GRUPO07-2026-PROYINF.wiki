@@ -37,31 +37,32 @@ Para ver el tablero completo haga click en el siguiente enlace.
 ### 1.3 Alcance Actual del Producto (As-Is)
 
 
-| Post-it / Funcionalidad | Estado |
-|---|---|
-| P-04 Cliente | En desarrollo |
-| P-05 Trabajador de Scoring| En desarrollo |
-| P-55 Formulario de Consentimiento Cliente | En desarrollo |
-| P-10 Configuración del Sistema de Scoring | En desarrollo |
-| P-09 Formulario de Datos Personales para la solicitud de credito  | En desarrollo |
-| P-30 Gestión de Clientes y Prospectos | Completado |
-| P-54 Historial de Simulaciones | Completado |
-| P-21 Resultados de Simulación Proactiva | En desarrollo |
-| P-37 Lógica de Simulación y Filtro de "No Calificación" | Completado |
-| P-36 Gestión de Cobranza Automática | En desarrollo |
+| Post-it / Funcionalidad | Estado        | Historia de Usuario |
+|------------------------|--------------|--------------------|
+| P-04 Cliente | En desarrollo | HU-5 |
+| P-05 Trabajador de Scoring | En desarrollo | HU-4 |
+| P-55 Formulario de Consentimiento Cliente | En desarrollo | HU-14 |
+| P-10 Configuración del Sistema de Scoring | En desarrollo | - |
+| P-09 Formulario de Datos Personales | En desarrollo | HU-5 |
+| P-30 Gestión de Clientes y Prospectos | Completado | - |
+| P-54 Historial de Simulaciones | Completado | HU-12 |
+| P-21 Resultados de Simulación Proactiva | En desarrollo | HU-2, HU-10, HU-14 |
+| P-37 Lógica de Simulación y Filtro | Completado | HU-4 |
+| P-36 Gestión de Cobranza Automática | En desarrollo | HU-7 |
 
+---
 
-### 1.4 Alcance Nuevo del Producto (To-Be)
+## 1.4 Alcance Nuevo del Producto (To-Be)
 
-| Post-it / Funcionalidad nueva | Estado |
-|---|---|
-| P-06 Administrador| Por Hacer |
-| P-56 Actualizar Perfil del cliente | Por Hacer |
-| P-08 Formulario sobre ingresos/gastos del cliente| Por Hacer |
-| P-31 Flujo de venta y evaluación| Por Hacer |
-| P-17 Reporte de simulación y Oferta| Por Hacer |
-| P-47 Canales de acceso| Por Hacer |
-| P-45 Experiencia de usuario (UX) proactiva| Por Hacer|
+| Post-it / Funcionalidad nueva | Estado     | Historia de Usuario |
+|-----------------------------|-----------|--------------------|
+| P-06 Administrador | Por Hacer | - |
+| P-56 Actualizar Perfil del cliente | Por Hacer | - |
+| P-08 Formulario ingresos/gastos | Por Hacer | HU-6 |
+| P-31 Flujo de venta y evaluación | Por Hacer | HU-1, HU-3, HU-9, HU-11 |
+| P-17 Reporte de simulación y Oferta | Por Hacer | HU-6, HU-15 |
+| P-47 Canales de acceso | Por Hacer | - |
+| P-45 Experiencia de usuario (UX) proactiva | Por Hacer | HU-8, HU-9 |
 
 ---
 
