@@ -82,7 +82,7 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 ### Escala de Story Points utilizada
 
-**Escala:** Fibonacci 1 – 2 – 3 – 5 – 8
+Para calcular los Story Points usamos la escala de Fibonacci 1 – 2 – 3 – 5 – 8
 
 ### Resultado de la estimación
 
@@ -97,12 +97,15 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 | **HU16** | 3 | 5 | 5 | 3 | 3 | **19** |
 
 
-### HU de Mayor Prioridad: HU-XX
+### HU de Mayor Prioridad: HU-13
 
-**Justificación de prioridad:**
-> Explicar por qué esta HU fue seleccionada como la de mayor prioridad (valor para el negocio, dependencias, riesgo, etc.).
+**Justificación de prioridad:** Esta historia de usuario es una de las funcionalidades centrales del sistema, ya que permite evaluar el riesgo del cliente mediante un modelo de scoring. A partir de este análisis, el sistema puede determinar si una solicitud es aprobada, rechazada o queda en revisión, incorporando lógica de decisión propia del negocio. Siendo una funcionalidad clave para el proyecto y del cual nos apoyaremos mucho su funcionamiento para los futuros avances de las HU's a desarrollar. 
+
+
 
 ### Descomposición en Tareas
+
+Para más detalle presione el link de las HU que desea revisar con más detalles.
 
  Tarea | Tiempo estimado | Tiempo real |
 |---|---|---|
@@ -110,7 +113,7 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 | HU12| 2 Semanas | 3 Semanas | 
 | HU14 | 2 Semanas | 3 Semanas | 
 
-> El registro detallado de cada tarea (descripción y tiempo empleado) se encuentra documentado como comentarios en el Issue correspondiente en el repositorio: [enlace al issue].
+
 
 ---
 
