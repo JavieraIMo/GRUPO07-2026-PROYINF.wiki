@@ -104,11 +104,11 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 ### Descomposición en Tareas
 
-| # | Tarea | Tiempo estimado | Tiempo real | Responsable |
-|---|---|---|---|---|
-| 13 | ... | ... | ... | ... |
-| 12| ... | ... | ... | ... |
-| 14 | ... | ... | ... | ... |
+ Tarea | Tiempo estimado | Tiempo real |
+|---|---|---|
+| HU13 | 2 Semanas | 3 Semanas |  
+| HU12| 2 Semanas | 3 Semanas | 
+| HU14 | 2 Semanas | 3 Semanas | 
 
 > El registro detallado de cada tarea (descripción y tiempo empleado) se encuentra documentado como comentarios en el Issue correspondiente en el repositorio: [enlace al issue].
 
