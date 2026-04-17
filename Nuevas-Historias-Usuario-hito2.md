@@ -48,7 +48,7 @@ para **decidir si la solicitud se aprueba o se rechaza**.
 - [x] Considerar datos financieros del cliente usando fuentes externas (ej: DICOM)
 - [x] Aplicando reglas de evaluación de riesgo, el sistema determina si está aprobado, rechazado o en revisión
 - [x] El resultado se muestra al usuario, guardándose automáticamente en el sistema
-- [ ] Solo las solicitudes aprobadas pueden continuar a la parte de firma 
+- [x] Solo las solicitudes aprobadas pueden continuar a la parte de firma 
 >Esta historia de usuario es una de las funcionalidades centrales del sistema, ya que permite evaluar el riesgo del cliente mediante un modelo de scoring. A partir de este análisis, el sistema puede determinar si una solicitud es aprobada, rechazada o queda en revisión, incorporando lógica de decisión propia del negocio.
 ---
 
