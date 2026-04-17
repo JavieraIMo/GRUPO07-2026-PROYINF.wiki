@@ -1,16 +1,3 @@
-## Resumen de Artefactos Modificados
-
-> Esta sección debe completarse indicando explícitamente qué artefactos fueron modificados como consecuencia de los nuevos requisitos del cliente, junto con una justificación breve del cambio.
-
-| Artefacto | Tipo de cambio | Justificación |
-|---|---|---|
-| Tablero de alcance | Actualización | ... |
-| Diagrama de contexto | Actualización | ... |
-| Modelo de dominio | Actualización | ... |
-| Historias de usuario | Nuevas / Modificadas | ... |
-
----
-
 ## 1. Tablero de Alcance del Sistema de Información
 
 Para ver el tablero completo haga click en el siguiente enlace. 
