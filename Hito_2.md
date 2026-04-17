@@ -1,5 +1,3 @@
-# Hito 2
-
 ## Resumen de Artefactos Modificados
 
 > Esta sección debe completarse indicando explícitamente qué artefactos fueron modificados como consecuencia de los nuevos requisitos del cliente, junto con una justificación breve del cambio.
