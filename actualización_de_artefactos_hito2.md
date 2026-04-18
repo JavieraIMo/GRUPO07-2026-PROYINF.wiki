@@ -1,5 +1,11 @@
+## Descripción
 
-### Diagrama de Contexto (actualizado)
+En este apartado se presentan las actualizaciones realizadas a los artefactos del sistema, en función de los nuevos requerimientos del cliente.
+
+Estos cambios permiten reflejar la evolución del sistema, incorporando nuevos actores, procesos y reglas de negocio, asegurando la coherencia entre el análisis, diseño e implementación.
+
+---
+## 1. Diagrama de Contexto (actualizado)
 
 > Insertar imagen o enlace al diagrama de contexto actualizado. Justificar los cambios realizados respecto a la versión anterior.
 
