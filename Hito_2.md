@@ -82,7 +82,7 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 ---
 
-## 3. Estimación y Planificación
+## Estimación y Planificación
 
 Se realizó la estimación de esfuerzo de las nuevas historias de usuario mediante la técnica de Planning Poker, utilizando la escala de Fibonacci.
 
