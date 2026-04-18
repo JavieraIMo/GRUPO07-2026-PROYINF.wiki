@@ -3,16 +3,16 @@
 ## Navegación
 - 📌 Descripción
 - 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
-- 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
+- 🧩 [Historias de Usuario](#historias-de-usuario-(nuevas))
 - 📌 [Estimación y Planificación](#estimación-y-planificación)
-- 🔄 [Artefactos Actualizados](Artefactos_Hito2)
+- 🔄 [Artefactos Actualizados](#actualización-de-artefactos)
 
 ---
 ## Descripción
 
 Este hito tiene como objetivo actualizar los artefactos del proyecto en base a nuevos requerimientos del cliente, incorporando nuevas historias de usuario y desarrollando una de ellas.
 
-## 1.[[Tablero de Alcance del Sistema de Información]]
+## [[Tablero de Alcance del Sistema de Información]]
 
 [Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155)
  >Es necesario crear una cuenta para visualizarlo.
@@ -73,7 +73,7 @@ Este hito tiene como objetivo actualizar los artefactos del proyecto en base a n
 
 ---
 
-## 2. Historias de Usuario (Nuevas)
+## Historias de Usuario (Nuevas)
 
 Las historias de usuario incorporadas en este hito buscan responder a los nuevos requerimientos del proyecto, permitiendo evolucionar el sistema desde una herramienta de simulación hacia una solución más completa y alineada con un proceso real de préstamos digitales.
 Cada historia de usuario ha sido definida junto a sus criterios de aceptación y se encuentra documentada en detalle en los issues del repositorio, donde además se puede observar su relación con funcionalidades existentes.
@@ -88,7 +88,7 @@ Se realizó la estimación de esfuerzo de las nuevas historias de usuario median
 
 A partir de esta evaluación, se identificó la HU-13 como la de mayor prioridad, debido a su impacto en la lógica central del sistema. Esta fue descompuesta en tareas y desarrollada, registrando tanto el tiempo estimado como el real, permitiendo evaluar la planificación del equipo.
 
-[click aquí](estimación_hu_planning_poker) para ver más.
+👉[Haz click aquí](estimación_hu_planning_poker) para ver más.
 
 ### Escala de Story Points utilizada
 
@@ -126,7 +126,7 @@ Para más detalle presione la historia de usuario al cual desee revisar con más
 
 ---
 
-## 4. Actualización de Artefactos
+## Actualización de Artefactos
 
 ### 4.1 Diagrama de Contexto (actualizado)
 
