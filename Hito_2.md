@@ -14,7 +14,8 @@ Este hito tiene como objetivo actualizar los artefactos del proyecto en base a n
 
 ## [[Tablero de Alcance del Sistema de Información]]
 
-[Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155) >Es necesario crear una cuenta para visualizarlo.
+[Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155)
+ >Es necesario crear una cuenta para visualizarlo.
 
 ### Resumen de Cambios
 
