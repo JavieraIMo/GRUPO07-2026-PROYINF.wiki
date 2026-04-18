@@ -1,4 +1,3 @@
-# Estimación y Planificación
 
 La estimación de esfuerzo se realizó con el objetivo de dimensionar la complejidad de las nuevas historias de usuario y apoyar la planificación del desarrollo del sistema.
 
