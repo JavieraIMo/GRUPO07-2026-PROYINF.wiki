@@ -19,8 +19,6 @@ Para ver el tablero completo haga click en el siguiente enlace.
 |Trabajador de Scoring| Es el encargado de la salud financiera de la institución y de la prevención de fraudes. | P-06 |
 |Encargado de Campañas| Encargado de realizar el sistema de campañas de prestamos |P-07|
 
-### 1.3 Alcance Actual del Producto (As-Is)
-
 
 ## 1.3 Alcance Actual del Producto (As-Is)
 
