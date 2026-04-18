@@ -1,8 +1,30 @@
-## 1. Tablero de Alcance del Sistema de Información
+
+## Navegación
+- 📌 Descripción
+- 📊 [Tablero de Alcance](Tablero_Alcance_Hito2)
+- 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
+- 📌 [Estimación y Planificación](Estimacion_Hito2)
+- 🔄 [Artefactos Actualizados](Artefactos_Hito2)
+
+---
+## Descripción
+
+Este hito tiene como objetivo actualizar los artefactos del proyecto en base a nuevos requerimientos del cliente, incorporando nuevas historias de usuario y desarrollando una de ellas.
+
+## Tablero de Alcance del Sistema de Información
 
 Para ver el tablero completo haga click en el siguiente enlace. 
 
 [Tablero Digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
+
+## Resumen de Cambios
+
+- Actualización del objetivo del sistema
+- Incorporación de nuevos actores
+- Definición del nuevo alcance del producto (To-Be)
+- Creación de nuevas historias de usuario
+- Implementación de HU prioritaria
+- Actualización de artefactos del sistema
 
 ### 1.1 Objetivo del Proyecto (actualizado)
 
