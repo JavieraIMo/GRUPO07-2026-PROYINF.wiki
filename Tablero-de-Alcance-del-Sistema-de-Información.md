@@ -42,3 +42,6 @@
 | P-17 Reporte de simulación y Oferta | Por Hacer | HU-2-A, HU-11 |
 | P-47 Canales de acceso | Por Hacer | - |
 | P-45 Experiencia de usuario (UX) proactiva | Por Hacer | HU-8, HU-9 |
+
+
+**⬅️ Volver a:** [[Hito_2]]
