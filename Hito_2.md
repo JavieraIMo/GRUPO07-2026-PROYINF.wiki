@@ -4,7 +4,7 @@
 - 📌 Descripción
 - 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
-- 📌 [Estimación y Planificación](#estimacion-y-planificacion)
+- 📌 [Estimación y Planificación](#estimación-y-planificación)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
 
 ---
