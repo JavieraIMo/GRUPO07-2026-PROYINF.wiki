@@ -3,7 +3,7 @@
 ## Navegación
 - 📌 Descripción
 - 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
-- 🧩 [Historias de Usuario](#historias-de-usuario-(nuevas))
+- 🧩 [Historias de Usuario](#nuevas-historias-de-usuario)
 - 📌 [Estimación y Planificación](#estimación-y-planificación)
 - 🔄 [Artefactos Actualizados](#actualización-de-artefactos)
 
@@ -73,7 +73,7 @@ Este hito tiene como objetivo actualizar los artefactos del proyecto en base a n
 
 ---
 
-## Historias de Usuario (Nuevas)
+## Nuevas Historias de Usuario
 
 Las historias de usuario incorporadas en este hito buscan responder a los nuevos requerimientos del proyecto, permitiendo evolucionar el sistema desde una herramienta de simulación hacia una solución más completa y alineada con un proceso real de préstamos digitales.
 Cada historia de usuario ha sido definida junto a sus criterios de aceptación y se encuentra documentada en detalle en los issues del repositorio, donde además se puede observar su relación con funcionalidades existentes.
@@ -126,7 +126,11 @@ Para más detalle presione la historia de usuario al cual desee revisar con más
 
 ---
 
-## Actualización de Artefactos
+## [Actualización de Artefactos](actualización_de_artefactos_hito2)
+
+Los artefactos del sistema fueron actualizados en función de los nuevos requerimientos del cliente, considerando su impacto en el diseño y funcionamiento del sistema.
+
+Se realizaron modificaciones al diagrama de contexto, modelo de dominio y al proceso descrito por el cliente, incorporando nuevos actores, flujos y reglas de negocio. Estas actualizaciones permiten representar de manera más precisa la evolución del sistema hacia una solución integral de préstamos digitales.
 
 ### 4.1 Diagrama de Contexto (actualizado)
 
