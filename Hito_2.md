@@ -1,7 +1,7 @@
 
 ## Navegación
 - 📌 Descripción
-- 📊 [Tablero de Alcance](Tablero_Alcance_Hito2)
+- 📊 [Tablero de Alcance](#Tablero_Alcance_Hito2)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
 - 📌 [Estimación y Planificación](Estimacion_Hito2)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
