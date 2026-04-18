@@ -1,4 +1,3 @@
-# Tablero de Alcance del Sistema de Información
 
 ### 1. Objetivo del Proyecto (actualizado)
 
