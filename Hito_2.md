@@ -2,7 +2,7 @@
 
 ## Navegación
 - 📌 Descripción
-- 📊 [Tablero de Alcance](#Tablero_Alcance_Hito2)
+- 📊 [Tablero de Alcance](#-Tablero-de-Alcance-del-Sistema-de-Información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
 - 📌 [Estimación y Planificación](Estimacion_Hito2)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
@@ -14,9 +14,7 @@ Este hito tiene como objetivo actualizar los artefactos del proyecto en base a n
 
 ## [[Tablero de Alcance del Sistema de Información]]
 
-Para ver el tablero completo haga click en el siguiente enlace. 
-
-[Tablero Digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
+[Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155) >Es necesario crear una cuenta para visualizarlo.
 
 ### Resumen de Cambios
 
