@@ -2,9 +2,9 @@
 
 ## Navegación
 - 📌 Descripción
-- 📊 [Tablero de Alcance](#-1-tablero-de-alcance-del-sistema-de-información)
+- 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
-- 📌 [Estimación y Planificación](#-3-estimación-y-planificación)
+- 📌 [Estimación y Planificación](#estimación-y-planificación)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
 
 ---
