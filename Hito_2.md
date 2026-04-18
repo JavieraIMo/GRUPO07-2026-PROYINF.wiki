@@ -4,7 +4,7 @@
 - 📌 Descripción
 - 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
-- 📌 [Estimación y Planificación](Estimacion_Hito2)
+- 📌 [Estimación y Planificación](#estimacion-y-planificacion)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
 
 ---
@@ -82,7 +82,13 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 ---
 
-## 3. Estimación de Esfuerzo (Planning Poker)
+## 3. Estimación y Planificación
+
+Se realizó la estimación de esfuerzo de las nuevas historias de usuario mediante la técnica de Planning Poker, utilizando la escala de Fibonacci.
+
+A partir de esta evaluación, se identificó la HU-13 como la de mayor prioridad, debido a su impacto en la lógica central del sistema. Esta fue descompuesta en tareas y desarrollada, registrando tanto el tiempo estimado como el real, permitiendo evaluar la planificación del equipo.
+
+[click aquí](estimación_hu_planning_poker) para ver más.
 
 ### Escala de Story Points utilizada
 
