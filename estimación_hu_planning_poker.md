@@ -30,3 +30,7 @@ Para más detalle presione la historia de usuario al cual desee revisar con más
 | [HU12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | 2 Semanas | 3 Semanas | 
 | [HU14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | 2 Semanas | 3 Semanas | 
 
+---
+
+
+**⬅️ Volver a:** [[Hito_2]]
