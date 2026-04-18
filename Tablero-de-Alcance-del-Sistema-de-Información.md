@@ -1,10 +1,12 @@
-### 1.1 Objetivo del Proyecto (actualizado)
+# Tablero de Alcance del Sistema de Información
+
+### 1. Objetivo del Proyecto (actualizado)
 
 * Transformación Digital de un Sistema Financiero
 * Automatización en captura de los datos
 * Prestamos personalizados
 
-### 1.2 Actores Relevantes (actualizados)
+### 2. Actores Relevantes (actualizados)
 
 | Actor | Descripción | ID posit|
 |---|---|---|
@@ -14,7 +16,7 @@
 |Encargado de Campañas| Encargado de realizar el sistema de campañas de prestamos |P-07|
 
 
-## 1.3 Alcance Actual del Producto (As-Is)
+## 3. Alcance Actual del Producto (As-Is)
 
 | Post-it / Funcionalidad | Estado        | Historia de Usuario |
 |------------------------|--------------|--------------------|
@@ -31,7 +33,7 @@
 
 ---
 
-## 1.4 Alcance Nuevo del Producto (To-Be)
+## 4. Alcance Nuevo del Producto (To-Be)
 
 | Post-it / Funcionalidad nueva | Estado     | Historia de Usuario |
 |-----------------------------|-----------|--------------------|
@@ -42,6 +44,38 @@
 | P-17 Reporte de simulación y Oferta | Por Hacer | HU-2-A, HU-11 |
 | P-47 Canales de acceso | Por Hacer | - |
 | P-45 Experiencia de usuario (UX) proactiva | Por Hacer | HU-8, HU-9 |
+
+---
+## 5. Justificación de Cambios
+
+Los cambios en el tablero de alcance responden a la incorporación de nuevos requerimientos del cliente, los cuales está orientados a transformar el sistema en una solución más completa para la gestión de préstamos.
+
+Se han introducido funcionalidades que van a permitir:
+- Automatizar la captura de datos desde documentos
+- Evaluar el riesgo del cliente mediante modelos de scoring
+- Generar ofertas personalizadas en base al perfil financiero
+
+Estas mejoras buscan optimizar el proceso de evaluación crediticia, reducir la carga operativa de la institución y mejorar la experiencia del usuario.
+
+---
+
+## 6. Impacto en el Sistema
+
+La incorporación de los nuevos requerimientos genera impacto en distintos aspectos del sistema:
+
+- Funcional: el sistema evoluciona desde una herramienta de simulación hacia una plataforma de gestión de préstamos  
+- Actores: se incorporan nuevos roles que permiten gestionar y administrar el sistema de forma más completa  
+- Procesos: se automatizan etapas clave como la captura de datos y la evaluación de solicitudes  
+
+--- 
+
+## 7. Relación con Historias de Usuario
+
+Las funcionalidades representadas en el tablero de alcance se encuentran vinculadas a las historias de usuario del sistema.
+
+Cada post-it corresponde a una funcionalidad que es implementada mediante una o más historias de usuario, lo que permite mantener trazabilidad entre los requerimientos del cliente y el desarrollo del sistema.
+
+---
 
 
 **⬅️ Volver a:** [[Hito_2]]
