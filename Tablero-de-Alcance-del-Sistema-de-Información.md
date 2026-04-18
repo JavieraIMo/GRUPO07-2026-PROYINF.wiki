@@ -1,11 +1,11 @@
 
-### 1. Objetivo del Proyecto (actualizado)
+## 1. Objetivo del Proyecto (actualizado)
 
 * Transformación Digital de un Sistema Financiero
 * Automatización en captura de los datos
 * Prestamos personalizados
 
-### 2. Actores Relevantes (actualizados)
+## 2. Actores Relevantes (actualizados)
 
 | Actor | Descripción | ID posit|
 |---|---|---|
