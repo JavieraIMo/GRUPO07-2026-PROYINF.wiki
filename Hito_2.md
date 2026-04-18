@@ -17,7 +17,7 @@ Para ver el tablero completo haga click en el siguiente enlace.
 
 [Tablero Digital](https://tablero-digital.dcc.uchile.cl/board/155) (Es necesario crear una cuenta para ver el tablero)
 
-## Resumen de Cambios
+### Resumen de Cambios
 
 - Actualización del objetivo del sistema
 - Incorporación de nuevos actores
