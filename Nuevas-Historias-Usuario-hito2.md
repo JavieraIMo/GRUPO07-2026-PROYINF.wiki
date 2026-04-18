@@ -14,6 +14,7 @@ para **conocer una oferta personalizada con alta probabilidad de aprobación**.
 - [ ] Se muestra la probabilidad de aprobación
 - [ ] La recomendación se presenta como "oferta recomendada"
 - [ ] El usuario puede elegir continuar o modificar condiciones asociadas a la oferta
+- [ ] Se le notifica de esta oferta al cliente (web o por correo)
 > Esta historia de usuario introduce una mejora en el proceso de simulación, permitiendo que el sistema no solo entregue resultados en base a parámetros ingresados, sino que también recomiende condiciones óptimas de préstamo considerando la información financiera del usuario. Esto permite entregar una experiencia más personalizada y cercana a un escenario real.
 ---
 
@@ -68,21 +69,8 @@ para **completar el proceso sin ir presencialmente**.
 >Esta historia de usuario permite completar el proceso de formalización del préstamo mediante la firma digital de documentos. Su incorporación elimina la necesidad de presencialidad, facilitando una experiencia completamente digital y mucho mas coherente con los objetivos del sistema.
 ---
 
-### [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/21): Preaprobación
 
-**Descripción:**
-Como **cliente**, 
-quiero **recibir una oferta preaprobada**
-para **poder acceder a un préstamo rápidamente**.
-
-**Criterios de aceptación**
-
-- [ ] El sistema evalúa clientes usando el modelo de scoring y genera un monto preaprobado
-- [ ] Se le notifica de esta oferta al cliente (web o por correo)
-- [ ] El cliente puede aceptar la oferta e iniciar el proceso de solicitud
----
-
-### [HU-16](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22): Desembolso
+### [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22): Desembolso
 **Descripción:**
 Como **cliente ya aprobado**, 
 quiero **recibir el dinero en mi cuenta bancaria** 
