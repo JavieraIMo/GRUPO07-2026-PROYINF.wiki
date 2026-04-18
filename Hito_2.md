@@ -77,8 +77,7 @@ Para calcular los Story Points usamos la escala de Fibonacci 1 – 2 – 3 – 5
 | **HU12** | 5 | 3 | 8 | 3 | 5 | **24** |
 | **HU13** | 5 | 5 | 8 | 8 | 8 | **34** |
 | **HU14** | 3 | 5 | 3 | 5 | 5 | **21** |
-| **HU15** | 2 | 1 | 3 | 1 | 1 | **8** |
-| **HU16** | 3 | 5 | 5 | 3 | 3 | **19** |
+| **HU15** | 3 | 5 | 5 | 3 | 3 | **19** |
 
 
 ### HU de Mayor Prioridad: HU-13
