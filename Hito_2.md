@@ -2,7 +2,7 @@
 
 ## Navegación
 - 📌 Descripción
-- 📊 [Tablero de Alcance](#-Tablero-de-Alcance-del-Sistema-de-Información)
+- 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
 - 📌 [Estimación y Planificación](Estimacion_Hito2)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
