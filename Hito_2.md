@@ -1,30 +1,33 @@
 # Evolución de proyecto y nuevos requerimientos
 
-## Navegación
-- 📌 Descripción
-- 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
-- 🧩 [Historias de Usuario](#nuevas-historias-de-usuario)
-- 📌 [Estimación y Planificación](#estimación-y-planificación)
-- 🔄 [Artefactos Actualizados](#actualización-de-artefactos)
-
----
 ## Descripción
 
 Este hito tiene como objetivo actualizar los artefactos del proyecto en base a nuevos requerimientos del cliente, incorporando nuevas historias de usuario y desarrollando una de ellas.
 
+---
+
+## Navegación
+- 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
+   - Objetivos actualizados
+   - Actores relevantes
+   - Alcance del proyecto
+- 🧩 [Historias de Usuario](#nuevas-historias-de-usuario)
+- 📌 [Estimación y Planificación](#estimación-y-planificación)
+   - Escala ultilizada
+   - Resultados de la estimación
+- 🔄 [Artefactos Actualizados](#actualización-de-artefactos)
+
+---
+
 ## [[Tablero de Alcance del Sistema de Información]]
+
+El tablero de alcance fue actualizado para reflejar los nuevos requerimientos del cliente, redefiniendo el objetivo del sistema, los actores involucrados y el alcance funcional del producto.
+
+Se identificó el estado actual del sistema (As-Is), evidenciando funcionalidades ya implementadas y en desarrollo, junto con la definición del nuevo alcance (To-Be), que incorpora mejoras en la experiencia de usuario, automatización de procesos y nuevas funcionalidades orientadas a la evaluación y otorgamiento de préstamos.
 
 [Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155)
  >Es necesario crear una cuenta para visualizarlo.
 
-### Resumen de Cambios
-
-- Actualización del objetivo del sistema
-- Incorporación de nuevos actores
-- Definición del nuevo alcance del producto (To-Be)
-- Creación de nuevas historias de usuario
-- Implementación de HU prioritaria
-- Actualización de artefactos del sistema
 
 ### 1.1 Objetivo del Proyecto (actualizado)
 
