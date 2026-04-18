@@ -48,18 +48,6 @@ A partir de esta evaluación, se identificó la HU-13 como la de mayor prioridad
 👉[Haz click aquí](estimación_hu_planning_poker) para ver más.
 
 
-### Descomposición en Tareas
-
-Para más detalle presione la historia de usuario al cual desee revisar con más detalle
-
- Tarea | Tiempo estimado | Tiempo real |
-|---|---|---|
-| [HU13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | 2 Semanas | 3 Semanas |  
-| [HU12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | 2 Semanas | 3 Semanas | 
-| [HU14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | 2 Semanas | 3 Semanas | 
-
-
-
 ---
 
 ## [Actualización de Artefactos](actualización_de_artefactos_hito2)
