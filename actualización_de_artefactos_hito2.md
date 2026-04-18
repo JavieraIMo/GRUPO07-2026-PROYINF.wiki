@@ -61,3 +61,8 @@ La solicitud debe implementar una **captura digital de antecedentes**, con el ob
   En caso de que el sistema no logre capturar todos los datos, el cliente completa manualmente únicamente la información faltante.
 
 ![Proceso del cliente](ruta/imagen)
+
+---
+
+
+**⬅️ Volver a:** [[Hito_2]]
