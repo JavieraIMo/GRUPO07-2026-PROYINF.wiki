@@ -11,7 +11,7 @@
 
 Este hito tiene como objetivo actualizar los artefactos del proyecto en base a nuevos requerimientos del cliente, incorporando nuevas historias de usuario y desarrollando una de ellas.
 
-## Tablero de Alcance del Sistema de Información
+## [[Tablero de Alcance del Sistema de Información]]
 
 Para ver el tablero completo haga click en el siguiente enlace. 
 
