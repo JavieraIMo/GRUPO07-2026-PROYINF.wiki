@@ -82,3 +82,7 @@ para **disponer del préstamo que se ha solicitado**.
 - [ ] Se hace la transferencia en línea
 - [ ] Se muestra un comprobante de depósito exitoso
 - [ ] El desembolso se registra en el sistema 
+
+---
+
+**⬅️ Volver a:** [[Hito_2]]
