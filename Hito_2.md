@@ -2,9 +2,9 @@
 
 ## Navegación
 - 📌 Descripción
-- 📊 [Tablero de Alcance](#tablero-de-alcance-del-sistema-de-información)
+- 📊 [Tablero de Alcance](#-1-tablero-de-alcance-del-sistema-de-información)
 - 🧩 [Historias de Usuario](Historias_Usuario_Hito2)
-- 📌 [Estimación y Planificación](#estimación-y-planificación)
+- 📌 [Estimación y Planificación](#-3-estimación-y-planificación)
 - 🔄 [Artefactos Actualizados](Artefactos_Hito2)
 
 ---
@@ -12,7 +12,7 @@
 
 Este hito tiene como objetivo actualizar los artefactos del proyecto en base a nuevos requerimientos del cliente, incorporando nuevas historias de usuario y desarrollando una de ellas.
 
-## [[Tablero de Alcance del Sistema de Información]]
+## 1.[[Tablero de Alcance del Sistema de Información]]
 
 [Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155)
  >Es necesario crear una cuenta para visualizarlo.
