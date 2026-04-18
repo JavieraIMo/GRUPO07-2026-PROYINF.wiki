@@ -37,6 +37,23 @@ Cada historia de usuario ha sido definida junto a sus criterios de aceptación y
 
 👉[Haz clic aquí para ver las nuevas HU.](Nuevas-Historias-Usuario-hito2)
 
+### Mapeo de Post-its y Historias de Usuario (HU 11-16)
+
+* **HU-11**
+  * P-08 Formulario ingresos/gastos
+  * P-17 Reporte de simulación y Oferta
+* **HU-12**
+  * P-09 Formulario de Datos Personales
+* **HU-13**
+  * P-05 Trabajador de Scoring
+  * P-37 Lógica de Simulación y Filtro
+* **HU-14**
+  * P-31 Flujo de venta y evaluación
+* **HU-15**
+  * P-21 Resultados de Simulación Proactiva
+* **HU-16**
+  * P-31 Flujo de venta y evaluación
+
 ---
 
 ## Estimación y Planificación
