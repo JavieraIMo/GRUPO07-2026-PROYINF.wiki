@@ -25,7 +25,7 @@ El tablero de alcance fue actualizado para reflejar los nuevos requerimientos de
 
 Se identificó el estado actual del sistema (As-Is), evidenciando funcionalidades ya implementadas y en desarrollo, junto con la definición del nuevo alcance (To-Be), que incorpora mejoras en la experiencia de usuario, automatización de procesos y nuevas funcionalidades orientadas a la evaluación y otorgamiento de préstamos.
 
-👉[Acceder al tablero](https://tablero-digital.dcc.uchile.cl/board/155)
+👉[Acceder al tablero](https://tablero-digital.dcc.uchile.cl/invite/board/155/61e7e40a058924fe)
  >Es necesario crear una cuenta para visualizarlo.
 
 ---
