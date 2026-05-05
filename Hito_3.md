@@ -1,4 +1,4 @@
-# 🧪 Hito 3: Pruebas Unitarias y Desarrollo de HU
+# Pruebas Unitarias y Desarrollo de HU
 
 ## Descripción
 
