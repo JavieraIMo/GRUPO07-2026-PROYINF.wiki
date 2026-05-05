@@ -2,6 +2,8 @@
 
 ## Descripción
 
+Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias sobre endpoints del sistema, además de desarrollar una nueva historia de usuario previamente identificada.
+
 ---
 
 ## Navegación
@@ -9,7 +11,6 @@
 - 🧩 Desarrollo de Historia de Usuario
 - 🧪 Pruebas Unitarias
 - 📂 Estructura del Repositorio
-- 📝 Registro de Trabajo
 
 ---
 
