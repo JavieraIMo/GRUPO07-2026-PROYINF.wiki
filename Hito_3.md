@@ -10,7 +10,7 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 
 - 🧩 Desarrollo de Historia de Usuario
 - 🧪 Pruebas Unitarias
-- 📂 Estructura del Repositorio
+- 📂 Resultados
 
 ---
 
