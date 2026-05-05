@@ -55,8 +55,6 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 ### Resultados
 
 ---
----
-
 
 ## Navegación
 
