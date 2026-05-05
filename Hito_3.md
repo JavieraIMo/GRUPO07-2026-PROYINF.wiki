@@ -26,11 +26,13 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 
 ## 🧪 Pruebas Unitarias
 
-### Endpoints seleccionados
+### Endpoints seleccionados (asociados a HU)
 
 ### Diseño de casos de prueba
 
 #### Endpoint 1
+
+##### HU asociada
 
 ##### Caso de prueba 1
 
@@ -38,16 +40,21 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 
 #### Endpoint 2
 
+##### HU asociada
+
 ##### Caso de prueba 3
 
 ##### Caso de prueba 4
 
 ---
 
-### Implementación
+### Implementación en unittest
+
+### Ejecución de pruebas
 
 ### Resultados
 
+---
 ---
 
 
