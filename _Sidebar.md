@@ -6,7 +6,7 @@
 |------|------------|--------|--------|
 | [Hito_1](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_1) | Estado actual y continuidad del proyecto | ✅ | 27/03/2026 |
 | [Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2) | Evolución de proyecto y nuevos requerimientos | ✅ | 17/04/2026 |
-| [Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3) | — | ⏳ Pendiente | — |
+| [Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3) | Implementación de HU y casos de prueba | ✅ | 08/05/2026 |
 | [Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4) | — | ⏳ Pendiente | — |
 | [Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5) | —| ⏳ Pendiente | — |
 
