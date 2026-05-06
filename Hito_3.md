@@ -15,10 +15,10 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 ## Desarrollo de Historia de Usuario
 
 ### HU Seleccionada
-> *Indica cuál HU escogiste de las 4 pendientes del Hito 2*
+> *HU seleccionada*
 
 ### Justificación
-> *Explica por qué esta HU tiene mayor prioridad (impacto en el usuario, dependencias, valor de negocio, etc.)*
+> *por qué esta HU tiene mayor prioridad*
 
 ### Descomposición en Tareas
 
@@ -44,9 +44,9 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 #### Endpoint 1: `[nombre/ruta]`
 
 ##### HU asociada
-> *Indica la HU que implementa este endpoint*
+> *endpoint que implementa la hu*
 
-##### Caso de Prueba 1 — [nombre descriptivo]
+##### Caso de Prueba 1 — [nombre]
 
 | Campo | Detalle |
 |-------|---------|
@@ -69,7 +69,7 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 #### Endpoint 2: `[nombre/ruta]`
 
 ##### HU asociada
-> *Indica la HU que implementa este endpoint*
+> *endpoint que implementa la hu*
 
 ##### Caso de Prueba 3 — [nombre descriptivo]
 
