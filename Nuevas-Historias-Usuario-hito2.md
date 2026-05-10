@@ -27,13 +27,22 @@ para **evitar ingresar información manualmente**.
 
 **Criterios de aceptación**
 
-- [ ] El sistema permite subir documentos
-- [ ] Se extraen los datos automáticamente desde los documentos
-- [ ] Se valida la integridad del documento y la consistencia de los datos
-- [ ] Los campos del formulario se completan de forma automática
-- [ ] En caso de que falten datos, el usuario los puede completar manualmente
+- [X] El sistema permite subir documentos
+- [X] Se extraen los datos automáticamente desde los documentos
+- [X] Se valida la integridad del documento y la consistencia de los datos
+- [X] Los campos del formulario se completan de forma automática
+- [X] En caso de que falten datos, el usuario los puede completar manualmente
 - [ ] Si se presenta alguna inconsistencia, el sistema muestra error y no se le permite al usuario continuar
 >Esta historia de usuario busca mejorar la experiencia del usuario mediante la automatización del ingreso de datos, permitiendo que el sistema capture información directamente desde documentos proporcionados. Esto reduce errores de digitación y agiliza el proceso de solicitud.
+
+
+| # | Tarea | Encargados  |
+|---|-------|-------------|
+| 1 | Investigar implementacion OCR | Javiera, Alvaro, Emile |
+| 2 | Crear Microservicio OCR          | Javiera , Alvaro |
+| 3 | Conexion backend y frontend      | Javiera, Alvaro  |
+| 3 | Pruebas y Simulaciones           | Emile, Fernanda, Antonia|
+
 ---
 
 ### [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19): Evaluación de riesgo
@@ -51,6 +60,17 @@ para **decidir si la solicitud se aprueba o se rechaza**.
 - [x] El resultado se muestra al usuario, guardándose automáticamente en el sistema
 - [x] Solo las solicitudes aprobadas pueden continuar a la parte de firma 
 >Esta historia de usuario es una de las funcionalidades centrales del sistema, ya que permite evaluar el riesgo del cliente mediante un modelo de scoring. A partir de este análisis, el sistema puede determinar si una solicitud es aprobada, rechazada o queda en revisión, incorporando lógica de decisión propia del negocio.
+
+
+
+| # | Tarea | Encargados  |
+|---|-------|-------------|
+| 1 | Investigar funcionamiento general de sistema scoring | Javiera, Fernanda, Antonia|
+| 2 | Implementación del sistema de scoring           | Javiera|
+| 3 | Pruebas y Simulaciones           | Emile, Alvaro|
+
+
+
 ---
 
 ### [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20): Firma digital
