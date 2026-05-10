@@ -8,7 +8,7 @@ Estos cambios permiten reflejar la evolución del sistema, incorporando nuevos a
 ## 1. Diagrama de Contexto (actualizado)
 
 > Insertar imagen o enlace al diagrama de contexto actualizado. Justificar los cambios realizados respecto a la versión anterior.
-<img width="1800" height="1350" alt="diagrama_contexto_2_page-0001" src="https://github.com/user-attachments/assets/e1e75cd7-34c0-4d0d-aa55-8a408b2143e4" />
+<img alt="diagrama_contexto_2_page-0001" src="https://github.com/user-attachments/assets/e1e75cd7-34c0-4d0d-aa55-8a408b2143e4" />
 
 
 **Cambios realizados:**
@@ -29,7 +29,7 @@ Comparando la versión nueva con la anterior (disponibe [aquí](https://github.c
 ### Modelo de Dominio (actualizado)
 
 > Insertar imagen o enlace al modelo de dominio actualizado. Justificar los cambios realizados respecto a la versión anterior.
-<img width="2400" height="1800" alt="dominio_page-0001" src="https://github.com/user-attachments/assets/cdf1270f-4f53-499b-8112-446b838f3bd3" />
+<img alt="dominio_page-0001" src="https://github.com/user-attachments/assets/cdf1270f-4f53-499b-8112-446b838f3bd3" />
 
 **Cambios realizados:**
 La comparación con la versión anterior (disponible [aquí](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/wiki/Modelo-de-Dominio#descripci%C3%B3n-del-modelo)) se pueden observar los siguientes cambios:
