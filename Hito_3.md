@@ -14,14 +14,15 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 ---
 ## Distribución de Tareas
 
-| # | Tarea | Encargados  |
-|---|-------|-------------|
-| 0 | Reunión para investigar y evaluar progreso de hito | Todos |
-| 1 | Corregir correcciones entregas anterior | Emile, Fernanda, Antonia |
-| 2 | Implementación de las Pruebas Unitarias         | Emile, Fernanda, Antonia, Alvaro |
-| 3 | Creación de las Pruebas Unitarias         | Emile, Fernanda, Antonia |
-| 4 | Desarrollo de la Nueva Historia de Usuario   | Javiera, Alvaro  |
-| 5 | Testeo de Historia de Usuario     | Emile, Fernanda, Antonia|
+| # | Tarea | Encargados  | Tiempo empleado en la tarea |
+|---|-------|-------------|-------------|
+| 0 | Reunión para investigar y evaluar progreso de hito | Todos | 3 Horas|
+| 1 | Corregir correcciones entregas anterior | Emile, Fernanda, Antonia | 2 Horas |
+| 2 | Implementación de las Pruebas Unitarias         | Emile, Fernanda, Antonia, Alvaro | 8 Horas |
+| 3 | Creación de las Pruebas Unitarias         | Emile, Fernanda, Antonia | 12 Horas |
+| 4 | Desarrollo de la Nueva Historia de Usuario   | Javiera, Alvaro  | 40 Horas |
+| 5 | Testeo de la Funcionalidad de la Historia de Usuario     | Emile, Fernanda, Antonia| 8 Horas|
+| 6 | Documentar la Wiki     | Fernanda, Antonia| 8 Horas |
 
 ## Desarrollo de Historia de Usuario
 
