@@ -29,7 +29,9 @@ Comparando la versión nueva con la anterior (disponibe [aquí](https://github.c
 ### Modelo de Dominio (actualizado)
 
 > Insertar imagen o enlace al modelo de dominio actualizado. Justificar los cambios realizados respecto a la versión anterior.
-<img alt="dominio_page-0001" src="https://github.com/user-attachments/assets/cdf1270f-4f53-499b-8112-446b838f3bd3" />
+
+<img alt="580257227-cdf1270f-4f53-499b-8112-446b838f3bd3Bis" src="https://github.com/user-attachments/assets/03cebc39-eb7a-4f96-8691-2e7d00a26d9e" />
+
 
 **Cambios realizados:**
 La comparación con la versión anterior (disponible [aquí](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/wiki/Modelo-de-Dominio#descripci%C3%B3n-del-modelo)) se pueden observar los siguientes cambios:
