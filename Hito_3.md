@@ -139,3 +139,13 @@ Las pruebas fueron implementadas utilizando Python, `unittest` y `requests`.
 
 ```txt
 tests/test.py
+
+```
+**Imagenes de los resultados**
+```txt
+tests/Screenshots/
+
+```
+![Resultado de Test](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/blob/main/tests/Screenshots/D451D3DC-0704-49AC-960B-A12AFE216784.png)
+![Resultado de Test](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/blob/main/tests/Screenshots/1773A66D-9EC5-46CD-9BB3-0722FA336084.png)
+
