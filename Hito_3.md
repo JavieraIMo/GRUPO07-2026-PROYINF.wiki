@@ -6,11 +6,22 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 ---
 
 ## Navegación
+- [Distribución de Tareas](#distribución-de-tareas)
 - [Desarrollo de Historia de Usuario](#desarrollo-de-historia-de-usuario)
 - [Pruebas Unitarias](#pruebas-unitarias)
 - [Resultados](#resultados)
 
 ---
+## Distribución de Tareas
+
+| # | Tarea | Encargados  |
+|---|-------|-------------|
+| 0 | Reunión para investigar y evaluar progreso de hito | Todos |
+| 1 | Corregir correcciones entregas anterior | Emile, Fernanda, Antonia |
+| 2 | Implementación de las Pruebas Unitarias         | Emile, Fernanda, Antonia, Alvaro |
+| 3 | Creación de las Pruebas Unitarias         | Emile, Fernanda, Antonia |
+| 4 | Desarrollo de la Nueva Historia de Usuario   | Javiera, Alvaro  |
+| 5 | Testeo de Historia de Usuario     | Emile, Fernanda, Antonia|
 
 ## Desarrollo de Historia de Usuario
 
@@ -37,7 +48,7 @@ En Progreso: La captura de archivos PDF se encuentra en fase de desarrollo. Esta
 
 | # | Tarea | Encargados  |
 |---|-------|-------------|
-| 1 | Investigar implementacion OCR | Javiera, Alvaro, Emile |
+| 1 | Investigar implementacion OCR | Javiera, Alvaro |
 | 2 | Crear Microservicio OCR          | Javiera , Alvaro |
 | 3 | Conexion backend y frontend      | Javiera, Alvaro  |
 | 3 | Pruebas y Simulaciones           | Emile, Fernanda, Antonia|
