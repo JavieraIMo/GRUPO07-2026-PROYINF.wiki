@@ -15,20 +15,32 @@ Este hito tiene como objetivo diseñar, implementar y ejecutar pruebas unitarias
 ## Desarrollo de Historia de Usuario
 
 ### HU Seleccionada
-> HU-1: Simulación Básica (Usuario Anónimo)  
-> Como visitante no registrado quiero simular un préstamo básico para conocer las condiciones antes de registrarme.
+
+HU-12: Captura automática de datos
+Descripción: Como cliente, quiero que el sistema complete mis datos automáticamente desde documentos para evitar ingresar información manualmente.
 
 ### Justificación
-> Esta HU tiene mayor prioridad porque permite a cualquier usuario, incluso sin registro, conocer las condiciones de un préstamo, lo que incentiva el uso de la plataforma y mejora la experiencia de usuario.
+En la fase de estimación previa, la HU-12 fue identificada como la segunda de mayor prioridad, con un valor de 24 Story Points. Su importancia reside en la necesidad de implementar un microservicio de OCR que actúe como una función clave para la automatización del sistema, permitiendo la extracción precisa de datos desde archivos PDF e imágenes.
+
+### Implementación Técnica
+Para cumplir con este hito, se integró un nuevo contenedor Docker basado en Python, configurado con las siguientes librerías especializadas:
+
+* Pytesseract: Utilizada para el procesamiento de imágenes (ej. Cédula de Identidad).
+* Pdfplumber: Empleada para el análisis y extracción de texto en documentos PDF.
+
+### Estado del Desarrollo
+Funcionalidad Actual: Se ha implementado en la interfaz el botón "Carga automática de datos". Actualmente, el sistema es capaz de procesar la parte frontal del carnet de identidad, autocompletando los campos del cuestionario adyacente. El backend emite logs en tiempo real dentro del contenedor Docker para verificar el éxito del procesamiento y la captura de campos específicos.
+
+En Progreso: La captura de archivos PDF se encuentra en fase de desarrollo. Estamos a la espera de documentos tipo por parte del cliente para estandarizar la extracción; de lo contrario, se procederá a una fase de investigación para generar un modelo genérico de captura.
 
 ### Descomposición en Tareas
 
-| # | Tarea | Descripción |
+| # | Tarea | Encargados  |
 |---|-------|-------------|
-| 1 | Implementar endpoint de simulación | Crear el endpoint `/api/simulate` en el backend. |
-| 2 | Validar datos de entrada | Asegurar que los datos enviados sean correctos y completos. |
-| 3 | Crear pruebas unitarias | Verificar funcionamiento correcto y manejo de errores del endpoint. |
-| 4 | Integrar OCR | Implementar pruebas sobre el servicio de procesamiento OCR. |
+| 1 | Investigar implementacion OCR | Javiera, Alvaro, Emile |
+| 2 | Crear Microservicio OCR          | Javiera , Alvaro |
+| 3 | Conexion backend y frontend      | Javiera, Alvaro  |
+| 3 | Pruebas y Simulaciones           | Emile, Fernanda, Antonia|
 
 ---
 
