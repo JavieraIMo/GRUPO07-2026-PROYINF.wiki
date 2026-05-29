@@ -30,6 +30,9 @@ los aborda, qué cambios habría que hacer para abordarlos
 *  identificar trade-of s necesarios en su solución, y potenciales riesgos asociados_
 
 
+_Los escenarios recomendados usados para validar el desempeño nos permiten generar pruebas de carga, de estrés y de tolerancia a fallos_
+_hito 4 pueden deben tomar los resultados empíricos de las pruebas del Hito 3 y usarlos para evidenciar si su arquitectura realmente soporta estos peaks de carga o caídas, o si necesitan cambiar su diseño._
+
 ## Iteración de HUs
 Para cada HU: 
 
