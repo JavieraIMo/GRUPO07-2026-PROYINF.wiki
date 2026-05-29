@@ -1,4 +1,23 @@
-# Evaluación de la arquitectura
+# Descripción
+
+# Navegación
+
+
+## Distribución de Tareas
+
+| # | Tarea | Encargados  | Tiempo empleado en la tarea |
+|---|-------|-------------|-------------|
+| 0 | Reunión grupal | - | - |
+| 1 | - | - | - |
+| 2 | - | - | - |
+| 3 | - | - | - |
+| 4 | - | - | - |
+| 5 | - | - | - |
+| 6 | Documentar la Wiki | - | - |
+
+
+
+## Evaluación de la arquitectura
 Para esta entrega su equipo debe hacer una evaluación de la arquitectura de su solución.
 Como material para desarrollar el Hito se incluye “Toward Agile Architecture Insights from 15 Years of ATAM Data [Bellomo et al. IEEE SW 2015]”. Será de mucha utilidad para revisar ATAM (Método de Análisis de Trade-offs de Arquitectura) y atributos de calidad asociados a los mayores concerns de los clientes/usuarios.
 
@@ -11,14 +30,11 @@ los aborda, qué cambios habría que hacer para abordarlos
 *  identificar trade-of s necesarios en su solución, y potenciales riesgos asociados_
 
 
-# Iteración de HUs
+## Iteración de HUs
 Para cada HU: 
 
 * deberá determinar si corresponde mantenerla, modificarla o reformularla. Cuando una HU requiera cambios, estos podrán involucrar su redacción, criterios de aceptación, tareas asociadas, documentación, código, pruebas o decisiones de diseño/arquitectura. Por lo que deberán explicar claramente qué se modificó y justificar la decisión (rationale) basado en evidencia, por ejemplo, resultados de pruebas, defectos encontrados, problemas de calidad o hallazgos arquitectónicos.
 * Las HU modificadas o reformuladas deberán registrarse en la plataforma como nuevas versiones, manteniendo trazabilidad respecto de la versión anterior e indicando los cambios incorporados y su justificación.
 
-# Registrar todo el trabajo realizado
-
-_(Utilicemos el método que hicimos para el hito anterior)_
 
 
