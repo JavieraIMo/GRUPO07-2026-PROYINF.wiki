@@ -1,5 +1,5 @@
 # Evaluación de Arquitectura y Evolución del Sistema
-## Descripción
+# Descripción
 En este hito se evalúa la arquitectura actual del sistema de préstamos. Esto se hace 
 considerando los principales concerns del cliente y los atributos de calidad asociados. Además, se revisan las Historias de Usuario desarrolladas previamente.
 
