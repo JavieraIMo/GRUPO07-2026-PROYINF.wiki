@@ -26,7 +26,7 @@ Documento base del Hito 4 para evaluar la arquitectura de la solución, justific
 | 5 | Iteración de HU priorizada y rationale | - | - |
 | 6 | Documentar la Wiki | - | - |
 
-## Evaluación de la arquitectura
+## [[Evaluación de la Arquitectura]]
 Para esta entrega el equipo debe evaluar la arquitectura de su solución. Como referencia metodológica se utiliza ATAM (Architecture Tradeoff Analysis Method), apoyado en el paper _Toward Agile Architecture: Insights from 15 Years of ATAM Data_ (Bellomo et al., IEEE Software, 2015).
 
 ### Requisitos de evaluación del hito
@@ -192,7 +192,7 @@ Si un consumidor falla temporalmente, el resto del sistema continúa operando y 
 
 ---
 
-## 4. Trade-offs identificados
+## 4. [[Trade-offs Identificados]]
 
 ## Trade-off 1: Seguridad vs usabilidad
 
@@ -232,7 +232,7 @@ Aplicar autenticación obligatoria en:
 
 ---
 
-## 5. Iteración de historia de usuario para Hito 4
+## 5. [[Iteración de Historias de Usuario para Hito 4]]
 
 La historia prioritaria a ajustar es la **HU-12: Captura automática de datos**.
 
