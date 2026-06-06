@@ -7,24 +7,17 @@ A través del análisis de concerns, estilos de arquitectura, trade-offs y la re
 
 ## Navegación
 
-### 📌 Información General
-- [Distribución de tareas](#distribución-de-tareas)
-
-### Evaluación Arquitectónica
+- 📌[Distribución de tareas](#distribución-de-tareas)
 - [Evaluación de la Arquitectura](#evaluación-de-la-arquitectura)
 - [Estilo arquitectónico propuesto](#estilo-arquitectónico-propuesto)
 - [Trade-offs identificados](#trade-offs-identificados)
-
-### 📝 Evolución de Requisitos
-- [Iteración de Historias de Usuario](#iteración-de-historias-de-usuario)
+- 📝 [Iteración de Historias de Usuario](#iteración-de-historias-de-usuario)
 
 ### 🔗 Páginas Relacionadas
 - [Evaluación de Arquitectura](Evaluación_de_Arquitectura_Hito_4)
 - [Arquitectura Propuesta](Arquitectura_Propuesta_Hito_4)
 - [Trade-offs Identificados](Trade-offs_Identificados_Hito_4)
 - [Iteración de Historias de Usuario](Iteracion_Historias_Usuario_Hito_4)
-
----
 
 ## Distribución de tareas
 
