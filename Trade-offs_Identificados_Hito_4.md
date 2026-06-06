@@ -1,10 +1,9 @@
-# Trade-offs Identificados Hito 4
-
 ## Introducción
 
-Durante la evaluación arquitectónica se identificaron distintos trade-offs asociados a las decisiones de diseño adoptadas para el sistema. Cada decisión aporta beneficios importantes para determinados atributos de calidad, pero también implica ciertos costos o riesgos que deben ser considerados durante la evolución del proyecto.
+En la evaluación arquitectónica se identificaron distintos trade-offs asociados a las decisiones de diseño que se tomaron para el sistema. 
+Cada decisión aporta beneficios importantes para los atributos de calidad, pero también se asocian ciertos costos o riesgos que deben ser considerados durante la evolución del proyecto.
 
-## Objetivos del análisis
+### Objetivos del análisis
 
 - Identificar compromisos entre atributos de calidad.
 - Analizar beneficios y riesgos de las decisiones arquitectónicas.
@@ -13,9 +12,9 @@ Durante la evaluación arquitectónica se identificaron distintos trade-offs aso
 
 ---
 
-# Trade-off 1: Seguridad vs Usabilidad
+## Trade-off 1: Seguridad vs Usabilidad
 
-## Decisión
+### Decisión
 
 Aplicar autenticación obligatoria en:
 
@@ -32,12 +31,11 @@ Aplicar autenticación obligatoria en:
 ## Riesgo / costo
 
 - Mayor fricción para el usuario.
-- Incremento en los pasos necesarios para acceder a determinadas funcionalidades.
 
 ## Impacto sobre atributos de calidad
 
-- Seguridad ↑
-- Usabilidad ↓
+- Mayor seguridad 
+- Menor usabilidad
 
 ---
 
