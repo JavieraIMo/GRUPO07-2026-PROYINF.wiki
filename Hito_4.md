@@ -61,44 +61,16 @@ Para ver:
 
 [hacer click aqui](Arquitectura_Propuesta_Hito_4)
 
-## Arquitectura principal: MVC
-
-La arquitectura actual del sistema se basa en el patrón MVC (Modelo-Vista-Controlador), separando responsabilidades en:
-- Modelo: entidades, reglas de negocio y acceso a datos.
-- Vista: interfaces para simulación, solicitudes, pagos y seguimiento.
-- Controlador: coordinación del flujo entre interfaz, lógica y persistencia.
-
-### Justificación
-El enfoque MVC permite:
-- Separar responsabilidades y reducir acoplamiento entre interfaz y negocio.
-- Facilitar mantenibilidad y pruebas por capas.
-- Acelerar cambios funcionales en vistas y controladores sin rehacer todo el sistema.
-
-Es especialmente adecuado para esta etapa del proyecto, donde se busca entregar funcionalidad de forma clara, mantener trazabilidad y controlar complejidad operativa.
-
-## Complemento arquitectónico: Event-Driven
-
-Se recomienda un enfoque orientado a eventos para procesos asíncronos como:
-- Notificaciones al cliente.
-- Preaprobaciones.
-- Evaluación de riesgo.
-- Firma digital.
-- Desembolso.
-
-### Justificación
-Este patrón permite desacoplar procesos asíncronos e incrementar resiliencia frente a fallos externos.
-
-### Flujo de ejemplo
-1. Se crea una solicitud de crédito.
-2. El sistema publica el evento `SolicitudCreada`.
-3. Un componente de evaluación consume el evento y calcula riesgo.
-4. El componente de notificaciones informa estado al cliente.
-
-Si un consumidor falla temporalmente, el resto del sistema continúa operando y puede reintentar el procesamiento posteriormente.
-
 ---
 
-## 4. [[Trade-offs Identificados]]
+## Trade-offs Identificados
+
+Durante la evaluación arquitectónica se identificaron varios trade-offs asociados a las decisiones de diseño adoptadas para el sistema. 
+Estos representan los compromisos entre los atributos de calidad que deben ser equilibrados para satisfacer las necesidades funcionales y no funcionales del proyecto.
+
+En esta parte del hito, se darán a conocer los Trade-offs identificados durante el análisis, los beneficios de cada decisión de arquitectura, sus riesgos asociados y el impacto que tienen sobre los atributo de calidad.
+
+Para ver más sobre los Trade-offs identificados [hacer click aquí](Trade-offs_Identificados_Hito_4)
 
 ## Trade-off 1: Seguridad vs usabilidad
 
