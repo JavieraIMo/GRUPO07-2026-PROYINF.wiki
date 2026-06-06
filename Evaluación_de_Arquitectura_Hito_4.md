@@ -118,3 +118,8 @@ La solución debe facilitar:
 
 La separación de las responsabilidades va ayudar con
  la evolución del sistema y permitirá incorporar cambios de forma controlada. Esto facilita integraciones futuras y la adaptación de reglas de negocio sin alterar significativamente el funcionamiento general de la plataforma.
+
+---
+
+**⬅️ Volver a:** [[Hito_4]]
+
