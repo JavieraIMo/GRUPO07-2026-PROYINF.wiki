@@ -41,131 +41,25 @@ La evaluación considera atributos de calidad como disponibilidad, escalabilidad
 
  Para ver más [hacer click aquí](Evaluación_de_Arquitectura_Hito_4)
 
-### Requisitos de evaluación del hito
-- Identificar 3 concerns importantes del cliente que impacten atributos de calidad y decisiones de arquitectura.
-- Explicar los concerns y su impacto en decisiones técnicas.
-- Analizar cómo el diseño actual aborda esos requisitos y, si no los cubre, proponer cambios concretos.
-- Identificar trade-offs necesarios en la solución y riesgos asociados.
-
-### Evidencia recomendada
-Los escenarios usados para validar desempeño permiten definir pruebas de carga, estrés y tolerancia a fallos. Para Hito 4, se deben usar resultados empíricos del Hito 3 para evidenciar si la arquitectura soporta picos de carga y caídas parciales, o si requiere ajustes.
-
-## Iteración de HUs
-Para cada HU se debe decidir si corresponde mantenerla, modificarla o reformularla.
-
-### Criterios para modificar o reformular
-- Redacción y alcance funcional.
-- Criterios de aceptación.
-- Tareas asociadas.
-- Documentación y código.
-- Pruebas.
-- Decisiones de diseño/arquitectura.
-
-### Trazabilidad requerida
-Las HU modificadas o reformuladas deben registrarse como nuevas versiones, manteniendo trazabilidad respecto de la versión anterior e indicando cambios y justificación (rationale) basada en evidencia: resultados de pruebas, defectos, problemas de calidad u hallazgos arquitectónicos.
-
-## 1. Servicio en el que se basa el proyecto
-
-El proyecto se basa en un **sistema web de simulación y gestión de créditos** orientado a clientes que desean evaluar, solicitar y administrar productos financieros de forma digital.
-
-### Funcionalidades principales
-- Simulación de préstamos.
-- Almacenamiento del historial de simulaciones.
-- Ingreso y gestión de solicitudes de crédito.
-- Generación de recomendaciones personalizadas.
-- Registro de pagos y seguimiento del estado de solicitudes.
-
-Este enfoque busca equilibrar **rapidez de atención**, **seguridad de datos sensibles** y **capacidad de evolución del negocio**.
-
 ---
 
-## 2. Identificación de 3 concerns arquitectónicos relevantes
+## Estilo arquitectónico propuesto
 
-## Concern 1: Disponibilidad y escalabilidad
+A partir de los concerns identificados durante la evaluación arquitectónica, se analizó la arquitectura actual del sistema y las decisiones de diseño que permiten responder a los atributos de calidad
+que son prioridad.
 
-### Descripción
-Los usuarios esperan realizar simulaciones y consultas en cualquier momento, incluso durante periodos de alta demanda (por ejemplo, campañas comerciales o fechas de pago).
+La arquitectura propuesta busca mantener una buena separación de las
+ responsabilidades, facilitar la evolución del sistema y responder de manera eficiente a los requerimientos funcionales y no funcionales identificados durante el desarrollo.
 
-### Impacto arquitectónico
-La arquitectura debe:
-- Escalar de forma progresiva (optimización de consultas, caché y escalamiento de infraestructura).
-- Evitar puntos únicos de falla.
-- Mantener operativas las funcionalidades críticas del negocio.
+Para ver:
 
-### Atributos de calidad involucrados
-- Disponibilidad
-- Escalabilidad
-- Rendimiento
+- Arquitectura principal del sistema.
+- Justificación de las decisiones arquitectónicas.
+- Complementos arquitectónicos utilizados.
+- Beneficios esperados para el sistema.
+- Ejemplos de interacción entre componentes.
 
-### Escenario de atributo de calidad (QAS)
-| Elemento | Definición |
-|---|---|
-| Fuente del estímulo | Usuarios concurrentes |
-| Estímulo | Miles de solicitudes de simulación simultáneas |
-| Entorno | Peak de uso durante campañas comerciales |
-| Artefacto | Módulo de simulación |
-| Respuesta esperada | Procesamiento continuo sin caídas |
-| Medida de respuesta | 95% de simulaciones en menos de 3 segundos |
-
----
-
-## Concern 2: Seguridad de la información financiera
-
-### Descripción
-La plataforma procesa información personal y financiera sensible, por lo que debe proteger confidencialidad, integridad y trazabilidad de los datos.
-
-### Impacto arquitectónico
-Se requiere incorporar mecanismos de:
-- Autenticación robusta.
-- Autorización por roles/permisos.
-- Cifrado de datos en tránsito y en reposo.
-- Registro de auditoría para acciones críticas.
-
-### Atributos de calidad involucrados
-- Seguridad
-- Integridad de datos
-
-### Escenario de atributo de calidad (QAS)
-| Elemento | Definición |
-|---|---|
-| Fuente del estímulo | Usuario legítimo o atacante |
-| Estímulo | Intento de acceso a información privada |
-| Entorno | Operación normal |
-| Artefacto | Módulo de usuarios e historial |
-| Respuesta esperada | Bloqueo de accesos no autorizados |
-| Medida de respuesta | 100% de accesos protegidos por autenticación |
-
----
-
-## Concern 3: Modificabilidad del sistema
-
-### Descripción
-El negocio puede requerir nuevos productos de crédito, cambios en reglas de evaluación o integración con servicios externos (DICOM, firma digital, OCR, entre otros).
-
-### Impacto arquitectónico
-La solución debe facilitar:
-- Incorporación de nuevas funcionalidades.
-- Cambio ágil de reglas de negocio.
-- Integración de nuevos servicios externos con bajo impacto.
-
-### Atributos de calidad involucrados
-- Modificabilidad
-- Desplegabilidad
-- Interoperabilidad
-
-### Escenario de atributo de calidad (QAS)
-| Elemento | Definición |
-|---|---|
-| Fuente del estímulo | Área de negocio |
-| Estímulo | Incorporar un nuevo tipo de préstamo |
-| Entorno | Operación normal |
-| Artefacto | Módulo de simulación |
-| Respuesta esperada | Implementar sin afectar módulos existentes |
-| Medida de respuesta | Entrega en menos de 1 sprint modificando menos del 20% del código existente |
-
----
-
-## 3. Estilo arquitectónico propuesto
+[hacer click aqui](Arquitectura_Propuesta_Hito_4)
 
 ## Arquitectura principal: MVC
 
