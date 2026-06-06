@@ -85,4 +85,4 @@ Si uno de los consumidores presenta falla, el resto del sistema puede continuar 
 
 ---
 
-**⬅️ Volver a:** [[Hito_2]]
+**⬅️ Volver a:** [[Hito_4]]
