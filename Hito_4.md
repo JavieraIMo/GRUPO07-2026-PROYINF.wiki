@@ -38,7 +38,7 @@ La evaluación considera atributos de calidad como disponibilidad, escalabilidad
 - Análisis del diseño actual.
 - Escenarios de atributos de calidad (QAS).
 - Riesgos y oportunidades de mejora.
- Para ver más (hacer click aquí)[Evaluación_de_Arquitectura_Hito_4]
+ Para ver más [hacer click aquí](Evaluación_de_Arquitectura_Hito_4)
 
 ### Requisitos de evaluación del hito
 - Identificar 3 concerns importantes del cliente que impacten atributos de calidad y decisiones de arquitectura.
