@@ -53,8 +53,6 @@ Esto impacta directamente:
 
 ### Nueva versión propuesta (HU-12 v2)
 
-#### Historia
-
 **Como** cliente,
 
 **quiero** que el sistema extraiga automáticamente mis datos desde documentos PDF,
