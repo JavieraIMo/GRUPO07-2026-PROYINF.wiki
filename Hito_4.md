@@ -26,8 +26,19 @@ Documento base del Hito 4 para evaluar la arquitectura de la solución, justific
 | 5 | Iteración de HU priorizada y rationale | - | - |
 | 6 | Documentar la Wiki | - | - |
 
-## [[Evaluación de la Arquitectura]]
-Para esta entrega el equipo debe evaluar la arquitectura de su solución. Como referencia metodológica se utiliza ATAM (Architecture Tradeoff Analysis Method), apoyado en el paper _Toward Agile Architecture: Insights from 15 Years of ATAM Data_ (Bellomo et al., IEEE Software, 2015).
+## Evaluación de la Arquitectura
+Para esta entrega se realizó una evaluación de la arquitectura del sistema utilizando como referencia ATAM (Architecture Tradeoff Analysis Method), apoyado en el paper _Toward Agile Architecture: Insights from 15 Years of ATAM Data_ (Bellomo et al., IEEE Software, 2015).
+El análisis permitió identificar los principales concerns del cliente, evaluar cómo la arquitectura actual responde a ellos y determinar los riesgos y trade-offs asociados a las decisiones de diseño adoptadas.
+
+La evaluación considera atributos de calidad como disponibilidad, escalabilidad, seguridad, modificabilidad e interoperabilidad, además de escenarios de atributo de calidad (QAS) para cada concern identificado.
+
+### Contenido
+- Identificación de concerns relevantes.
+- Impacto de los concerns en las decisiones arquitectónicas.
+- Análisis del diseño actual.
+- Escenarios de atributos de calidad (QAS).
+- Riesgos y oportunidades de mejora.
+ Para ver más (hacer click aquí)[[Evaluación_de_Arquitectura_Hito_4]]
 
 ### Requisitos de evaluación del hito
 - Identificar 3 concerns importantes del cliente que impacten atributos de calidad y decisiones de arquitectura.
