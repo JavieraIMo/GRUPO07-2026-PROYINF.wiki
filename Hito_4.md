@@ -70,47 +70,18 @@ Estos representan los compromisos entre los atributos de calidad que deben ser e
 
 En esta parte del hito, se darán a conocer los Trade-offs identificados durante el análisis, los beneficios de cada decisión de arquitectura, sus riesgos asociados y el impacto que tienen sobre los atributo de calidad.
 
-Para ver más sobre los Trade-offs identificados [hacer click aquí](Trade-offs_Identificados_Hito_4)
-
-## Trade-off 1: Seguridad vs usabilidad
-
-### Decisión
-Aplicar autenticación obligatoria en:
-- Historial
-- Solicitudes
-- Pagos
-
-### Beneficio
-- Mayor protección de datos sensibles y menor riesgo de acceso indebido.
-
-### Riesgo / costo
-- Mayor fricción para el usuario por pasos adicionales de acceso.
+Para ver más [hacer click aquí](Trade-offs_Identificados_Hito_4)
 
 ---
 
-## Trade-off 2: MVC monolítico vs escalabilidad fina
+## Iteración de Historias de Usuario
 
-### Beneficio
-- Menor complejidad de desarrollo y despliegue, con estructura clara por capas.
+A partir de los resultados que se obtuvieron durante las pruebas realizadas en el Hito 3 y de los descubrimientos
+identificados en la evaluación arquitectónica, se revisaron las Historias de Usuario desarrolladas previamente para ver si cada una debía mantenerse, modificarse o ser reformulada.
 
-### Riesgo / costo
-- Menor granularidad para escalar módulos por separado.
-- Riesgo de crecimiento del código en una sola aplicación si no se controla la modularidad.
-- Mayor impacto potencial en despliegue cuando cambian componentes críticos.
+Dentro de este apartado se hará una revisión de las HU, la decisión (ajuste de la HU-12 de Captura automática de datos) que se ha adoptado justificando sus cambios, la trazabilidad entre versiones, entre otros. 
 
----
-
-## Trade-off 3: Disponibilidad vs costos
-
-### Beneficio
-- Mayor continuidad operativa mediante replicación y balanceo de carga.
-
-### Riesgo / costo
-- Incremento en costos de infraestructura, observabilidad y operación.
-
----
-
-## 5. [[Iteración de Historias de Usuario para Hito 4]]
+Para ver más [hacer click aquí](Iteracion_Historias_Usuario_Hito_4)
 
 La historia prioritaria a ajustar es la **HU-12: Captura automática de datos**.
 
