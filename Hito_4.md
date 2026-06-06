@@ -83,35 +83,10 @@ Dentro de este apartado se hará una revisión de las HU, la decisión (ajuste d
 
 Para ver más [hacer click aquí](Iteracion_Historias_Usuario_Hito_4)
 
-La historia prioritaria a ajustar es la **HU-12: Captura automática de datos**.
+---
 
-## Versión original
-Permitir subir documentos y extraer datos automáticamente.
+## Navegación
 
-### Problema detectado
-La versión original no especifica:
-- Formatos de documentos aceptados.
-- Reglas de validación de datos extraídos.
-- Manejo de errores de OCR.
-
-Esto impacta directamente la:
-- Integridad de datos.
-- Usabilidad del flujo de solicitud.
-
-## Nueva versión propuesta (HU-12 v2)
-
-### Historia
-**Como** cliente,
-**quiero** que el sistema extraiga automáticamente mis datos desde documentos PDF,
-**para** evitar el ingreso manual de información.
-
-### Criterios de aceptación
-- Permitir carga de documentos PDF.
-- Extraer automáticamente: nombre, RUT, ingresos y empleador.
-- Mostrar formulario editable para corrección manual.
-- Validar consistencia y completitud de datos.
-- Registrar errores de lectura para trazabilidad.
-- Bloquear avance si faltan datos críticos.
-
-### Rationale
-La HU se refina porque el análisis arquitectónico evidenció riesgos al depender completamente del OCR. La nueva versión introduce un esquema híbrido (extracción automática + validación + corrección manual), reduciendo errores y mejorando la experiencia del usuario sin comprometer la integridad de la información.
+**⬅️ Volver a:** [[Home]]   
+**⬅️ Hito anterior:** [[Hito_3]]   
+**➡️ Siguiente hito:** [[Hito_5]]
