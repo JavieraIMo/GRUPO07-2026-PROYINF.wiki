@@ -1,18 +1,30 @@
 # Propuesta de Arquitectura y Calidad
-## Sistema Web de Simulación y Gestión de Créditos
 
 ## Descripción
-Documento base del Hito 4 para evaluar la arquitectura de la solución, justificar decisiones técnicas y mantener trazabilidad de cambios sobre historias de usuario.
+Durante este hito se realizó una evaluación de la arquitectura del sistema con el objetivo de analizar si las decisiones de diseño adoptadas permiten responder adecuadamente a las necesidades del negocio y a los atributos de calidad esperados por los usuarios.
+
+A través del análisis de concerns, estilos de arquitectura, trade-offs y la revisión de HU, se busca identificar oportunidades de mejora que permitan mantener un sistema seguro, escalable y listo para futuras evoluciones.
 
 ## Navegación
-- [Distribución de tareas](#distribucion-de-tareas)
-- [Evaluación de la arquitectura](#evaluacion-de-la-arquitectura)
-- [Iteración de HUs](#iteracion-de-hus)
-- [Servicio en el que se basa el proyecto](#1-servicio-en-el-que-se-basa-el-proyecto)
-- [Identificación de 3 concerns arquitectónicos relevantes](#2-identificacion-de-3-concerns-arquitectonicos-relevantes)
-- [Estilo arquitectónico propuesto](#3-estilo-arquitectonico-propuesto)
-- [Trade-offs identificados](#4-trade-offs-identificados)
-- [Iteración de historia de usuario para Hito 4](#5-iteracion-de-historia-de-usuario-para-hito-4)
+
+### 📌 Información General
+- [Distribución de tareas](#distribución-de-tareas)
+
+### Evaluación Arquitectónica
+- [Evaluación de la Arquitectura](#evaluación-de-la-arquitectura)
+- [Estilo arquitectónico propuesto](#estilo-arquitectónico-propuesto)
+- [Trade-offs identificados](#trade-offs-identificados)
+
+### 📝 Evolución de Requisitos
+- [Iteración de Historias de Usuario](#iteración-de-historias-de-usuario)
+
+### 🔗 Páginas Relacionadas
+- [Evaluación de Arquitectura](Evaluación_de_Arquitectura_Hito_4)
+- [Arquitectura Propuesta](Arquitectura_Propuesta_Hito_4)
+- [Trade-offs Identificados](Trade-offs_Identificados_Hito_4)
+- [Iteración de Historias de Usuario](Iteracion_Historias_Usuario_Hito_4)
+
+---
 
 ## Distribución de tareas
 
