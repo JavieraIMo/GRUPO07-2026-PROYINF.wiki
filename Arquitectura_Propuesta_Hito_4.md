@@ -23,17 +23,17 @@ La arquitectura actual del sistema se basa en el patrón MVC (Modelo-Vista-Contr
 
 #### Modelo
 
-Responsable de gestionar las entidades, reglas de negocio y acceso a los datos del sistema.
+> Responsable de gestionar las entidades, reglas de negocio y acceso a los datos del sistema.
 
 #### Vista
 
-Responsable de presentar la información al usuario y gestionar la interacción con la plataforma.
+> Responsable de presentar la información al usuario y gestionar la interacción con la plataforma.
 
 #### Controlador
 
-Responsable de coordinar la comunicación entre las vistas y los modelos, gestionando el flujo de las operaciones.
+> Responsable de coordinar la comunicación entre las vistas y los modelos, gestionando el flujo de las operaciones.
 
-## Justificación
+### Justificación
 
 El enfoque MVC permite:
 
