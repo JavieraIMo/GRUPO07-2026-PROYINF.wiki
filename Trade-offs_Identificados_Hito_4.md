@@ -85,3 +85,7 @@ Incorporar mecanismos de replicación y balanceo de carga para mejorar la contin
 
 - Mayor disponibilidad 
 - Más costos operacionales 
+
+---
+
+**⬅️ Volver a:** [[Hito_4]]
