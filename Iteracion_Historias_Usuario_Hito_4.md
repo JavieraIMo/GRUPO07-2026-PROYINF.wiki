@@ -1,5 +1,3 @@
-# Iteración de Historias de Usuario Hito 4
-
 ## Introducción
 
 A partir de los resultados obtenidos durante las pruebas realizadas en el Hito 3 y de los hallazgos identificados durante la evaluación arquitectónica, se revisaron las Historias de Usuario desarrolladas previamente con el objetivo de determinar si correspondía mantenerlas, modificarlas o reformularlas.
