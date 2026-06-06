@@ -23,7 +23,7 @@ A través del análisis de concerns, estilos de arquitectura, trade-offs y la re
 
 | # | Tarea | Encargados | Tiempo empleado en la tarea |
 |---|---|---|---|
-| 0 | Reunión grupal | - | - |
+| 0 | Reunión grupal | Todo el equipo | - |
 | 1 | Levantamiento de concerns y atributos de calidad | - | - |
 | 2 | Definición de escenarios QAS | - | - |
 | 3 | Evaluación de estilo arquitectónico y riesgos | - | - |
