@@ -22,67 +22,66 @@ Aplicar autenticación obligatoria en:
 - Solicitudes.
 - Pagos.
 
-## Beneficio
+### Beneficio
 
 - Mayor protección de datos sensibles.
 - Menor riesgo de acceso indebido.
 - Mejor control sobre operaciones críticas.
 
-## Riesgo / costo
+### Riesgo / costo
 
 - Mayor fricción para el usuario.
 
-## Impacto sobre atributos de calidad
+### Impacto sobre atributos de calidad
 
 - Mayor seguridad 
 - Menor usabilidad
 
 ---
 
-# Trade-off 2: MVC monolítico vs Escalabilidad fina
+## Trade-off 2: MVC monolítico vs Escalabilidad fina
 
-## Decisión
+### Decisión
 
 Mantener una arquitectura MVC centralizada para simplificar el desarrollo y la gestión del sistema.
 
-## Beneficio
+### Beneficio
 
 - Menor complejidad de desarrollo.
 - Estructura clara por capas.
-- Mayor facilidad de mantenimiento durante las primeras etapas del proyecto.
+- Mayor facilidad de mantenimiento en las primeras etapas del proyecto.
 
 ## Riesgo / costo
 
-- Menor granularidad para escalar módulos de forma independiente.
-- Riesgo de crecimiento excesivo de una única aplicación.
-- Mayor impacto durante despliegues de componentes críticos.
+- Menor granularidad para escalar módulos por separado.
+- Riesgo de crecimiento del código en una sola aplicación si no se controla la modularidad.
+- Mayor impacto potencial en despliegue cuando cambian componentes críticos.
 
-## Impacto sobre atributos de calidad
+### Impacto sobre atributos de calidad
 
-- Mantenibilidad ↑
-- Escalabilidad ↓
+- Más mantenibilidad 
+- Menos escalabilidad 
 
 ---
 
-# Trade-off 3: Disponibilidad vs Costos
+## Trade-off 3: Disponibilidad vs Costos
 
-## Decisión
+### Decisión
 
 Incorporar mecanismos de replicación y balanceo de carga para mejorar la continuidad operativa.
 
-## Beneficio
+### Beneficio
 
-- Mayor disponibilidad del sistema.
-- Menor probabilidad de interrupciones del servicio.
+- Mayor continuidad operativa mediante replicación y balanceo de carga.
 - Mejor tolerancia a fallos.
 
-## Riesgo / costo
+### Riesgo / costo
 
-- Incremento en costos de infraestructura.
+- Incremento en costos de infraestructura, observabilidad y operación.
 - Mayor complejidad de monitoreo y operación.
-- Necesidad de recursos adicionales para mantenimiento.
+- Se necesitan recursos adicionales para mantenimiento.
 
 ## Impacto sobre atributos de calidad
 
-- Disponibilidad ↑
-- Costos operacionales ↑
+- Mayor disponibilidad 
+- Más costos operacionales 
