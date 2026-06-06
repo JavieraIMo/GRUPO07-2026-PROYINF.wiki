@@ -82,3 +82,7 @@ Entre sus beneficios destacan:
 4. El componente de notificaciones informa el resultado al cliente.
 
 Si uno de los consumidores presenta falla, el resto del sistema puede continuar operando de manera normal mientras se reintenta el procesamiento del evento.
+
+---
+
+**⬅️ Volver a:** [[Hito_2]]
