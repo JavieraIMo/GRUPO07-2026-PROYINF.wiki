@@ -23,13 +23,14 @@ A través del análisis de concerns, estilos de arquitectura, trade-offs y la re
 
 | # | Tarea | Encargados | Tiempo empleado en la tarea |
 |---|---|---|---|
-| 0 | Reunión grupal | Todo el equipo | - |
-| 1 | Levantamiento de concerns y atributos de calidad | - | - |
-| 2 | Definición de escenarios QAS | - | - |
-| 3 | Evaluación de estilo arquitectónico y riesgos | - | - |
-| 4 | Identificación de trade-offs | - | - |
-| 5 | Iteración de HU priorizada y rationale | - | - |
-| 6 | Documentar la Wiki | - | - |
+| 0 | Reunión grupal | Todo el equipo | 3 Hrs |
+| 1 | Levantamiento de concerns y atributos de calidad | Fernanda, Antonia, Javiera | 4 Hrs |
+| 2 | Definición de escenarios QAS | Fernanda, Antonia, Javiera | 4 Hrs |
+| 3 | Evaluación de estilo arquitectónico y riesgos | Fernanda, Antonia, Javiera | 4 Hrs |
+| 4 | Identificación de trade-offs | Fernanda, Antonia, Javiera | 4 Hrs |
+| 5 | Iteración de HU priorizada y rationale | Todos | 4 Hrs |
+| 6 | Desarrollo de la HU | Alvaro, Emile | 24 Hrs |
+| 7 | Documentar la Wiki | Todos | 4 Hrs |
 
 ## Evaluación de la Arquitectura
 Para esta entrega se realizó una evaluación de la arquitectura del sistema utilizando como referencia ATAM (Architecture Tradeoff Analysis Method), apoyado en el paper _Toward Agile Architecture: Insights from 15 Years of ATAM Data_ (Bellomo et al., IEEE Software, 2015).
