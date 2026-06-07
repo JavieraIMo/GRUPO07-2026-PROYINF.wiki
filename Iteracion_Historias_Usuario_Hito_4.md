@@ -51,7 +51,7 @@ Esto impacta directamente:
 * La integridad de los datos.
 * La usabilidad del flujo de solicitud.
 
-### Nueva versión propuesta (HU-12 v2)
+### Nueva versión propuesta [HU-12 v2](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/23)
 
 **Como** cliente,
 
