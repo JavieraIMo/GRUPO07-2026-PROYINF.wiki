@@ -8,7 +8,7 @@
 | [Hito_2](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_2) | Evolución de proyecto y nuevos requerimientos | ✅ | 17/04/2026 |
 | [Hito_3](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_3) | Implementación de HU y casos de prueba | ✅ | 08/05/2026 |
 | [Hito_4](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_4) | Evaluación de Arquitectura y Evolución del Sistema | ✅ | 05/06/2026 |
-| [Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5) | —| ⏳ Pendiente | — |
+| [Hito_5](https://github.com/JavieraIMo/GRUPO17-2025-PROYINF/wiki/Hito_5) | Versión final, inspección de código y pruebas de carga | ✅ | 29/06/2026 |
 
 ### 📚 Hitos del Proyecto 2025-2
 
