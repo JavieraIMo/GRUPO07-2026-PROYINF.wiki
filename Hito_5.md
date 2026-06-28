@@ -11,10 +11,10 @@ la precisión de las estimaciones realizadas a lo largo del proyecto.
 
 ## Navegación
 
-- 📌 [Distribución de tareas](#distribución-de-tareas)
-- 🔍 [Inspección de Código con SonarQube](#inspección-de-código-con-sonarqube)
-- ⚡ [Pruebas de Carga con Apache JMeter](#pruebas-de-carga-con-apache-jmeter)
-- 📝 [Re-estimación de Historias de Usuario](#re-estimación-de-historias-de-usuario)
+-  [Distribución de tareas](#distribución-de-tareas)
+-  [Inspección de Código con SonarQube](#inspección-de-código-con-sonarqube)
+-  [Pruebas de Carga con Apache JMeter](#pruebas-de-carga-con-apache-jmeter)
+-  [Re-estimación de Historias de Usuario](#re-estimación-de-historias-de-usuario)
 
 ### 🔗 Páginas Relacionadas
 - [Inspección de Código](Inspeccion_Codigo_Hito_5)
@@ -88,5 +88,5 @@ Para ver más [hacer click aquí](Reestimacion_HU_Hito_5)
 
 ## Navegación
 
-**⬅️ Volver a:** [[Home]]   
-**⬅️ Hito anterior:** [[Hito_4]]
+** Volver a:** [[Home]]   
+** Hito anterior:** [[Hito_4]]
