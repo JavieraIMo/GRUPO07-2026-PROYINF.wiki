@@ -41,7 +41,7 @@ rotación/revocación de la credencial expuesta para evitar uso posterior del va
 El issue debe pasar a cerrado al no existir secretos embebidos en archivos versionados.
 
 **Screenshot:**  
-![Issue 1]![alt](url)
+![descripción](https://raw.githubusercontent.com/JavieraIMo/GRUPO17-2025-PROYINF/inspections/img/issue1.png)
 
 ---
 
