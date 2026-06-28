@@ -1,29 +1,20 @@
 # Re-estimación de Historias de Usuario
 
 ## Descripción
-En esta sección se revisan las Historias de Usuario estimadas en el Hito 2. Para las HUs no 
-implementadas se realiza una nueva estimación usando Planning Poker con una escala revisada,
-y para las HUs implementadas se analiza la precisión de la estimación original comparándola
-con el esfuerzo real registrado en hitos posteriores.
+A partir de la experiencia acumulada durante el desarrollo del proyecto, se revisaron las 
+Historias de Usuario estimadas en el Hito 2. Para las HUs no implementadas se realizó una 
+nueva estimación usando Planning Poker con una escala revisada, y para las HUs implementadas 
+se analizó la precisión de la estimación original contrastándola con el esfuerzo real registrado 
+en hitos posteriores.
 
 ---
 
 ## Escala de Story Points Revisada
 
-A partir de la experiencia acumulada durante el desarrollo del proyecto, se revisó la escala
-de Story Points utilizada en el Hito 2.
+Para esta re-estimación se mantuvo/revisó la escala de Fibonacci **1 – 2 – 3 – 5 – 8**.
 
-| Valor | Significado / Criterio |
-|---|---|
-| 1 | [Descripción] |
-| 2 | [Descripción] |
-| 3 | [Descripción] |
-| 5 | [Descripción] |
-| 8 | [Descripción] |
-| 13 | [Descripción] |
-
-**Justificación de cambios respecto a la escala del Hito 2:**  
-[Explicar si la escala se mantuvo igual o fue modificada, y por qué.]
+**Justificación respecto a la escala del Hito 2:**  
+[Explicar si la escala se mantuvo igual o fue modificada y por qué, en base a la experiencia acumulada.]
 
 ---
 
@@ -32,35 +23,41 @@ de Story Points utilizada en el Hito 2.
 Las siguientes HUs fueron estimadas en el Hito 2 pero no llegaron a implementarse.
 Se re-estimaron usando Planning Poker con la escala revisada.
 
-| HU | Descripción | Estimación Hito 2 | Nueva Estimación | ¿Cambia? | Justificación |
-|---|---|---|---|---|---|
-| HU-XX | [Descripción] | X pts | X pts | Sí / No | [Justificación] |
-| HU-XX | [Descripción] | X pts | X pts | Sí / No | [Justificación] |
+| Usuario | Alvaro | Emile | Javiera | Fernanda | Antonia | **Total** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **HU-XX** | | | | | | |
+| **HU-XX** | | | | | | |
+
+### Comparación con estimación del Hito 2
+
+| HU | Estimación Hito 2 (Total) | Nueva Estimación (Total) | ¿Cambia? | Justificación |
+|---|:---:|:---:|:---:|---|
+| HU-XX | XX pts | XX pts | Sí / No | [Justificación] |
+| HU-XX | XX pts | XX pts | Sí / No | [Justificación] |
 
 ---
 
 ## Análisis de Precisión de HUs Implementadas
 
-Para las HUs que sí fueron implementadas en hitos anteriores, se contrasta la estimación
-original con el esfuerzo real registrado.
+Para las HUs implementadas en hitos anteriores, se contrasta la estimación original con el 
+esfuerzo real registrado.
 
-| HU | Descripción | Estimación Hito 2 | Esfuerzo Real (Hrs) | ¿Estimación correcta? | Justificación |
-|---|---|---|---|---|---|
-| HU-XX | [Descripción] | X pts | X Hrs | Sí / No | [Justificación] |
-| HU-XX | [Descripción] | X pts | X Hrs | Sí / No | [Justificación] |
-| HU-XX | [Descripción] | X pts | X Hrs | Sí / No | [Justificación] |
+| HU | Estimación Hito 2 (Total pts) | Tiempo estimado | Tiempo real | ¿Estimación correcta? | Justificación |
+|---|:---:|:---:|:---:|:---:|---|
+| [HU11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/XX) | 19 pts | 2 Semanas | X Semanas | Sí / No | [Justificación] |
+| [HU12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | 24 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
+| [HU13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | 34 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
+| [HU14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | 21 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
+| [HU15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/XX) | 19 pts | 2 Semanas | X Semanas | Sí / No | [Justificación] |
 
 ---
 
 ## Conclusiones
 
 [Reflexión general sobre la precisión del proceso de estimación a lo largo del proyecto:
-qué factores llevaron a sub o sobreestimar, qué aprendizajes quedan para futuros proyectos
-y cómo evolucionó la capacidad del equipo para estimar.]
+qué factores llevaron a sub o sobreestimar, qué aprendizajes deja el proceso y cómo
+evolucionó la capacidad del equipo para estimar.]
 
 ---
 
-## Navegación
-
-**⬅️ Volver a:** [[Hito_5]]  
-**🏠 Home:** [[Home]]
+**⬅️ Volver a:** [[Hito_5]]
