@@ -2,23 +2,34 @@
 
 ## Descripción
 A partir de la experiencia acumulada durante el desarrollo del proyecto, se revisaron las 
-Historias de Usuario estimadas en el Hito 2. Para las HUs no implementadas se realizó una 
-nueva estimación usando Planning Poker con una escala revisada, y para las HUs implementadas 
-se analizó la precisión de la estimación original contrastándola con el esfuerzo real registrado 
-en hitos posteriores.
+Historias de Usuario estimadas en Hito 2. Para HUs no implementadas se realizó nueva 
+estimación con Planning Poker y para HUs implementadas se analizó precisión de la estimación 
+original versus esfuerzo real.
 
 ---
 
 ## Escala de Story Points Revisada
 
-Para esta re-estimación se mantuvo/revisó la escala de Fibonacci **1 – 2 – 3 – 5 – 8**.
+Para esta re-estimación se mantuvo la escala de Fibonacci acotada: **1 – 2 – 3 – 5 – 8**
 
-**Justificación respecto a la escala del Hito 2:**  
-[Explicar si la escala se mantuvo igual o fue modificada y por qué, en base a la experiencia acumulada.]
+**Justificación respecto al Hito 2:**  
+Se mantiene una escala corta porque el equipo observó que aporta mayor consistencia en el 
+consenso y evita sobre-diferenciar tareas con incertidumbre similar. Con la experiencia 
+acumulada, 8 representa el máximo nivel de complejidad manejado por el equipo en esta etapa.
 
 ---
 
-## Estado de implementación de las HUs
+## Método y Sesión de Estimación
+
+| Campo | Detalle |
+|---|---|
+| Técnica | Planning Poker |
+| Participantes | Alvaro, Emile, Javiera, Fernanda, Antonia |
+| Fecha de sesión | 23/06/2026 |
+
+---
+
+## Estado de Implementación de las HUs
 
 | HU | Descripción | ¿Implementada? | Hito de implementación |
 |---|---|:---:|:---:|
@@ -32,43 +43,50 @@ Para esta re-estimación se mantuvo/revisó la escala de Fibonacci **1 – 2 –
 
 ## Re-estimación de HUs No Implementadas
 
-Las HUs **HU-11, HU-14 y HU-15** fueron estimadas en el Hito 2 pero no llegaron a 
-implementarse. Se re-estimaron usando Planning Poker con la escala revisada.
+Las HUs **HU-11, HU-14 y HU-15** se re-estimaron usando Planning Poker con escala 1, 2, 3, 5 y 8.
 
-| Usuario | Alvaro | Emile | Javiera | Fernanda | Antonia | **Total** |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **HU-11** | | | | | | |
-| **HU-14** | | | | | | |
-| **HU-15** | | | | | | |
+| Participante | HU-11 | HU-14 | HU-15 |
+|--------------|:-----:|:-----:|:-----:|
+| Alvaro       | 8     | 8     | 5     |
+| Emile        | 8     | 5     | 5     |
+| Javiera      | 5     | 5     | 5     |
+| Fernanda     | 8     | 8     | 8     |
+| Antonia      | 8     | 8     | 5     |
+| **Total**    | **37**| **32**| **28** |
 
 ### Comparación con estimación del Hito 2
 
-| HU | Descripción | Estimación Hito 2 | Nueva Estimación | ¿Cambia? | Justificación |
-|---|---|:---:|:---:|:---:|---|
-| [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17) | Recomendación inteligente | 19 pts | XX pts | Sí / No | [Justificación] |
-| [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | Firma digital | 21 pts | XX pts | Sí / No | [Justificación] |
-| [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22) | Desembolso | 19 pts | XX pts | Sí / No | [Justificación] |
+| HU                                                                    | Descripción  | Estimación Hito 2 | Nueva Estimación | ¿Cambia? | Justificación |
+|-------------------------------------------------------------------|---|:------------:|:---:|:---:|---|
+| [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17) | Recomendación inteligente | 19 pts | 37 pts | Sí | Se simplificó el alcance técnico al descomponer dependencias y definir criterios más acotados. Sigue siendo compleja, pero dentro del máximo de la escala usada. |
+| [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | Firma digital | 21 pts | 32 pts | Sí | La integración externa mantiene alta incertidumbre, por eso se mantiene en nivel máximo de la escala actual. |
+| [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22) | Desembolso | 19 pts | 28 pts | Sí | El flujo quedó mejor comprendido y sus dependencias son más controlables que HU-11/HU-14, por lo que se reubica en complejidad media-alta. |
 
 ---
 
 ## Análisis de Precisión de HUs Implementadas
 
-Para las HUs que sí fueron implementadas, se contrasta la estimación original del Hito 2
+Para las HUs que sí fueron implementadas, se contrasta la estimación original del Hito 2 
 con el esfuerzo real registrado.
 
 | HU | Descripción | Estimación Hito 2 | Tiempo estimado | Tiempo real | ¿Estimación correcta? | Justificación |
 |---|---|:---:|:---:|:---:|:---:|---|
-| [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | Captura automática de datos | 24 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
-| [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | Evaluación de riesgo | 34 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
+| [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | Captura automática de datos | 8 pts | 2 semanas | 2.5 semanas | No | Se subestimó el esfuerzo de integración y pruebas de borde en captura y validación de datos. |
+| [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | Evaluación de riesgo | 8 pts | 2 semanas | 3 semanas | No | Se subestimó complejidad de reglas de negocio y ajustes sobre datos reales durante implementación. |
 
 ---
 
 ## Conclusiones
 
-[Reflexión general sobre la precisión del proceso de estimación a lo largo del proyecto:
-qué factores llevaron a sub o sobreestimar, qué aprendizajes deja el proceso y cómo
-evolucionó la capacidad del equipo para estimar.]
+La re-estimación muestra una mejora en la calibración del equipo, especialmente al usar una 
+escala acotada y criterios más homogéneos. Las principales desviaciones se explican por 
+incertidumbre técnica de integraciones, complejidad de reglas de negocio y carga de pruebas. 
+Como mejora, el equipo define descomposición temprana de tareas, revisión de dependencias y 
+validación técnica previa a comprometer estimaciones.
 
 ---
 
-**⬅️ Volver a:** [[Hito_5]]
+## Navegación
+
+** Volver a:** [[Hito_5]]  
+** Home:** [[Home]]
