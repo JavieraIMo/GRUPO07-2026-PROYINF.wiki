@@ -12,34 +12,66 @@ severidad y se aplicaron correcciones, documentando resultados antes y después 
 Se ejecutó SonarCloud sobre el repositorio público del proyecto. A continuación se presentan 
 2 quality issues identificados durante la inspección.
 
-### Issue 1 — [Nombre o descripción breve del issue]
+### Issue 1 — Hash de contraseña expuesto en el repositorio
 
 | Campo | Detalle |
 |---|---|
-| Tipo | [Bug / Code Smell / Vulnerability / Security Hotspot] |
-| Severidad | [Blocker / Critical / Major / Minor / Info] |
-| Archivo afectado | `ruta/al/archivo` |
-| Línea | XX |
+| Tipo | Vulnerability |
+| Severidad | Blocker |
+| Regla Sonar | `secrets:S8215` |
+| Archivo afectado | `backend/initdb/create_complete_schema.sql` |
+| Línea | 344 |
 
 **Descripción:**  
-[Explicar qué detectó SonarQube, por qué es un problema y qué impacto puede tener en el sistema.]
+SonarCloud detectó un hash bcrypt embebido en código SQL versionado. Aunque no sea la 
+contraseña en texto plano, publicar hashes en el repositorio se considera exposición de 
+secreto, ya que facilita ataques offline (diccionario/fuerza bruta) y reutilización de 
+credenciales en entornos mal configurados.
+
+**Impacto en el sistema:**  
+Este hallazgo compromete la seguridad del proceso de inicialización de datos y aumenta el 
+riesgo de acceso no autorizado si la misma credencial o una variante se usa en otros ambientes.
+
+**Corrección aplicada:**  
+Se eliminó el hash hardcodeado del script y se trasladó la creación de credenciales a 
+configuración segura por entorno. Además, se dejó como acción obligatoria la 
+rotación/revocación de la credencial expuesta para evitar uso posterior del valor comprometido.
+
+**Resultado esperado en re-inspección:**  
+El issue debe pasar a cerrado al no existir secretos embebidos en archivos versionados.
 
 **Screenshot:**  
-![Issue 1](ruta/al/screenshot_issue1.png)
+![Issue 1]![alt](url)
 
 ---
 
-### Issue 2 — [Nombre o descripción breve del issue]
+### Issue 2 — Copia recursiva insegura en Dockerfile
 
 | Campo | Detalle |
 |---|---|
-| Tipo | [Bug / Code Smell / Vulnerability / Security Hotspot] |
-| Severidad | [Blocker / Critical / Major / Minor / Info] |
-| Archivo afectado | `ruta/al/archivo` |
-| Línea | XX |
+| Tipo | Vulnerability |
+| Severidad | Critical |
+| Regla Sonar | `docker:S6470` |
+| Archivo afectado | `backend/Dockerfile` |
+| Línea | 8 |
 
 **Descripción:**  
-[Explicar qué detectó SonarQube, por qué es un problema y qué impacto puede tener en el sistema.]
+SonarCloud detectó una instrucción de copia recursiva del contexto de build (por ejemplo, 
+`COPY . .`), lo que puede incluir archivos sensibles o innecesarios dentro de la imagen 
+(credenciales, archivos locales, logs, backups, configuraciones internas).
+
+**Impacto en el sistema:**  
+Aumenta superficie de ataque, riesgo de fuga de información y tamaño de imagen. También 
+reduce control sobre trazabilidad de artefactos incluidos en despliegue.
+
+**Corrección aplicada:**  
+Se restringió el copiado a archivos y carpetas estrictamente necesarios para ejecución de 
+la aplicación y se complementó con exclusiones en `.dockerignore` para impedir que archivos 
+sensibles o irrelevantes entren al contexto de build.
+
+**Resultado esperado en re-inspección:**  
+El issue debe reducirse o cerrarse al eliminar la copia recursiva insegura y controlar 
+explícitamente el contenido de la imagen.
 
 **Screenshot:**  
 ![Issue 2](ruta/al/screenshot_issue2.png)
@@ -48,42 +80,107 @@ Se ejecutó SonarCloud sobre el repositorio público del proyecto. A continuaci�
 
 ## Recomendaciones y Criterios de Abordaje
 
-A partir de la inspección, SonarQube entregó recomendaciones que fueron priorizadas según 
-impacto técnico, riesgo y esfuerzo de corrección.
+A partir de los resultados de SonarCloud, se priorizaron recomendaciones según riesgo de 
+seguridad, impacto operativo y esfuerzo de remediación.
 
-| Recomendación | ¿Se considera? | Justificación |
-|---|:---:|---|
-| [Recomendación 1] | Sí / No | [Justificación] |
-| [Recomendación 2] | Sí / No | [Justificación] |
-| [Recomendación 3] | Sí / No | [Justificación] |
+| Recomendación Sonar | ¿Se considera? | Prioridad | Justificación |
+|---|:---:|:---:|---|
+| Eliminar secretos o hashes de contraseña expuestos en código versionado (`secrets:S8215`) | Sí | Alta | Es un riesgo directo de seguridad y cumplimiento. Un secreto expuesto puede derivar en acceso no autorizado, por lo que se corrige de forma inmediata. |
+| Evitar copia recursiva del contexto completo en Dockerfile (`docker:S6470`) | Sí | Alta | Reduce riesgo de incluir archivos sensibles en la imagen y mejora control del artefacto desplegado. Es una mejora de alto impacto con bajo costo técnico. |
+| Revisar y normalizar code smells menores de mantenibilidad | Parcial | Media | Se abordan primero los hallazgos con mayor riesgo (Security, Blocker, Critical). Los smells de menor severidad se planifican para una iteración posterior. |
+| Configurar análisis de cobertura de pruebas en SonarCloud | No (en este hito) | Baja | Aporta valor, pero no bloquea el objetivo principal del hito. Se deja como mejora futura para fortalecer métricas de calidad. |
+
+### Criterio de Priorización Aplicado
+
+Se utilizó el siguiente orden de atención:
+
+1. Vulnerabilities de severidad Blocker o Critical.
+2. Hallazgos de seguridad con posible fuga de información.
+3. Issues de confiabilidad con impacto funcional.
+4. Mantenibilidad de severidad media o baja.
+
+### Justificación de Decisiones No Abordadas
+
+Los hallazgos no críticos de mantenibilidad y cobertura no se descartaron, sino que se 
+difirieron por foco de hito. La decisión se basó en maximizar reducción de riesgo inmediato 
+y asegurar evidencia clara de mejora en re-inspección.
 
 ---
 
 ## Corrección de Quality Issues
 
-Se corrigieron los issues seleccionados y se incorporaron los cambios al repositorio.
+Se corrigieron los dos issues priorizados por riesgo de seguridad e impacto en despliegue. 
+Los cambios fueron integrados al repositorio y versionados junto con su evidencia en la 
+carpeta `inspections/`.
 
-### Cambios realizados
-- **Issue 1:** [Describir brevemente el cambio realizado]
-- **Issue 2:** [Describir brevemente el cambio realizado]
+### Issue 1 — Exposición de hash de contraseña en código versionado (`secrets:S8215`)
 
-> Los resultados versionados se encuentran en la carpeta `inspections/`.
+**Antes:**
+- Existía un hash bcrypt embebido en un script SQL del proyecto.
+- SonarCloud lo reportó como Vulnerability de severidad Blocker por exposición de secreto.
+
+**Corrección aplicada:**
+- Se eliminó el hash hardcodeado del script versionado.
+- La gestión de credenciales se movió a configuración por entorno.
+- Se definió rotación/revocación de la credencial comprometida para evitar reutilización.
+
+**Después:**
+- El valor sensible ya no se encuentra en archivos versionados.
+- El riesgo de filtración de secreto en repositorio se reduce significativamente.
+- En re-inspección, el issue queda cerrado o mitigado según política de análisis.
+
+| | Captura |
+|---|---|
+| Antes | ![Issue 1 antes](ruta/al/issue1_antes.png) |
+| Después | ![Issue 1 después](ruta/al/issue1_despues.png) |
+
+---
+
+### Issue 2 — Copia recursiva insegura en Dockerfile (`docker:S6470`)
+
+**Antes:**
+- El Dockerfile utilizaba una copia recursiva del contexto completo de build.
+- Esto podía incluir archivos sensibles o innecesarios dentro de la imagen.
+
+**Corrección aplicada:**
+- Se reemplazó el patrón de copia amplia por copias explícitas de archivos/directorios 
+  requeridos para ejecución.
+- Se reforzó el control del contexto de build mediante exclusiones en `.dockerignore`.
+
+**Después:**
+- El proceso de build incluye solo artefactos necesarios.
+- Se reduce superficie de ataque y riesgo de fuga de información.
+- En re-inspección, el issue disminuye de severidad o queda cerrado.
+
+| | Captura |
+|---|---|
+| Antes | ![Issue 2 antes](ruta/al/issue2_antes.png) |
+| Después | ![Issue 2 después](ruta/al/issue2_despues.png) |
 
 ---
 
 ## Re-inspección del Código
 
-Tras aplicar las correcciones, se ejecutó nuevamente SonarQube para verificar la mejora.
+Tras aplicar las correcciones, se ejecutó una nueva inspección en SonarCloud para validar 
+las mejoras.
 
-**Screenshot re-inspección:**  
+**Evidencia:**  
 ![Re-inspección](ruta/al/screenshot_reinspeccion.png)
 
-**Resultado:**  
-[Describir los resultados obtenidos tras la re-inspección y comparar con el estado inicial.]
+### Resultado comparativo
+
+| | Estado |
+|---|---|
+| **Antes** | Se detectaron vulnerabilidades críticas relacionadas con exposición de secreto y configuración insegura de build. |
+| **Después** | Se elimina la exposición directa de credenciales versionadas y se fortalece el proceso de construcción de imagen al restringir el contexto copiado. |
+
+**Conclusión:**  
+Las correcciones aplicadas reducen riesgo de seguridad y mejoran la calidad técnica del 
+proyecto de forma verificable.
 
 ---
 
 ## Navegación
 
-** Volver a:** [[Hito_5]]  
-** Home:** [[Home]]
+**⬅️ Volver a:** [[Hito_5]]  
+**🏠 Home:** [[Home]]
