@@ -18,37 +18,48 @@ Para esta re-estimación se mantuvo/revisó la escala de Fibonacci **1 – 2 –
 
 ---
 
+## Estado de implementación de las HUs
+
+| HU | Descripción | ¿Implementada? | Hito de implementación |
+|---|---|:---:|:---:|
+| HU-11 | Recomendación inteligente | No | — |
+| HU-12 | Captura automática de datos | Sí | Hito 4 |
+| HU-13 | Evaluación de riesgo | Sí | Hito 2 |
+| HU-14 | Firma digital | No | — |
+| HU-15 | Desembolso | No | — |
+
+---
+
 ## Re-estimación de HUs No Implementadas
 
-Las siguientes HUs fueron estimadas en el Hito 2 pero no llegaron a implementarse.
-Se re-estimaron usando Planning Poker con la escala revisada.
+Las HUs **HU-11, HU-14 y HU-15** fueron estimadas en el Hito 2 pero no llegaron a 
+implementarse. Se re-estimaron usando Planning Poker con la escala revisada.
 
 | Usuario | Alvaro | Emile | Javiera | Fernanda | Antonia | **Total** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **HU-XX** | | | | | | |
-| **HU-XX** | | | | | | |
+| **HU-11** | | | | | | |
+| **HU-14** | | | | | | |
+| **HU-15** | | | | | | |
 
 ### Comparación con estimación del Hito 2
 
-| HU | Estimación Hito 2 (Total) | Nueva Estimación (Total) | ¿Cambia? | Justificación |
-|---|:---:|:---:|:---:|---|
-| HU-XX | XX pts | XX pts | Sí / No | [Justificación] |
-| HU-XX | XX pts | XX pts | Sí / No | [Justificación] |
+| HU | Descripción | Estimación Hito 2 | Nueva Estimación | ¿Cambia? | Justificación |
+|---|---|:---:|:---:|:---:|---|
+| [HU-11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/17) | Recomendación inteligente | 19 pts | XX pts | Sí / No | [Justificación] |
+| [HU-14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | Firma digital | 21 pts | XX pts | Sí / No | [Justificación] |
+| [HU-15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/22) | Desembolso | 19 pts | XX pts | Sí / No | [Justificación] |
 
 ---
 
 ## Análisis de Precisión de HUs Implementadas
 
-Para las HUs implementadas en hitos anteriores, se contrasta la estimación original con el 
-esfuerzo real registrado.
+Para las HUs que sí fueron implementadas, se contrasta la estimación original del Hito 2
+con el esfuerzo real registrado.
 
-| HU | Estimación Hito 2 (Total pts) | Tiempo estimado | Tiempo real | ¿Estimación correcta? | Justificación |
-|---|:---:|:---:|:---:|:---:|---|
-| [HU11](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/XX) | 19 pts | 2 Semanas | X Semanas | Sí / No | [Justificación] |
-| [HU12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | 24 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
-| [HU13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | 34 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
-| [HU14](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/20) | 21 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
-| [HU15](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/XX) | 19 pts | 2 Semanas | X Semanas | Sí / No | [Justificación] |
+| HU | Descripción | Estimación Hito 2 | Tiempo estimado | Tiempo real | ¿Estimación correcta? | Justificación |
+|---|---|:---:|:---:|:---:|:---:|---|
+| [HU-12](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/18) | Captura automática de datos | 24 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
+| [HU-13](https://github.com/JavieraIMo/GRUPO07-2026-PROYINF/issues/19) | Evaluación de riesgo | 34 pts | 2 Semanas | 3 Semanas | No | [Justificación] |
 
 ---
 
