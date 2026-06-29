@@ -29,14 +29,14 @@ estimaciones realizadas durante el proyecto.
 
 | # | Tarea | Encargados | Tiempo empleado |
 |---|---|---|---|
-| 0 | Reunión grupal de planificación | Todo el equipo | X Hrs |
-| 1 | Inspección de código con SonarQube | Antonia, Javiera | X Hrs |
-| 2 | Corrección de quality issues | Alvaro, Emile | X Hrs |
-| 3 | Re-inspección del código corregido | Fernanda, Antonia | X Hrs |
-| 4 | Diseño del plan de pruebas de carga | Javiera, Emile | X Hrs |
-| 5 | Ejecución de pruebas con JMeter | Alvaro, Fernanda | X Hrs |
-| 6 | Re-estimación de HUs con Planning Poker | Todo el equipo | X Hrs |
-| 7 | Documentación de Wiki y evidencias | Todo el equipo | X Hrs |
+| 0 | Reunión grupal de planificación | Todo el equipo |  45 min |
+| 1 | Inspección de código con SonarQube | Antonia, Javiera | 2 Hrs |
+| 2 | Corrección de quality issues | Alvaro, Emile | 1 Hr |
+| 3 | Re-inspección del código corregido | Fernanda, Antonia | 1.5 Hr |
+| 4 | Diseño del plan de pruebas de carga | Javiera, Emile | 2 Hrs |
+| 5 | Ejecución de pruebas con JMeter | Alvaro, Fernanda | 1.5 Hrs |
+| 6 | Re-estimación de HUs con Planning Poker | Todo el equipo | 1Hrs |
+| 7 | Documentación de Wiki y evidencias | Todo el equipo | 2 Hrs |
 
 ---
 
