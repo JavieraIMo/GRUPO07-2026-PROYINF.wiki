@@ -12,23 +12,40 @@ Se diseñó un plan de pruebas de performance con un mínimo de 3 casos de prueb
 
 # Plan de Pruebas
 
-## Prueba 1 — Carga base Registro de Usuario
+## Prueba 1 — Carga base de Simulaciones Básica (Usuarios sin registrar)
 
 | Campo | Detalle |
 |------|---------|
-| **Endpoint / HU asociada** | HU-01 Registro de Usuario (`POST /api/auth/register`) |
-| **N° de usuarios concurrentes** | 40 |
+| **Endpoint / HU asociada** | HU-1: Simulación Básica (Usuario Anónimo) (`POST /api/simulate`) |
+| **N° de usuarios concurrentes** | 30 |
 | **Duración de la prueba** | 60 segundos |
 | **Resultado esperado (avg. response time)** | < 1000 ms |
 | **¿Se ejecutó?** | Sí |
 
 **Descripción**
 
-Evalúa el comportamiento del endpoint de registro bajo una condición de uso normal, simulando múltiples usuarios creando cuentas de manera concurrente. El objetivo es verificar que la validación de datos y el almacenamiento en la base de datos mantengan tiempos de respuesta estables.
+Evalúa el comportamiento del endpoint de registro bajo una condición de uso normal, simulando múltiples usuarios haciendo simulaciones básicas de manera concurrente. El objetivo es verificar que la validación de datos y el almacenamiento en la base de datos mantengan tiempos de respuesta estables.
 
 ---
 
-## Prueba 2 — Carga alta Consulta de Clientes
+## Prueba 2 — Carga de de Evaluaciones de riesgo
+
+| Campo | Detalle |
+|------|---------|
+| **Endpoint / HU asociada** | HU-13: Evaluación de riesgo (`POST /api/simulate`) |
+| **N° de usuarios concurrentes** | 30 |
+| **Duración de la prueba** | 60 segundos |
+| **Resultado esperado (avg. response time)** | < 1000 ms |
+| **¿Se ejecutó?** | Sí |
+
+**Descripción**
+
+Evalúa el comportamiento del endpoint de registro bajo una condición de uso normal, simulando múltiples usuarios registrados haciendo sus evaluaciones de riesgo para obtener su puntaje de scoring de manera concurrente. El objetivo es verificar que la validación de datos y el almacenamiento en la base de datos mantengan tiempos de respuesta estables.
+
+---
+
+
+## Prueba 3 — Carga alta Consulta de Clientes
 
 | Campo | Detalle |
 |------|---------|
@@ -44,7 +61,7 @@ Esta prueba busca evaluar el rendimiento del endpoint encargado de consultar la 
 
 ---
 
-## Prueba 3 — Estrés Simulación de Crédito
+## Prueba 4 — Estrés Simulación de Crédito
 
 | Campo | Detalle |
 |------|---------|
