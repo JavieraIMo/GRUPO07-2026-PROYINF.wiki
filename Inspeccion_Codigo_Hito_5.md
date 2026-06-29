@@ -8,9 +8,11 @@ severidad y se aplicaron correcciones, documentando resultados antes y después 
 ---
 
 ## Inspección Inicial
+<img width="285" height="204" alt="Captura de pantalla 2026-06-28 203855" src="https://github.com/user-attachments/assets/e1edfcca-3a6c-4315-80d7-3b6eca297623" />
+
 
 Se ejecutó SonarCloud sobre el repositorio público del proyecto. A continuación se presentan 
-2 quality issues identificados durante la inspección.
+2 quality issues abordados.
 
 ### Issue 1 — Hash de contraseña expuesto en el repositorio
 
@@ -156,8 +158,7 @@ carpeta `inspections/`.
 - En re-inspección, el issue disminuye de severidad o queda cerrado.
 
 <img width="872" height="454" alt="Captura de pantalla 2026-06-28 201504" src="https://github.com/user-attachments/assets/bbf808d6-99db-40aa-a36f-07c8872bd98c" />
-<img width="618" height="456" alt="Captura de pantalla 2026-06-28 201521" src="https://github.com/user-attachments/assets/181d9f4c-a69e-44f5-9520-eb2172fc54ed" />
-
+<img width="618" height="456" alt="Captura de pantalla 2026-06-28 201521" src="https://github.com/user-attachments/assets/9313f1d8-61cf-4aa7-b4f3-168d44fc470d" />
 
 ---
 
@@ -167,18 +168,20 @@ Tras aplicar las correcciones, se ejecutó una nueva inspección en SonarCloud p
 las mejoras.
 
 **Evidencia:**  
-![Re-inspección](ruta/al/screenshot_reinspeccion.png)
+
+<img width="1666" height="837" alt="Captura de pantalla 2026-06-28 203359" src="https://github.com/user-attachments/assets/868aa027-5d84-4ed1-8ba5-b298095c8cc0" />
+<img width="240" height="454" alt="Captura de pantalla 2026-06-28 204123" src="https://github.com/user-attachments/assets/9978b347-97b4-4b16-bf43-2202ec7b1497" />
+
 
 ### Resultado comparativo
 
 | | Estado |
 |---|---|
-| **Antes** | Se detectaron vulnerabilidades críticas relacionadas con exposición de secreto y configuración insegura de build. |
-| **Después** | Se elimina la exposición directa de credenciales versionadas y se fortalece el proceso de construcción de imagen al restringir el contexto copiado. |
+| **Antes** | Se registraban **4 issues Blocker** y **16 issues High**, incluyendo vulnerabilidades críticas por exposición de secreto y configuración insegura de build. |
+| **Después** | Tras las correcciones, los resultados bajaron a **2 issues Blocker** y **15 issues High**. Se eliminó la exposición directa de credenciales versionadas y se fortaleció el proceso de construcción de imagen al restringir el contexto copiado. |
 
 **Conclusión:**  
-Las correcciones aplicadas reducen riesgo de seguridad y mejoran la calidad técnica del 
-proyecto de forma verificable.
+Las correcciones aplicadas reducen el riesgo de seguridad y mejoran la calidad técnica del proyecto de forma verificable, evidenciando una disminución de **2 Blocker** y **1 High** en la re-inspección.
 
 ---
 
