@@ -41,7 +41,8 @@ rotación/revocación de la credencial expuesta para evitar uso posterior del va
 El issue debe pasar a cerrado al no existir secretos embebidos en archivos versionados.
 
 **Screenshot:**  
-![descripción](https://raw.githubusercontent.com/JavieraIMo/GRUPO17-2025-PROYINF/inspections/img/issue1.png)
+<img width="1139" height="657" alt="Captura de pantalla 2026-06-28 195757" src="https://github.com/user-attachments/assets/469ad3b7-9059-4d11-8da5-ec2f006ca303" />
+
 
 ---
 
@@ -74,7 +75,8 @@ El issue debe reducirse o cerrarse al eliminar la copia recursiva insegura y con
 explícitamente el contenido de la imagen.
 
 **Screenshot:**  
-![Issue 2](ruta/al/screenshot_issue2.png)
+
+<img width="1129" height="652" alt="Captura de pantalla 2026-06-28 200127" src="https://github.com/user-attachments/assets/135f5fee-a648-46cd-926f-02d92d2098c1" />
 
 ---
 
@@ -119,6 +121,8 @@ carpeta `inspections/`.
 - Existía un hash bcrypt embebido en un script SQL del proyecto.
 - SonarCloud lo reportó como Vulnerability de severidad Blocker por exposición de secreto.
 
+<img width="1468" height="427" alt="Captura de pantalla 2026-06-28 200824" src="https://github.com/user-attachments/assets/f12b24b1-4027-4349-a7f3-b6169d73b597" />
+
 **Corrección aplicada:**
 - Se eliminó el hash hardcodeado del script versionado.
 - La gestión de credenciales se movió a configuración por entorno.
@@ -129,10 +133,7 @@ carpeta `inspections/`.
 - El riesgo de filtración de secreto en repositorio se reduce significativamente.
 - En re-inspección, el issue queda cerrado o mitigado según política de análisis.
 
-| | Captura |
-|---|---|
-| Antes | ![Issue 1 antes](ruta/al/issue1_antes.png) |
-| Después | ![Issue 1 después](ruta/al/issue1_despues.png) |
+<img width="1253" height="397" alt="Captura de pantalla 2026-06-28 201704" src="https://github.com/user-attachments/assets/7052cda5-3b11-420a-bcea-50b5fdc78931" />
 
 ---
 
@@ -141,6 +142,8 @@ carpeta `inspections/`.
 **Antes:**
 - El Dockerfile utilizaba una copia recursiva del contexto completo de build.
 - Esto podía incluir archivos sensibles o innecesarios dentro de la imagen.
+
+<img width="787" height="363" alt="Captura de pantalla 2026-06-28 201326" src="https://github.com/user-attachments/assets/08be679c-eb8d-4579-8cdc-95a06d752dd0" />
 
 **Corrección aplicada:**
 - Se reemplazó el patrón de copia amplia por copias explícitas de archivos/directorios 
@@ -152,10 +155,9 @@ carpeta `inspections/`.
 - Se reduce superficie de ataque y riesgo de fuga de información.
 - En re-inspección, el issue disminuye de severidad o queda cerrado.
 
-| | Captura |
-|---|---|
-| Antes | ![Issue 2 antes](ruta/al/issue2_antes.png) |
-| Después | ![Issue 2 después](ruta/al/issue2_despues.png) |
+<img width="872" height="454" alt="Captura de pantalla 2026-06-28 201504" src="https://github.com/user-attachments/assets/bbf808d6-99db-40aa-a36f-07c8872bd98c" />
+<img width="618" height="456" alt="Captura de pantalla 2026-06-28 201521" src="https://github.com/user-attachments/assets/181d9f4c-a69e-44f5-9520-eb2172fc54ed" />
+
 
 ---
 
