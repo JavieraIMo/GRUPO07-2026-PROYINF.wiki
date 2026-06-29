@@ -1,97 +1,91 @@
 # Pruebas de Carga con Apache JMeter
 
-## Descripción
-En esta sección se documenta el plan de pruebas de performance diseñado con Apache JMeter, 
-incluyendo el detalle de cada caso de prueba, la ejecución de una de ellas y el análisis 
-de resultados.
+Se diseñó un plan de pruebas de performance con un mínimo de 3 casos de prueba, ejecutando al menos uno de ellos. El objetivo fue evaluar el comportamiento del sistema bajo carga, identificar posibles cuellos de botella y verificar que los tiempos de respuesta se mantengan dentro de valores aceptables para las funcionalidades críticas del sistema.
+
+## Contenido
+
+- Plan de pruebas diseñado (3 escenarios de carga).
+- Ejecución de una prueba y gráfico de *response time*.
+- Análisis de resultados y razonamiento técnico del comportamiento observado.
 
 ---
 
-## Plan de Pruebas
+# Plan de Pruebas
 
-Se diseñaron 3 pruebas de carga orientadas a evaluar el comportamiento del sistema bajo 
-distintos niveles de concurrencia.
-
-### Prueba 1 — Carga base Scoring
+## Prueba 1 — Carga base Registro de Usuario
 
 | Campo | Detalle |
-|---|---|
-| Endpoint / HU asociada | HU-13 Evaluación de riesgo |
-| Nº de usuarios concurrentes | 40 |
-| Duración de la prueba | 60 segundos |
-| Resultado esperado (avg. response time) | < 1000 ms |
-| ¿Se ejecutó? | ✅ Sí |
+|------|---------|
+| **Endpoint / HU asociada** | HU-01 Registro de Usuario (`POST /api/auth/register`) |
+| **N° de usuarios concurrentes** | 40 |
+| **Duración de la prueba** | 60 segundos |
+| **Resultado esperado (avg. response time)** | < 1000 ms |
+| **¿Se ejecutó?** | Sí |
 
-**Descripción:**  
-Evalúa el comportamiento de la lógica de scoring bajo carga base, representando una condición 
-de uso normal con concurrencia moderada.
+**Descripción**
+
+Evalúa el comportamiento del endpoint de registro bajo una condición de uso normal, simulando múltiples usuarios creando cuentas de manera concurrente. El objetivo es verificar que la validación de datos y el almacenamiento en la base de datos mantengan tiempos de respuesta estables.
 
 ---
 
-### Prueba 2 — Carga alta Captura de Datos
+## Prueba 2 — Carga alta Consulta de Clientes
 
 | Campo | Detalle |
-|---|---|
-| Endpoint / HU asociada | HU-12 Captura automática de datos |
-| Nº de usuarios concurrentes | 80 |
-| Duración de la prueba | 45 segundos |
-| Resultado esperado (avg. response time) | < 1200 ms |
-| ¿Se ejecutó? | ❌ No |
+|------|---------|
+| **Endpoint / HU asociada** | HU-08 Consulta de Cliente (`GET /api/clientes/by-rut/{rut}`) |
+| **N° de usuarios concurrentes** | 80 |
+| **Duración de la prueba** | 45 segundos |
+| **Resultado esperado (avg. response time)** | < 500 ms |
+| **¿Se ejecutó?** | No |
 
-**Descripción:**  
-Busca medir degradación de rendimiento en una HU con mayor costo de procesamiento, 
-especialmente en operaciones de extracción y validación de datos.
+**Descripción**
+
+Esta prueba busca evaluar el rendimiento del endpoint encargado de consultar la información de un cliente mediante su RUT. Al tratarse de una operación de lectura sobre la base de datos, se espera que el sistema mantenga tiempos de respuesta bajos incluso bajo una carga elevada de usuarios concurrentes. El objetivo es detectar posibles problemas de rendimiento asociados a consultas, índices o acceso concurrente a la base de datos.
 
 ---
 
-### Prueba 3 — Estrés Flujo de Postulación
+## Prueba 3 — Estrés Simulación de Crédito
 
 | Campo | Detalle |
-|---|---|
-| Endpoint / HU asociada | HU-16 Flujo de venta y evaluación |
-| Nº de usuarios concurrentes | 120 |
-| Duración de la prueba | 30 segundos |
-| Resultado esperado (avg. response time) | < 1500 ms |
-| ¿Se ejecutó? | ❌ No |
+|------|---------|
+| **Endpoint / HU asociada** | HU-16 Simulación de Crédito (`POST /api/simulate`) |
+| **N° de usuarios concurrentes** | 120 |
+| **Duración de la prueba** | 30 segundos |
+| **Resultado esperado (avg. response time)** | < 700 ms |
+| **¿Se ejecutó?** | No |
 
-**Descripción:**  
-Prueba de estrés para identificar el punto de quiebre en un flujo transaccional crítico con 
-alta concurrencia en poco tiempo.
+**Descripción**
 
----
-
-## Ejecución — Prueba 1 (Carga base Scoring)
-
-Se ejecutó la Prueba 1 correspondiente a HU-13. Los resultados se encuentran versionados 
-en la carpeta `loadtests/`.
-
-### Gráfico de Response Time
-
-![Gráfico Response Time](ruta/al/grafico_response_time.png)
-
-### Resultados obtenidos
-
-| Métrica | Valor |
-|---|---|
-| Avg. Response Time | X ms |
-| Min. Response Time | X ms |
-| Max. Response Time | X ms |
-| % de requests que superaron el umbral | X% |
-| Errores | X% |
+Prueba de estrés orientada a evaluar el comportamiento del servicio de simulación de crédito bajo una alta concurrencia. La simulación involucra cálculos de negocio y validaciones, por lo que representa una funcionalidad crítica para medir la capacidad del backend frente a múltiples solicitudes simultáneas. El objetivo es identificar el punto en que el tiempo de respuesta comienza a degradarse o aparecen errores por sobrecarga.
 
 ---
 
-## Análisis de Resultados
+# Métricas consideradas
 
-[Explicar si se alcanzó o no el resultado esperado y justificar técnicamente: latencia de 
-base de datos, límites de infraestructura, lógica de negocio intensiva, I/O, etc.]
+En las pruebas de Apache JMeter se considerarán las siguientes métricas:
 
-> Si la prueba provocó fallos bajo carga, se considera un hallazgo válido y útil, ya que 
-> evidencia defectos bajo condiciones exigentes.
+- Average Response Time.
+- Minimum Response Time.
+- Maximum Response Time.
+- Percentil 95.
+- Throughput (requests/segundo).
+- Error Rate.
 
 ---
 
-## Navegación
+# Criterios de aceptación
 
-** Volver a:** [[Hito_5]]  
-** Home:** [[Home]]
+Se considera que una prueba cumple con el comportamiento esperado cuando:
+
+- El tiempo promedio de respuesta es menor al objetivo definido para la prueba.
+- La tasa de errores es inferior al 1%.
+- El throughput permanece estable durante toda la ejecución.
+- El sistema continúa respondiendo correctamente sin interrupciones.
+
+---
+
+# Ejecución de la prueba
+
+> En esta sección se incorporará la ejecución de la prueba seleccionada junto con el gráfico de **Response Time** generado por Apache JMeter y el análisis de los resultados obtenidos.
+
+*(Esta sección será completada con la evidencia de la prueba ejecutada.)*
