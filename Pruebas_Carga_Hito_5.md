@@ -103,6 +103,24 @@ Se considera que una prueba cumple con el comportamiento esperado cuando:
 
 # Ejecución de la prueba
 
-> En esta sección se incorporará la ejecución de la prueba seleccionada junto con el gráfico de **Response Time** generado por Apache JMeter y el análisis de los resultados obtenidos.
+Durante las ejecuciones iniciales, ambas pruebas fallaron globalmente devolviendo un código de estado HTTP 404 Not Found, como se evidencia en las siguientes curvas de rendimiento de JMeter:
 
-*(Esta sección será completada con la evidencia de la prueba ejecutada.)*
+Prueba 1 — Simulación Básica (Falla Inicial):
+
+<img alt="SimulacionBasicaV1" src="https://github.com/user-attachments/assets/e0c10fe4-f649-4f8e-82fa-02e558819cd3" width="85%"/>
+
+
+Prueba 2 — Evaluación de Riesgo (Falla Inicial):
+
+<img alt="SimulacionesScoringVer1" src="https://github.com/user-attachments/assets/2ea7b9be-4082-4475-b610-de5305e99268" width="80%" />
+
+
+El problema de esto se debe al archivo `index.js` del backend (`/backend/index.js`), el encargado de capturar el error 404 estaba declarado al principio del archivo, interceptando las peticiones de JMeter antes de que alcanzaran las rutas de las API. La solución a este problema fue una reestructuración del archivo reubicando el manejador del error 404 al final de la cadena de ejecución, garantizando que el enrutamiento de Express funcione en el orden correcto.
+
+Tras corregir el contenedor Docker, se relanzaron los tests obteniendo los siguientes datos:
+
+### Prueba 1 
+
+
+### Prueba 2  
+
