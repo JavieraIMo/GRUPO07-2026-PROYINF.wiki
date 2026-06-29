@@ -4,7 +4,6 @@
 En esta sección se documenta la inspección de código realizada con SonarQube (vía SonarCloud) 
 sobre una sección relevante del proyecto. Se identificaron quality issues, se evaluó su 
 severidad y se aplicaron correcciones, documentando resultados antes y después de la mejora.
-
 ---
 
 ## Inspección Inicial
@@ -14,7 +13,16 @@ severidad y se aplicaron correcciones, documentando resultados antes y después 
 Se ejecutó SonarCloud sobre el repositorio público del proyecto. A continuación se presentan 
 2 quality issues abordados.
 
+- Los quality issues seleccionados se vinculan a HUs implementadas y a componentes transversales que habilitan su operación.  
+- El issue de exposición de credenciales afecta directamente los flujos de usuario autenticado (HU-2-A, HU-4, HU-5, HU-7).  
+- El issue de construcción de imagen afecta la ejecución segura del backend que soporta HU-12, HU-13 y HU-5.  
+- Por ello, las correcciones aplicadas mejoran tanto seguridad técnica como continuidad funcional de HUs prioritarias.  
+
+
 ### Issue 1 — Hash de contraseña expuesto en el repositorio
+
+HU relacionada: HU-2-A, HU-4, HU-5 y HU-7  
+Justificación: todas dependen de autenticación/gestión de usuarios; una credencial expuesta compromete acceso y trazabilidad de solicitudes/notificaciones.
 
 | Campo | Detalle |
 |---|---|
@@ -49,6 +57,8 @@ El issue debe pasar a cerrado al no existir secretos embebidos en archivos versi
 ---
 
 ### Issue 2 — Copia recursiva insegura en Dockerfile
+HU relacionada: HU-12, HU-13 y HU-5  
+Justificación: son flujos backend críticos (captura de datos, scoring y solicitud); una imagen insegura impacta disponibilidad, seguridad y operación de esas HUs en despliegue.
 
 | Campo | Detalle |
 |---|---|
