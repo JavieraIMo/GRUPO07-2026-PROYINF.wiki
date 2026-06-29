@@ -18,7 +18,7 @@ Se diseñó un plan de pruebas de performance con un mínimo de 3 casos de prueb
 |------|---------|
 | **Endpoint / HU asociada** | HU-1: Simulación Básica (Usuario Anónimo) (`POST /api/simulate`) |
 | **N° de usuarios concurrentes** | 30 |
-| **Duración de la prueba** | 60 segundos |
+| **Duración estimada de la prueba** | 60 segundos |
 | **Resultado esperado (avg. response time)** | < 1000 ms |
 | **¿Se ejecutó?** | Sí |
 
@@ -84,7 +84,6 @@ En las pruebas de Apache JMeter se considerarán las siguientes métricas:
 - Average Response Time.
 - Minimum Response Time.
 - Maximum Response Time.
-- Percentil 95.
 - Throughput (requests/segundo).
 - Error Rate.
 
@@ -115,12 +114,46 @@ Prueba 2 — Evaluación de Riesgo (Falla Inicial):
 <img alt="SimulacionesScoringVer1" src="https://github.com/user-attachments/assets/2ea7b9be-4082-4475-b610-de5305e99268" width="80%" />
 
 
-El problema de esto se debe al archivo `index.js` del backend (`/backend/index.js`), el encargado de capturar el error 404 estaba declarado al principio del archivo, interceptando las peticiones de JMeter antes de que alcanzaran las rutas de las API. La solución a este problema fue una reestructuración del archivo reubicando el manejador del error 404 al final de la cadena de ejecución, garantizando que el enrutamiento de Express funcione en el orden correcto.
+El problema de esto se debe al archivo `index.js` del backend (`/backend/index.js`), el encargado de capturar el `error 404` estaba declarado al principio del archivo, interceptando las peticiones de JMeter antes de que alcanzaran las rutas de las API. La solución a este problema fue una reestructuración del archivo reubicando el manejador del error 404 al final de la cadena de ejecución, garantizando que el enrutamiento de Express funcione en el orden correcto.
 
-Tras corregir el contenedor Docker, se relanzaron los tests obteniendo los siguientes datos:
+Tras corregir el contenedor Docker, se volvieron a ejecutar los tests obteniendo un éxito en ambas pruebas.
 
 ### Prueba 1 
+Los datos de prueba generados fueron los siguientes:
+- Number of Threads(usuarios): 300
+- Ramp-up period (seconds): 10
+- Loop count: 2
+
+Los datos obtenidos fueron
+- Average Response Time: 2
+- Minimum Response Time: 0
+- Maximum Response Time: 7
+- Throughput (requests/segundo): 60.8/sec
+- Error Rate: 0%
+- Tiempo duración final de la prueba: 9 Segundos
+
+El grafico obtenido fue el siguiente:
+
+<img alt="SimulacionBasicaV2" src="https://github.com/user-attachments/assets/eff445ba-8e87-4d1a-8a59-2dee7257d3f3" width="80%" />
 
 
-### Prueba 2  
+
+### Prueba 2
+
+Los datos de prueba generados fueron los siguientes:
+- Number of Threads(usuarios): 100
+- Ramp-up period (seconds): 30
+- Loop count: 1
+
+Los datos obtenidos fueron
+- Average Response Time: 7
+- Minimum Response Time: 5
+- Maximum Response Time: 15
+- Throughput (requests/segundo): 1.7/sec
+- Error Rate: 0%
+- Tiempo duración final de la prueba: 58 Segundos
+
+El grafico obtenido fue el siguiente:
+<img alt="SimulacionesScoringVer2" src="https://github.com/user-attachments/assets/8dfa6c28-3fff-4da3-a215-6982269b1a07" width="80%" />
+
 
