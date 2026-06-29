@@ -167,6 +167,8 @@ carpeta `inspections/`.
 Tras aplicar las correcciones, se ejecutó una nueva inspección en SonarCloud para validar 
 las mejoras.
 
+La documentación técnica detallada de cada corrección (credencial admin y ajuste de contexto de build en Docker) se encuentra en la sección de **Implementaciones**, junto con el paso a paso operativo y evidencia complementaria.
+
 **Evidencia:**  
 
 <img width="1666" height="837" alt="Captura de pantalla 2026-06-28 203359" src="https://github.com/user-attachments/assets/868aa027-5d84-4ed1-8ba5-b298095c8cc0" />
