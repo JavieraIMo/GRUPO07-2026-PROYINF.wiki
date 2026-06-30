@@ -45,35 +45,35 @@ Evalúa el comportamiento del endpoint de registro bajo una condición de uso no
 ---
 
 
-## Prueba 3 — Carga alta Consulta de Clientes
+## Prueba 3 — Carga alta Captura Automática de Datos
 
 | Campo | Detalle |
 |------|---------|
-| **Endpoint / HU asociada** | HU-08 Consulta de Cliente (`GET /api/clientes/by-rut/{rut}`) |
+| **Endpoint / HU asociada** | HU-12: Captura automática de datos |
 | **N° de usuarios concurrentes** | 80 |
 | **Duración de la prueba** | 45 segundos |
-| **Resultado esperado (avg. response time)** | < 500 ms |
+| **Resultado esperado (avg. response time)** | < 1200 ms |
 | **¿Se ejecutó?** | No |
 
 **Descripción**
 
-Esta prueba busca evaluar el rendimiento del endpoint encargado de consultar la información de un cliente mediante su RUT. Al tratarse de una operación de lectura sobre la base de datos, se espera que el sistema mantenga tiempos de respuesta bajos incluso bajo una carga elevada de usuarios concurrentes. El objetivo es detectar posibles problemas de rendimiento asociados a consultas, índices o acceso concurrente a la base de datos.
+Esta prueba busca evaluar el rendimiento de la funcionalidad de captura automática de datos bajo una carga elevada de usuarios concurrentes. Debido a que la HU realiza operaciones de extracción, validación y almacenamiento de información, se espera un mayor costo de procesamiento respecto de otras funcionalidades del sistema. El objetivo es detectar posibles cuellos de botella durante el procesamiento concurrente.
 
 ---
 
-## Prueba 4 — Estrés Simulación de Crédito
+## Prueba 4 — Estrés Simulación Avanzada con Validación Crediticia
 
 | Campo | Detalle |
 |------|---------|
-| **Endpoint / HU asociada** | HU-16 Simulación de Crédito (`POST /api/simulate`) |
+| **Endpoint / HU asociada** | HU-3: Simulación Avanzada con Validación Crediticia (con DICOM o scoring) |
 | **N° de usuarios concurrentes** | 120 |
 | **Duración de la prueba** | 30 segundos |
-| **Resultado esperado (avg. response time)** | < 700 ms |
+| **Resultado esperado (avg. response time)** | < 1500 ms |
 | **¿Se ejecutó?** | No |
 
 **Descripción**
 
-Prueba de estrés orientada a evaluar el comportamiento del servicio de simulación de crédito bajo una alta concurrencia. La simulación involucra cálculos de negocio y validaciones, por lo que representa una funcionalidad crítica para medir la capacidad del backend frente a múltiples solicitudes simultáneas. El objetivo es identificar el punto en que el tiempo de respuesta comienza a degradarse o aparecen errores por sobrecarga.
+Prueba de estrés orientada a evaluar el comportamiento de la simulación avanzada con validación crediticia bajo una alta concurrencia. Esta funcionalidad incorpora cálculos adicionales y validaciones relacionadas con el scoring del cliente, por lo que representa uno de los escenarios más exigentes para el backend. El objetivo es identificar el punto en que el tiempo de respuesta comienza a degradarse o aparecen errores debido a la carga del sistema.
 
 ---
 
